@@ -1,14 +1,14 @@
 {
-  "uniopen_icash_full": true,
-  "uniopen_icash_msg": "2026 年 11 月 中信 UniOpen 卡 icash Pay 4% 已額滿",
-  "starbucks_5_full": true,
-  "starbucks_5_msg": "2026 年 11 月 icash Pay 星巴克筆筆 5% 已額滿",
-  "sunday_7_full": true,
-  "sunday_7_msg": "2026 年 11 月 icash Pay 星期天 7% 已額滿",
-  "uniopen_autoload_full": true,
-  "uniopen_autoload_msg": "2026 年 11 月 中信 UniOpen 卡 自動加值 10% 已額滿",
-  "ubot_laidian_even_full": true,
-  "ubot_laidian_even_msg": "2026 年 11 月 聯邦賴點卡 偶數日 LINE Pay 5% 已額滿",
+  "uniopen_icash_full": false,
+  "uniopen_icash_msg": "",
+  "starbucks_5_full": false,
+  "starbucks_5_msg": "",
+  "sunday_7_full": false,
+  "sunday_7_msg": "",
+  "uniopen_autoload_full": false,
+  "uniopen_autoload_msg": "",
+  "ubot_laidian_even_full": false,
+  "ubot_laidian_even_msg": "",
   "transport_10": {
     "台新": {
       "full": false,
@@ -33,32 +33,32 @@
   },
   "seven_10": {
     "國泰": {
-      "full": true,
-      "msg": "國泰11月份贈點已於2026/11/27 09:50 a.m.額滿"
+      "full": false,
+      "msg": ""
     },
     "元大": {
       "full": false,
       "msg": ""
     },
     "滙豐": {
-      "full": true,
-      "msg": "滙豐11月份贈點已於2026/11/17 08:52 a.m.額滿"
+      "full": false,
+      "msg": ""
     },
     "兆豐": {
-      "full": true,
-      "msg": "兆豐11月份贈點已於2026/11/20 19:18 p.m.額滿"
+      "full": false,
+      "msg": ""
     },
     "一銀": {
-      "full": true,
-      "msg": "一銀11月份贈點已於2026/11/15 22:41 p.m.額滿"
+      "full": false,
+      "msg": ""
     },
     "合庫": {
-      "full": true,
-      "msg": "合庫11月份贈點已於2026/11/24 08:40 a.m.額滿"
+      "full": false,
+      "msg": ""
     },
     "陽信": {
-      "full": true,
-      "msg": "陽信11月份贈點已於2026/11/22 18:33 p.m.額滿"
+      "full": false,
+      "msg": ""
     },
     "台中銀": {
       "full": false,
@@ -619,6 +619,18 @@
     "GM2DIOIJDCCU464arnIM": {
       "full": false,
       "title": "【資安大升級】綁定 email 多一道防護，再抽 iPhone 18 Pro 及一卡通綠點 8888 點！"
+    },
+    "GM2DGMYS6NVSG649WV7Z": {
+      "full": false,
+      "title": "【客家幣再加碼】用 iPASS MONEY APP 領取客家幣，符合條件抽 50 元數位券"
+    },
+    "GM2DKMQPRPAFZ64QokbH": {
+      "full": false,
+      "title": "【爭鮮餐飲集團】輸入指定代碼即可領取 爭鮮優惠券 50 元！"
+    },
+    "GM2DKMI2JJID264VTOBE": {
+      "full": false,
+      "title": "【7-ELEVEN】聖誕購物節用 iPASS MONEY APP 付款，每滿 999 元現折 100 元！"
     }
   },
   "easycard_results": {
@@ -630,24 +642,20 @@
       "full": false,
       "title": "「減塑 Easy Life｜集集樂挑戰賽」"
     },
+    "1782456438": {
+      "full": false,
+      "title": "悠遊卡生活購物嗶計畫 週五六日萬家福/樂家康/Mia Cbon消費滿額享最高回饋8%"
+    },
     "1782459664": {
       "full": false,
       "title": "元大銀行悠遊聯名卡暨悠遊付活動專區"
-    },
-    "1784184075": {
-      "full": true,
-      "title": "悠遊付繳地價稅筆筆3% 滿額最高回饋7%"
-    },
-    "1784703624": {
-      "full": false,
-      "title": "2026悠遊付掃碼領100元金門暢遊券"
     },
     "1786529493": {
       "full": false,
       "title": "韓國旅遊｜悠遊付現金回饋最高12%"
     },
     "1788682301": {
-      "full": true,
+      "full": false,
       "title": "7-ELEVEN悠遊付錢包/帳戶筆筆4% 滿額加贈券最高回饋12%"
     },
     "1788682579": {
@@ -655,12 +663,20 @@
       "title": "7-ELEVEN 嗶悠遊卡結帳滿$500現折$50"
     },
     "1788932829": {
-      "full": true,
+      "full": false,
       "title": "2026悠遊捷客年末感謝祭 筆筆最高享15%回饋!!"
     },
+    "1789551533": {
+      "full": false,
+      "title": "悠遊卡生活購物嗶計畫 美廉社天天消費滿額享最高回饋10%"
+    },
     "1789695896": {
-      "full": true,
+      "full": false,
       "title": "玉山銀行全聯行銷活動「天天銀行卡友日」消費滿額贈點活動"
+    },
+    "1789720786": {
+      "full": false,
+      "title": "悠遊付逢1生活繳費享筆筆加碼2%回饋"
     },
     "1790038856": {
       "full": false,
@@ -673,10 +689,6 @@
     "1790172504": {
       "full": false,
       "title": "悠遊付新會員註冊立即領$50禮包"
-    },
-    "1791368591": {
-      "full": false,
-      "title": "東門市場開幕慶 悠遊付筆筆最高13%回饋"
     },
     "1793785569": {
       "full": false,
@@ -698,45 +710,33 @@
       "full": false,
       "title": "月級挑戰 白金級"
     },
-    "ew_1782456438": {
-      "full": false,
-      "title": "悠遊卡生活購物嗶計畫 週五六日萬家福/樂家康/Mia Cbon消費滿額享最高回饋8%"
-    },
-    "ew_1793944739": {
-      "full": false,
-      "title": "嗶Xiaomi Watch S5 41mm完成任務送500元加值金"
-    },
     "ew_1791346423": {
       "full": false,
       "title": "悠遊付綁定元大信用卡消費單筆滿168元享5%刷卡金"
     },
-    "ew_1789723546": {
-      "full": true,
-      "title": "全家便利商店 悠遊付錢包帳戶滿額最高回饋16% 首次消費加贈20%回饋券"
+    "ew_1793608330": {
+      "full": false,
+      "title": "王道新戶綁悠遊付消費扣款3筆送500元 指定行動支付最高12.8%現金回饋"
     },
     "ew_1790064312": {
-      "full": true,
+      "full": false,
       "title": "喜美超市悠遊付 消費滿額享最高回饋8%，新會員輸入專屬推薦碼註冊悠遊付 最高領100元"
     },
-    "ew_1789720786": {
+    "ew_1789723546": {
       "full": false,
-      "title": "悠遊付逢1生活繳費享筆筆加碼2%回饋"
-    },
-    "ew_1789526598": {
-      "full": false,
-      "title": "【指定餐廳】 悠遊付週週領券最高回饋13%"
+      "title": "全家便利商店 悠遊付錢包帳戶滿額最高回饋16% 首次消費加贈20%回饋券"
     },
     "ew_1784794791": {
       "full": false,
       "title": "歡慶上線！台中銀行 x 悠遊付 首綁消費扣款享回饋"
     },
-    "ew_1789551533": {
+    "ew_1795661375": {
       "full": false,
-      "title": "悠遊卡生活購物嗶計畫 美廉社天天消費滿額享最高回饋10%"
+      "title": "用悠遊付搭乘雙北捷運公車 滿30趟最高送$100"
     },
-    "ew_1793608330": {
+    "ew_1789526598": {
       "full": false,
-      "title": "王道新戶綁悠遊付消費扣款3筆送500元 指定行動支付最高12.8%現金回饋"
+      "title": "【指定餐廳】 悠遊付週週領券最高回饋13%"
     },
     "ew_1747884970": {
       "full": false,
@@ -746,53 +746,49 @@
       "full": false,
       "title": "【第一銀行 X 悠遊付】跟著小粉獅「悠遊」享回饋"
     },
-    "ew_1766573956": {
-      "full": false,
-      "title": "推薦好友送$100"
-    },
     "ew_1794534421": {
       "full": false,
       "title": "杏一36週年慶 悠遊付錢包/帳戶滿額享5%回饋"
     },
-    "ew_1790925074": {
+    "ew_1766573956": {
       "full": false,
-      "title": "兆豐信用卡綁定悠遊付 滿額最高10%回饋！"
-    },
-    "ew_1795661375": {
-      "full": false,
-      "title": "用悠遊付搭乘雙北捷運公車 滿30趟最高送$100"
-    },
-    "ew_1790677750": {
-      "full": true,
-      "title": "用悠遊付搭乘雙北捷運公車 滿30趟最高送$100"
+      "title": "推薦好友送$100"
     },
     "ew_1782179051": {
       "full": false,
       "title": "全國加油站嗶悠遊卡/悠遊聯名卡支付，汽油每公升降0.5元"
     },
+    "ew_1790925074": {
+      "full": false,
+      "title": "兆豐信用卡綁定悠遊付 滿額最高10%回饋！"
+    },
+    "ew_1792045293": {
+      "full": false,
+      "title": "【摩斯漢堡】悠遊卡/悠遊付 累滿$500送$100現金券"
+    },
     "ew_1789960541": {
       "full": false,
       "title": "頂呱呱_悠遊美味餐180元"
     },
-    "ew_1792045293": {
-      "full": true,
-      "title": "【摩斯漢堡】悠遊卡/悠遊付 累滿$500送$100現金券"
-    },
     "ew_1792474967": {
-      "full": true,
+      "full": false,
       "title": "高雄捷運掃悠遊付乘車碼 筆筆回饋30%"
     },
     "ew_1790222742": {
       "full": false,
       "title": "台亞加油站人工加油-悠遊付錢包/銀行帳戶最高回饋7%"
     },
-    "ew_1792653371": {
-      "full": true,
-      "title": "台灣中油悠遊卡/悠遊付加油享回饋"
-    },
     "ew_1781755415": {
       "full": false,
       "title": "第一銀行悠遊聯名卡 悠遊付享3%刷卡金活動"
+    },
+    "ew_1792653371": {
+      "full": false,
+      "title": "台灣中油悠遊卡/悠遊付加油享回饋"
+    },
+    "ew_1780893747": {
+      "full": false,
+      "title": "【夢時代週四會員日】 悠遊付滿額回饋30"
     },
     "ew_1780892834": {
       "full": false,
@@ -802,9 +798,9 @@
       "full": false,
       "title": "悠遊康是美，週一滿額最高送60元"
     },
-    "ew_1780893747": {
+    "ew_1764668818": {
       "full": false,
-      "title": "【夢時代週四會員日】 悠遊付滿額回饋30"
+      "title": "【誠品生活5號會員日】悠遊付滿額最高享8%"
     },
     "ew_1789541938": {
       "full": false,
@@ -814,77 +810,81 @@
       "full": false,
       "title": "三商鮮五丼-點主餐享蒜味時蔬30元加價購"
     },
-    "ew_1764668818": {
+    "ew_1789548962": {
       "full": false,
-      "title": "【誠品生活5號會員日】悠遊付滿額最高享8%"
+      "title": "三商巧福-點購指定套餐享加價購"
     },
     "ew_1789547095": {
       "full": false,
       "title": "福勝亭-卡滋豬排丼定食套餐特價295元"
     },
+    "ew_1794211341": {
+      "full": false,
+      "title": "指定電商｜雙12搶回饋｜$500先用先賺"
+    },
+    "ew_1795150558": {
+      "full": false,
+      "title": "momo購物網歡樂年末購｜滿千最高8%｜滿額再加碼$1,500"
+    },
     "ew_1739775992": {
       "full": false,
       "title": "什麼？手機可以感應悠遊卡，隨時幫卡片加值？ 2025-02-17 －"
-    },
-    "ew_1789548962": {
-      "full": false,
-      "title": "三商巧福-點購指定套餐享加價購"
-    },
-    "ew_1792032189": {
-      "full": true,
-      "title": "momo購物網雙11狂歡購｜滿千最高8%｜滿額再加碼最高$1,700回饋"
     },
     "ew_1791965939": {
       "full": false,
       "title": "friDay購物｜狂購節來襲最高回饋$2,800"
     },
-    "ew_1789361414": {
+    "ew_1789555490": {
       "full": false,
-      "title": "寶雅線上買｜最高35%回饋 接力再升級！"
+      "title": "MyCard X 悠遊付 四重好康一次拿"
+    },
+    "ew_1789386969": {
+      "full": false,
+      "title": "指定遊戲電商｜滿千最高8%回饋｜最高再加碼拿$200"
+    },
+    "ew_1789359530": {
+      "full": false,
+      "title": "91APP合作品牌官網購物｜最高25%接力送！"
+    },
+    "ew_1789360855": {
+      "full": false,
+      "title": "康是美網購eShop｜最高45%回饋 接力再升級！"
     },
     "ew_1789389304": {
       "full": false,
       "title": "博客來｜閱讀豐收季 滿千最高8%現金回饋"
     },
     "ew_1789386225": {
-      "full": true,
+      "full": false,
       "title": "限定電商遊戲娛樂｜滿千最高8%回饋"
     },
-    "ew_1789555490": {
-      "full": false,
-      "title": "MyCard X 悠遊付 四重好康一次拿"
-    },
     "ew_1789388498": {
-      "full": true,
+      "full": false,
       "title": "PChome秋冬購物季｜滿千最高8%｜滿額再拿$400"
     },
-    "ew_1789386969": {
+    "ew_1789361414": {
       "full": false,
-      "title": "指定遊戲電商｜滿千最高8%回饋｜最高再加碼拿$200"
-    },
-    "ew_1789360855": {
-      "full": false,
-      "title": "康是美網購eShop｜最高45%回饋 接力再升級！"
-    },
-    "ew_1789359530": {
-      "full": false,
-      "title": "91APP合作品牌官網購物｜最高25%接力送！"
+      "title": "寶雅線上買｜最高35%回饋 接力再升級！"
     },
     "ew_1769596449": {
       "full": false,
       "title": "嗶臺北市敬老卡可享扣抵點數泡溫泉!"
     },
-    "ew_1743060351": {
-      "full": false,
-      "title": "孕媽咪專屬悠遊付新會員贈$100優惠！"
-    },
     "ew_1737338924": {
       "full": false,
       "title": "嗶桃園市好運卡，享專屬藥妝通路加碼優惠"
     },
+    "ew_1743060351": {
+      "full": false,
+      "title": "孕媽咪專屬悠遊付新會員贈$100優惠！"
+    },
     "ew_1789539614": {
       "full": false,
       "title": "拿坡里-Mini雙享餐 特價299元"
+    },
+    "ew_1774403633": {
+      "full": false,
+      "title": "選用悠遊付領臺北市補助款 首筆加發補助金10%！最高回饋300元！"
     },
     "ew_1789548305": {
       "full": false,
@@ -893,10 +893,6 @@
     "ew_1766377676": {
       "full": false,
       "title": "新會員3%回饋"
-    },
-    "ew_1774403633": {
-      "full": false,
-      "title": "選用悠遊付領臺北市補助款 首筆加發補助金10%！最高回饋300元！"
     }
   },
   "pxmart_card": {
@@ -1138,297 +1134,7 @@
       }
     ]
   },
-  "promos": [
-    {
-      "id": "icash_4",
-      "full": true,
-      "title": "UniOpen icash Pay 4% 已額滿",
-      "body": "中信 UniOpen 卡 icash Pay 全通路 4% 11 月名額已滿",
-      "category": "icash Pay",
-      "pay": "icash",
-      "scope": "card",
-      "cids": [
-        "c10"
-      ]
-    },
-    {
-      "id": "starbucks_5",
-      "full": true,
-      "title": "icash Pay 星巴克 5% 已額滿",
-      "body": "icash Pay 星巴克 5% 11 月名額已滿",
-      "category": "icash Pay",
-      "pay": "icash",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "seven_國泰",
-      "full": true,
-      "title": "國泰 7-11門市 10% 已額滿",
-      "body": "國泰 icash Pay 7-ELEVEN實體門市 10% 11 月名額已滿",
-      "category": "icash Pay",
-      "pay": "icash",
-      "scope": "bank",
-      "bank": "國泰",
-      "cids": [
-        "cube1",
-        "cathay_am"
-      ]
-    },
-    {
-      "id": "seven_滙豐",
-      "full": true,
-      "title": "滙豐 7-11門市 10% 已額滿",
-      "body": "滙豐 icash Pay 7-ELEVEN實體門市 10% 11 月名額已滿",
-      "category": "icash Pay",
-      "pay": "icash",
-      "scope": "bank",
-      "bank": "滙豐",
-      "cids": [
-        "c9",
-        "hsbc_live",
-        "hsbc_titan"
-      ]
-    },
-    {
-      "id": "seven_兆豐",
-      "full": true,
-      "title": "兆豐 7-11門市 10% 已額滿",
-      "body": "兆豐 icash Pay 7-ELEVEN實體門市 10% 11 月名額已滿",
-      "category": "icash Pay",
-      "pay": "icash",
-      "scope": "wallet",
-      "bank": "兆豐",
-      "cids": [],
-      "why": "unknown_card"
-    },
-    {
-      "id": "seven_一銀",
-      "full": true,
-      "title": "一銀 7-11門市 10% 已額滿",
-      "body": "一銀 icash Pay 7-ELEVEN實體門市 10% 11 月名額已滿",
-      "category": "icash Pay",
-      "pay": "icash",
-      "scope": "bank",
-      "bank": "一銀",
-      "cids": [
-        "ileo1",
-        "fb1"
-      ]
-    },
-    {
-      "id": "seven_合庫",
-      "full": true,
-      "title": "合庫 7-11門市 10% 已額滿",
-      "body": "合庫 icash Pay 7-ELEVEN實體門市 10% 11 月名額已滿",
-      "category": "icash Pay",
-      "pay": "icash",
-      "scope": "wallet",
-      "bank": "合庫",
-      "cids": [],
-      "why": "unknown_card"
-    },
-    {
-      "id": "seven_陽信",
-      "full": true,
-      "title": "陽信 7-11門市 10% 已額滿",
-      "body": "陽信 icash Pay 7-ELEVEN實體門市 10% 11 月名額已滿",
-      "category": "icash Pay",
-      "pay": "icash",
-      "scope": "bank",
-      "bank": "陽信",
-      "cids": [
-        "sunny1"
-      ]
-    },
-    {
-      "id": "sunday_7",
-      "full": true,
-      "title": "icash Pay 星期天 7% 已額滿",
-      "body": "icash Pay 星期天 7% 11 月名額已滿",
-      "category": "icash Pay",
-      "pay": "icash",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "uniopen_autoload",
-      "full": true,
-      "title": "UniOpen 自動加值 10% 已額滿",
-      "body": "中信 UniOpen 卡 自動加值 10% 11 月名額已滿",
-      "category": "icash2.0",
-      "pay": "icash",
-      "scope": "card",
-      "cids": [
-        "c10"
-      ]
-    },
-    {
-      "id": "ubot_ipassmoney_11",
-      "full": true,
-      "title": "聯邦信用卡 iPASS MONEY 10% 11 月已額滿",
-      "body": "聯邦信用卡 綁定 iPASS MONEY 10% 綠點 11 月名額已滿",
-      "category": "聯邦",
-      "pay": "ipass",
-      "scope": "bank",
-      "bank": "聯邦",
-      "cids": [
-        "c5",
-        "c2",
-        "j2",
-        "ubot_m",
-        "ubot_lb"
-      ]
-    },
-    {
-      "id": "ubot_laidian_even_11",
-      "full": true,
-      "title": "聯邦賴點卡 偶數日 5% 11 月已額滿",
-      "body": "聯邦賴點卡 LINE Pay 偶數日指定通路加碼 5% 11 月名額已滿",
-      "category": "聯邦",
-      "pay": "linepay",
-      "scope": "card",
-      "cids": [
-        "c5"
-      ]
-    },
-    {
-      "id": "easycard_1784184075",
-      "full": true,
-      "title": "悠遊付繳地價稅筆筆3% 滿額最高回饋7%已額滿",
-      "body": "悠遊付繳地價稅筆筆3% 滿額最高回饋7% 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "easycard_1788682301",
-      "full": true,
-      "title": "7-ELEVEN悠遊付錢包/帳戶筆筆4% 滿額加贈券最高回饋12%已額滿",
-      "body": "7-ELEVEN悠遊付錢包/帳戶筆筆4% 滿額加贈券最高回饋12% 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "easycard_1788932829",
-      "full": true,
-      "title": "2026悠遊捷客年末感謝祭 筆筆最高享15%回饋!!已額滿",
-      "body": "2026悠遊捷客年末感謝祭 筆筆最高享15%回饋!! 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "easycard_1789695896",
-      "full": true,
-      "title": "玉山銀行全聯行銷活動「天天銀行卡友日」消費滿額贈點活動已額滿",
-      "body": "玉山銀行全聯行銷活動「天天銀行卡友日」消費滿額贈點活動 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "bank",
-      "bank": "玉山",
-      "cids": [
-        "c7",
-        "j3",
-        "ubear1",
-        "miao1"
-      ]
-    },
-    {
-      "id": "easycard_ew_1789723546",
-      "full": true,
-      "title": "全家便利商店 悠遊付錢包帳戶滿額最高回饋16% 首次消費加贈20%回饋券已額滿",
-      "body": "全家便利商店 悠遊付錢包帳戶滿額最高回饋16% 首次消費加贈20%回饋券 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "easycard_ew_1790064312",
-      "full": true,
-      "title": "喜美超市悠遊付 消費滿額享最高回饋8%，新會員輸入專屬推薦碼註冊悠遊付 最高領100元已額滿",
-      "body": "喜美超市悠遊付 消費滿額享最高回饋8%，新會員輸入專屬推薦碼註冊悠遊付 最高領100元 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "easycard_ew_1790677750",
-      "full": true,
-      "title": "用悠遊付搭乘雙北捷運公車 滿30趟最高送$100已額滿",
-      "body": "用悠遊付搭乘雙北捷運公車 滿30趟最高送$100 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "easycard_ew_1792045293",
-      "full": true,
-      "title": "【摩斯漢堡】悠遊卡/悠遊付 累滿$500送$100現金券已額滿",
-      "body": "【摩斯漢堡】悠遊卡/悠遊付 累滿$500送$100現金券 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "easycard_ew_1792474967",
-      "full": true,
-      "title": "高雄捷運掃悠遊付乘車碼 筆筆回饋30%已額滿",
-      "body": "高雄捷運掃悠遊付乘車碼 筆筆回饋30% 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "easycard_ew_1792653371",
-      "full": true,
-      "title": "台灣中油悠遊卡/悠遊付加油享回饋已額滿",
-      "body": "台灣中油悠遊卡/悠遊付加油享回饋 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "easycard_ew_1792032189",
-      "full": true,
-      "title": "momo購物網雙11狂歡購｜滿千最高8%｜滿額再加碼最高$1,700回饋已額滿",
-      "body": "momo購物網雙11狂歡購｜滿千最高8%｜滿額再加碼最高$1,700回饋 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "easycard_ew_1789386225",
-      "full": true,
-      "title": "限定電商遊戲娛樂｜滿千最高8%回饋已額滿",
-      "body": "限定電商遊戲娛樂｜滿千最高8%回饋 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    },
-    {
-      "id": "easycard_ew_1789388498",
-      "full": true,
-      "title": "PChome秋冬購物季｜滿千最高8%｜滿額再拿$400已額滿",
-      "body": "PChome秋冬購物季｜滿千最高8%｜滿額再拿$400 11月名額已滿",
-      "category": "悠遊付",
-      "pay": "easywallet",
-      "scope": "wallet",
-      "cids": []
-    }
-  ],
+  "promos": [],
   "manualCheckPromos": [
     {
       "id": "easycard_challenge_silver",
@@ -1542,5 +1248,5 @@
       "endDate": "2026-12-31"
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }

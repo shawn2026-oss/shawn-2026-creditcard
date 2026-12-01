@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:14:28.667Z",
+  "updated": "2026-12-01T17:48:23.310Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -30,11 +30,8 @@
       "since": "2026-10-18"
     },
     "orange1_dept": {
-      "status": "full",
-      "month": "2026-11",
-      "hit": "王道登錄頁 11/2 12:43 顯示已額滿",
-      "manual": true,
-      "since": "2026-11-02"
+      "status": "ok",
+      "since": "2026-12-02"
     },
     "orange1_insurance": {
       "status": "ok",
@@ -120,21 +117,6 @@
       "status": "ok",
       "since": "2026-10-18"
     },
-    "esun_coupang_nov": {
-      "status": "full",
-      "month": "2026-11",
-      "hit": "人工確認額滿（11/29 10:41）",
-      "manual": true,
-      "since": "2026-11-29"
-    },
-    "esun_coupang_double11": {
-      "status": "ok",
-      "since": "2026-11-07"
-    },
-    "cathay_coupang_nov": {
-      "status": "ok",
-      "since": "2026-11-29"
-    },
     "cathay_shopee_shopee_app": {
       "status": "ok",
       "since": "2026-11-29"
@@ -146,22 +128,6 @@
     "cathay_shopee_travel_w2": {
       "status": "ok",
       "since": "2026-11-29"
-    },
-    "cathay_shopee_202611_1111": {
-      "status": "ok",
-      "since": "2026-11-29"
-    },
-    "cathay_shopee_202611_carnival": {
-      "status": "ok",
-      "since": "2026-11-29"
-    },
-    "cathay_shopee_202611_frenzy": {
-      "status": "ok",
-      "since": "2026-11-29"
-    },
-    "dbs_coupang_nov": {
-      "status": "ok",
-      "since": "2026-11-07"
     },
     "esun_pluspay_firstbind": {
       "status": "ok",
@@ -184,10 +150,6 @@
       "since": "2026-10-18"
     },
     "c7_insurance": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "ubear1_linepay5": {
       "status": "ok",
       "since": "2026-10-18"
     },
@@ -267,10 +229,6 @@
       "status": "ok",
       "since": "2026-10-18"
     },
-    "op1_myfone_10k": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
     "c11_linepay_coupon": {
       "status": "ok",
       "since": "2026-10-18"
@@ -309,17 +267,11 @@
     },
     "ubot_ipass_green10": {
       "status": "ok",
-      "since": "2026-11-03",
-      "rewardFull": true,
-      "rewardMonth": "2026-11",
-      "rewardHit": "聯邦信用卡 綁定 iPASS MONEY 10% 綠點 11 月名額已滿"
+      "since": "2026-11-03"
     },
     "c10_icash_autoload": {
       "status": "ok",
-      "since": "2026-10-23",
-      "rewardFull": true,
-      "rewardMonth": "2026-11",
-      "rewardHit": "中信 UniOpen 卡 自動加值 10% 11 月名額已滿"
+      "since": "2026-10-23"
     },
     "c10_books_weekend": {
       "status": "ok",
@@ -349,70 +301,6 @@
       "status": "ok",
       "since": "2026-11-08"
     },
-    "esun_momo_nov6": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_momo_1111": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_momo_high": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_momo_team": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_momo_cat": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_momo_peach": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_shopee_nov": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_shopee_1111": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_shopee_high": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_shopee_crazy": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_pchome_1111": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_pchome_high": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_pchome_24": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_pchome_cum": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "ubear1_pchome_game": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "esun_yahoo_nov": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
     "esun_autopay_5pct": {
       "status": "ok",
       "since": "2026-11-09"
@@ -437,47 +325,11 @@
       "status": "ok",
       "since": "2026-11-09"
     },
-    "dbs_momo_nov": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "dbs_shopee_nov": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "dbs_pchome_nov": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "dbs_taobao_nov": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
     "dbs_dining_lottery": {
       "status": "ok",
       "since": "2026-11-09"
     },
-    "fb_shopee_nov_cum": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "fb_shopee_double11_inst": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
     "feib_shopee_inst_month": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "sunny_shopee_nov_full": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "sunny_shopee_mon": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "sunny_shopee_inst": {
       "status": "ok",
       "since": "2026-11-09"
     },
@@ -493,37 +345,9 @@
       "status": "ok",
       "since": "2026-11-09"
     },
-    "j3_jcb_mitsui_jp_nov": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
     "easywallet_dining_weekly": {
       "status": "ok",
       "since": "2026-11-12"
-    },
-    "esun_momo_motor": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "esun_pchome_outdoor": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "ubear1_pchome_apple": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "esun_yahoo_nov_extra": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "esun_taobao_nov": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "esun_taobao_1111": {
-      "status": "ok",
-      "since": "2026-11-21"
     },
     "esun_fpcc_pay_firstbind": {
       "status": "ok",
@@ -532,32 +356,6 @@
     "c7_mercuries_insurance": {
       "status": "ok",
       "since": "2026-11-21"
-    },
-    "cathay_momo_nov": {
-      "status": "ok",
-      "since": "2026-11-29"
-    },
-    "cathay_momo_nov_cum": {
-      "status": "ok",
-      "since": "2026-11-29"
-    },
-    "cathay_pchome_nov": {
-      "status": "ok",
-      "since": "2026-11-29"
-    },
-    "cathay_pchome_nov_cum": {
-      "status": "ok",
-      "since": "2026-11-29"
-    },
-    "cathay_pchome_1111_pcoin": {
-      "status": "gone",
-      "hit": "HTTP 404",
-      "since": "2026-11-30",
-      "fails": 2
-    },
-    "cathay_shopee_motor": {
-      "status": "ok",
-      "since": "2026-11-29"
     },
     "cube_ubereats_anniv": {
       "status": "ok",
@@ -571,70 +369,6 @@
       "status": "ok",
       "since": "2026-11-21"
     },
-    "sinopac_momo_nov_full": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_momo_nov_d11": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_momo_nov_1930": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_pchome_nov_full": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_pchome_nov_d11": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_pchome_nov_1624": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_yahoo_nov_full": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_yahoo_nov_d11": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_yahoo_nov_2430": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_shopee_nov_full": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_shopee_nov_d11": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_shopee_nov_1825": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_coupang_nov_full": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_coupang_nov_d11": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_select_nov_full": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_select_nov_d11": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
     "sinopac_travel_q4": {
       "status": "ok",
       "since": "2026-11-21"
@@ -644,14 +378,6 @@
       "since": "2026-11-21"
     },
     "sinopac_furniture_q4": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "ubot_momo_nov_1922": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "dbs_yahoo_nov": {
       "status": "ok",
       "since": "2026-11-21"
     },
@@ -683,37 +409,9 @@
       "status": "ok",
       "since": "2026-11-21"
     },
-    "fb_momo_nov_cum": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "fb_momo_nov_inst2": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "fb_momo_1113_inst": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "fb_coupang_nov_cum": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "fb_coupang_nov_inst2": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "fb_coupang_1113_inst": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
     "orange1_youth": {
       "status": "ok",
       "since": "2026-11-21"
-    },
-    "kgi_ec_nov_15": {
-      "status": "ok",
-      "since": "2026-11-29"
     }
   }
 }

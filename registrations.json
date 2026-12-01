@@ -139,7 +139,7 @@
    ],
    "schedule": {
     "type": "monthly",
-    "day": 1,
+    "day": 4,
     "time": "12:00",
     "shift": "next",
     "baseDay": 1
@@ -163,7 +163,7 @@
    ],
    "schedule": {
     "type": "monthly",
-    "day": 1,
+    "day": 4,
     "time": "12:00",
     "shift": "next",
     "baseDay": 1
@@ -187,7 +187,7 @@
    ],
    "schedule": {
     "type": "monthly",
-    "day": 1,
+    "day": 4,
     "time": "12:00",
     "shift": "next",
     "baseDay": 1
@@ -1209,7 +1209,7 @@
    ],
    "schedule": {
     "type": "monthly",
-    "day": 1,
+    "day": 4,
     "time": "15:00",
     "shift": "next",
     "baseDay": 1
@@ -1255,7 +1255,7 @@
    ],
    "schedule": {
     "type": "monthly",
-    "day": 1,
+    "day": 4,
     "time": "15:00",
     "shift": "next",
     "baseDay": 1
@@ -1798,7 +1798,7 @@
    ],
    "schedule": {
     "type": "monthly",
-    "day": 1,
+    "day": 4,
     "time": "12:00",
     "shift": "next",
     "baseDay": 1
@@ -4343,7 +4343,7 @@
    "schedule": {
     "type": "monthly",
     "time": "12:00",
-    "day": 1,
+    "day": 4,
     "shift": "next",
     "baseDay": 1
    },

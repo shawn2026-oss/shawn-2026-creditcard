@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "items": [
   {
    "id": "ubot_delivery",
@@ -926,7 +926,9 @@
     "c7",
     "j3",
     "ubear1",
-    "miao1"
+    "miao1",
+    "esun_pi",
+    "esun_poya"
    ],
    "schedule": {
     "type": "once",
@@ -959,21 +961,26 @@
    "from": "2026-11-04",
    "until": "2026-12-31",
    "quota": "每月限 20,000 名",
-   "how": "玉山官網活動頁每月登錄（限正卡），當月登錄只算當月消費；11 月 11/4、12 月 12/1 10:00 開放",
+   "how": "玉山官網活動頁每月 1 日 10:00 開放登錄（限正卡），當月登錄只算當月消費",
    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8053",
    "regUrl": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/identify?PRJCD=ALLACTIV#b",
    "regUrlByMonth": {
-    "2026-11": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/Activity/RegisterEvent?EventId=PP2613&mac=5f0afd1fa9013cf8a938d86f0eba22a5fb886731467d36a2cd50f08e3cb8f973&PRJCD=ACTIVITY",
     "2026-12": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/Activity/RegisterEvent?EventId=PP2614&mac=e95f6eaaf9f026087444ef2156a81867860ed81167e5bfb5d7a9e742bf633851&PRJCD=ACTIVITY"
    },
-   "note": "全盈+PAY 適用通路都算（含全家、繳稅、水電瓦斯），不限金額、不限首綁；全家和繳費只有這 6%，卡片原本的回饋沒有；每歸戶每月 100 點（刷 $1,667）；簽帳金融卡不適用",
+   "note": "全盈+PAY 適用通路都算（含全家、繳稅、水電瓦斯），不限金額、不限首綁；全家和繳費屬非一般消費，沒有卡片原本回饋（UNI 卡在全家可再疊專屬 5% 合計 11%）；每歸戶每月上限 100 點（刷 $1,667）；簽帳金融卡不適用",
    "rids": [
     "c7_pluspay6",
     "j3_pluspay6",
     "ubear1_pluspay6",
     "miao1_pluspay6",
     "esun_pi_pluspay6",
-    "esun_poya_pluspay6"
+    "esun_poya_pluspay6",
+    "c7_pluspay6_ng",
+    "j3_pluspay6_ng",
+    "ubear1_pluspay6_ng",
+    "miao1_pluspay6_ng",
+    "esun_pi_pluspay6_ng",
+    "esun_poya_pluspay6_ng"
    ]
   },
   {
@@ -990,14 +997,17 @@
    "from": "2026-10-01",
    "until": "2026-12-31",
    "quota": "每月限 15,000 名",
-   "how": "玉山官網活動頁每月登錄（限正卡），當月登錄只算當月消費",
+   "how": "玉山官網活動頁每月 1 日 10:00 開放登錄（限正卡），當月登錄只算當月消費",
    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8053",
    "regUrl": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/identify?PRJCD=ALLACTIV#b",
    "regUrlByMonth": {
-    "2026-11": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/Activity/RegisterEvent?EventId=PP2611&mac=9a0f31dbb8e15074a8fcf2a593b822da2268ce92757b342600de799b70181ff9&PRJCD=ACTIVITY",
     "2026-12": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/Activity/RegisterEvent?EventId=PP2612&mac=31a9ec2915599651a7ea848953e9dcb882cbc80ef9a6acc55649242f010f0590&PRJCD=ACTIVITY"
    },
-   "note": "全家門市（含門市繳費、線上全家結帳）不限金額；每歸戶每月可刷 $1,000"
+   "note": "全家便利商店（含門市消費、代收繳費、隨買跨店取）不限金額；每歸戶每月上限 50 點（刷 $1,000），可與玉山卡全盈+PAY 6% 疊加（最高 11%）",
+   "rids": [
+    "c7_family_pluspay5",
+    "bill_c7_3"
+   ]
   },
   {
    "id": "c7_pxmart_wed",

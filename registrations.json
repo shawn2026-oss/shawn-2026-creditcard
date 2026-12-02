@@ -4376,6 +4376,25 @@
    "how": "凱基信用卡活動登錄專區登錄，各平台分開登錄",
    "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shopee",
    "note": "分期累積或單筆滿 $5,000 回 1.5%，每戶上限 $500；行動支付、第三方支付不計；每戶每月擇優回饋一次"
+  },
+  {
+   "id": "orange1_ipass_green5",
+   "title": "王道橘卡 綁 iPASS MONEY 付款 5% 一卡通綠點",
+   "cids": [
+    "orange1"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2026-08-01",
+   "until": "2026-12-31",
+   "quota": "每月限 1,000 名（依消費順序）",
+   "how": "免登錄；須於消費當月底前在 iPASS MONEY App 首頁「一卡通綠點」專區同意加入綠點（一次），錢包帳戶 → 支付工具 → 綁定王道簽帳金融卡",
+   "url": "https://www.o-bank.com/retail/event/event-compaign",
+   "note": "每人每月可刷 $2,000（上限 100 點，1 點折 1 元）；單筆滿 $300 可與「刷支付 +5%」同筆疊加",
+   "rids": [
+    "orange1_ipass5"
+   ]
   }
  ]
 }

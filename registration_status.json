@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:48:23.310Z",
+  "updated": "2026-12-02T23:02:47.018Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -321,10 +321,6 @@
       "status": "ok",
       "since": "2026-11-09"
     },
-    "ubot_shopee_nov_1825": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
     "dbs_dining_lottery": {
       "status": "ok",
       "since": "2026-11-09"
@@ -412,6 +408,10 @@
     "orange1_youth": {
       "status": "ok",
       "since": "2026-11-21"
+    },
+    "orange1_ipass_green5": {
+      "status": "ok",
+      "since": "2026-12-03"
     }
   }
 }

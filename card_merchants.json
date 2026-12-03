@@ -1,5 +1,5 @@
 {
-  "version": "2026Q4.1",
+  "version": "2026Q4.2",
   "updated": "2026-12-04",
   "cards": {
     "cube1": {
@@ -31,9 +31,41 @@
             "level2",
             "level3"
           ],
-          "valid_from": "2026-01-01",
-          "valid_until": "2026-06-30",
+          "valid_from": "2026-07-01",
+          "valid_until": "2026-12-31",
           "groups": [
+            {
+              "label_full": "網購平台",
+              "label_short": "網購平台",
+              "merchants": [
+                "蝦皮購物",
+                "momo購物網",
+                "PChome 24h購物",
+                "小樹購"
+              ]
+            },
+            {
+              "label_full": "國際電商",
+              "label_short": "國際電商",
+              "merchants": [
+                "Coupang酷澎(台灣)",
+                "淘寶",
+                "天貓"
+              ]
+            },
+            {
+              "label_full": "數位/串流平台",
+              "label_short": "數位/串流平台",
+              "merchants": [
+                "Apple 媒體服務",
+                "Google Play",
+                "Disney+",
+                "Netflix",
+                "Spotify",
+                "YouTube Premium",
+                "Max"
+              ]
+            },
             {
               "label_full": "AI工具",
               "label_short": "AI工具",
@@ -49,37 +81,6 @@
                 "Perplexity",
                 "Speak"
               ]
-            },
-            {
-              "label_full": "數位/串流平台",
-              "label_short": "串流平台",
-              "merchants": [
-                "Apple 媒體服務",
-                "Google Play",
-                "Disney+",
-                "Netflix",
-                "Spotify",
-                "YouTube Premium",
-                "Max"
-              ]
-            },
-            {
-              "label_full": "網購平台",
-              "label_short": "網購",
-              "merchants": [
-                "蝦皮購物",
-                "momo購物網",
-                "PChome 24h購物(不含儲值及電子票券)",
-                "小樹購(不含電子票券)"
-              ]
-            },
-            {
-              "label_full": "國際電商",
-              "label_short": "國際電商",
-              "merchants": [
-                "Coupang 酷澎(台灣)",
-                "淘寶/天貓"
-              ]
             }
           ]
         },
@@ -92,35 +93,35 @@
             "level2",
             "level3"
           ],
-          "valid_from": "2026-01-01",
-          "valid_until": "2026-06-30",
+          "valid_from": "2026-07-01",
+          "valid_until": "2026-12-31",
           "groups": [
             {
-              "label_full": "國內指定百貨",
-              "label_short": "百貨",
+              "label_full": "國內百貨",
+              "label_short": "國內百貨",
               "merchants": [
-                "遠東SOGO百貨",
+                "遠東SOGO",
                 "遠東Garden City",
                 "新光三越",
                 "遠東百貨",
                 "台北101",
                 "BELLAVITA",
                 "微風廣場",
-                "統一時代台北店(不含DREAM PLAZA)",
+                "統一時代台北店 (不含DREAM PLAZA)",
                 "誠品生活",
                 "ATT 4 FUN",
                 "京站",
                 "美麗華",
                 "NOKE忠泰樂生活",
                 "大葉高島屋",
-                "Mitsui Shopping Park LaLaport(南港、台中)",
+                "LaLaport (南港/台中)",
                 "宏匯廣場",
-                "台茂購物中心",
-                "大江國際購物中心",
-                "Big City遠東巨城購物中心",
-                "中友百貨",
+                "台茂",
+                "大江國際",
+                "Big City遠東巨城",
+                "中友",
                 "廣三SOGO",
-                "南紡購物中心",
+                "南紡",
                 "耐斯廣場",
                 "夢時代",
                 "漢神百貨",
@@ -132,11 +133,11 @@
                 "太平洋百貨",
                 "華泰名品城",
                 "SKM Park",
-                "MITSUI OUTLET PARK(林口、台中港、台南)"
+                "MITSUI OUTLET PARK (林口/台中港/台南)"
               ]
             },
             {
-              "label_full": "國內外送平台",
+              "label_full": "外送",
               "label_short": "外送",
               "merchants": [
                 "Uber Eats",
@@ -144,15 +145,15 @@
               ]
             },
             {
-              "label_full": "國內餐飲",
+              "label_full": "餐飲",
               "label_short": "餐飲",
               "merchants": [
-                "國內餐飲(不含餐券)",
+                "國內餐飲 (不含餐券)",
                 "連鎖速食-麥當勞"
               ]
             },
             {
-              "label_full": "國內藥妝",
+              "label_full": "藥妝",
               "label_short": "藥妝",
               "merchants": [
                 "康是美",
@@ -170,30 +171,31 @@
             "level2",
             "level3"
           ],
-          "valid_from": "2026-01-01",
-          "valid_until": "2026-06-30",
+          "valid_from": "2026-07-01",
+          "valid_until": "2026-12-31",
           "groups": [
             {
-              "label_full": "指定海外消費",
-              "label_short": "海外",
+              "label_full": "海外消費",
+              "label_short": "海外消費",
               "merchants": [
-                "海外實體消費(含國外餐飲、飯店到店付款等)"
+                "海外實體消費 (含國外餐飲",
+                "飯店到店付款等)"
               ]
             },
             {
-              "label_full": "日本指定遊樂園",
+              "label_full": "日本樂園",
               "label_short": "日本樂園",
               "merchants": [
-                "東京迪士尼樂園",
-                "東京華納兄弟哈利波特影城",
-                "大阪環球影城(USJ)"
+                "東京迪士尼",
+                "哈利波特影城",
+                "大阪環球影城 (USJ)"
               ]
             },
             {
-              "label_full": "指定國內外交通",
+              "label_full": "交通",
               "label_short": "交通",
               "merchants": [
-                "Apple錢包指定交通卡 (SUICA、PASMO、ICOCA)",
+                "Apple錢包交通卡 (SUICA/PASMO/ICOCA)",
                 "Uber",
                 "Grab",
                 "台灣高鐵",
@@ -205,7 +207,7 @@
               ]
             },
             {
-              "label_full": "指定航空公司",
+              "label_full": "航空",
               "label_short": "航空",
               "merchants": [
                 "中華航空",
@@ -216,22 +218,22 @@
                 "樂桃航空",
                 "阿聯酋航空",
                 "酷航",
-                "捷星航空",
+                "捷星",
                 "日本航空",
                 "ANA全日空",
-                "亞洲航空",
+                "亞航",
                 "聯合航空",
-                "新加坡航空",
-                "越捷航空",
+                "新航",
+                "越捷",
                 "大韓航空",
                 "達美航空",
                 "土耳其航空",
                 "卡達航空",
-                "法國航空"
+                "法航"
               ]
             },
             {
-              "label_full": "指定飯店住宿",
+              "label_full": "飯店",
               "label_short": "飯店",
               "merchants": [
                 "國內飯店住宿",
@@ -241,34 +243,34 @@
               ]
             },
             {
-              "label_full": "指定旅遊/訂房平台",
-              "label_short": "訂房平台",
+              "label_full": "訂房/票券",
+              "label_short": "訂房/票券",
               "merchants": [
                 "KKday",
                 "Klook",
                 "Agoda",
                 "Airbnb",
                 "Booking.com",
-                "Trip.com",
-                "ezTravel易遊網"
+                "Trip.com"
               ]
             },
             {
-              "label_full": "指定旅行社",
+              "label_full": "旅行社",
               "label_short": "旅行社",
               "merchants": [
-                "雄獅旅遊",
-                "可樂旅遊",
-                "東南旅遊",
-                "五福旅遊",
-                "燦星旅遊",
-                "山富旅遊",
+                "易遊網",
+                "雄獅",
+                "可樂",
+                "東南",
+                "五福",
+                "燦星",
+                "山富",
                 "長汎假期",
-                "鳳凰旅行社",
-                "Ezfly易飛網",
+                "鳳凰",
+                "Ezfly",
                 "理想旅遊",
-                "永利旅行社",
-                "三賀旅行社"
+                "永利",
+                "三賀"
               ]
             }
           ]
@@ -278,57 +280,62 @@
           "value": "select",
           "rate_type": "fixed",
           "rate": 0.02,
-          "valid_from": "2026-01-01",
-          "valid_until": "2026-06-30",
+          "valid_from": "2026-07-01",
+          "valid_until": "2026-12-31",
           "groups": [
             {
-              "label_full": "充電站",
-              "label_short": "充電",
+              "label_full": "超商",
+              "label_short": "超商",
+              "merchants": [
+                "7-ELEVEN 實體門市",
+                "全家便利商店 實體門市"
+              ]
+            },
+            {
+              "label_full": "超市/量販",
+              "label_short": "超市/量販",
+              "merchants": [
+                "全聯福利中心 實體門市 (不含大全聯)",
+                "家樂福",
+                "LOPIA台灣"
+              ]
+            },
+            {
+              "label_full": "生活家居",
+              "label_short": "生活家居",
+              "merchants": [
+                "IKEA宜家家居"
+              ]
+            },
+            {
+              "label_full": "加油",
+              "label_short": "加油",
+              "merchants": [
+                "台灣中油直營站"
+              ]
+            },
+            {
+              "label_full": "充電/停車",
+              "label_short": "充電/停車",
               "merchants": [
                 "U-POWER",
                 "EVOASIS",
                 "EVALUE",
                 "TAIL",
-                "iCharging"
+                "iCharging",
+                "車麻吉 (不含加油)",
+                "uTagGo (不含月租停車)"
               ]
             },
             {
-              "label_full": "停車費",
-              "label_short": "停車",
+              "label_full": "不適用",
+              "label_short": "不適用",
               "merchants": [
-                "車麻吉(不含加油、充電)",
-                "uTagGo(不含月租停車)"
-              ]
-            },
-            {
-              "label_full": "量販超市",
-              "label_short": "量販",
-              "merchants": [
-                "家樂福",
-                "LOPIA台灣",
-                "全聯福利中心 實體門市(不含大全聯)"
-              ]
-            },
-            {
-              "label_full": "指定加油",
-              "label_short": "加油",
-              "merchants": [
-                "台灣中油-直營站"
-              ]
-            },
-            {
-              "label_full": "指定超商",
-              "label_short": "超商",
-              "merchants": [
-                "7-ELEVEN (7-11) 實體門市",
-                "全家便利商店 實體門市"
-              ]
-            },
-            {
-              "label_full": "生活家居",
-              "label_short": "家居",
-              "merchants": [
-                "IKEA宜家家居"
+                "全支付綁卡交易",
+                "PX Pay線上購物/儲值",
+                "全聯小時達",
+                "全聯全電商",
+                "大全聯"
               ]
             }
           ]
@@ -747,6 +754,52 @@
                     "GU網路商店"
                   ]
                 }
+              ]
+            }
+          ]
+        },
+        "fpg": {
+          "name": "fpg",
+          "value": "fpg",
+          "valid_from": "2026-07-01",
+          "valid_until": "2026-12-31",
+          "groups": [
+            {
+              "label_full": "加油站",
+              "label_short": "加油站",
+              "merchants": [
+                "台塑石油",
+                "台亞加油站",
+                "福懋加油站",
+                "統一速邁樂 (限本島)"
+              ]
+            },
+            {
+              "label_full": "健康生活",
+              "label_short": "健康生活",
+              "merchants": [
+                "台塑生醫",
+                "長庚生技",
+                "台塑蔬菜 實體門市",
+                "台塑購物網"
+              ]
+            },
+            {
+              "label_full": "指定超商",
+              "label_short": "指定超商",
+              "merchants": [
+                "7-ELEVEN",
+                "全家",
+                "萊爾富 (實體門市)"
+              ]
+            },
+            {
+              "label_full": "不適用",
+              "label_short": "不適用",
+              "merchants": [
+                "網路交易",
+                "儲值",
+                "電子/第三方支付綁卡掃碼 (icash Pay/街口/LINE Pay 等)；須實體卡或綁 Apple/Samsung/Google/台塑石油 Pay"
               ]
             }
           ]
@@ -1516,97 +1569,122 @@
           ]
         }
       }
+    }
+  },
+  "descriptions": {
+    "bot1_1": {
+      "text": "食品/餐廳：成真咖啡、八百金(臺灣藍鵲茶與石虎米)、鮮乳坊、唐氏症烘焙坊(愛不囉嗦)、直接跟農夫買、里仁、聖德科斯、棉花田、永豐餘生技GREEN&SAFE\n服飾/購物：House of Story Wear永續百貨、點點善、泥研製所、CCILU馳綠22製夢所、好日子、印花樂、FYNE\n家居用品：綠藤生機、仁舟淨塑、愛皂事、O'right歐萊德、淨毒五郎、inna Organic童顏有機\n綠色交通：Gogoro、iRent、GoShare、WeMo\n旅宿：煙波大飯店、雲品溫泉酒店日月潭、捷絲旅、晶泉丰旅\n限實體店面或官方網站交易，排除百貨、店中櫃、複合店、商場直營門市及第三方串接之商城交易"
     },
-    "fb1": {
-      "name": "一銀 icash 聯名卡",
-      "sections": {
-        "seven_eleven": {
-          "name": "7-ELEVEN",
-          "value": "seven_eleven",
-          "groups": [
-            {
-              "label_full": "7-ELEVEN",
-              "label_short": "7-11",
-              "merchants": [
-                "7-ELEVEN"
-              ]
-            }
-          ]
-        },
-        "dining": {
-          "name": "指定餐飲",
-          "value": "dining",
-          "groups": [
-            {
-              "label_full": "指定餐飲 (8家)",
-              "label_short": "餐飲",
-              "merchants": [
-                "星巴克",
-                "Mister Donut",
-                "酷聖石",
-                "Semeur聖娜",
-                "21風味館",
-                "Q Burger",
-                "萬波",
-                "一之軒"
-              ]
-            }
-          ]
-        },
-        "mobile_pay": {
-          "name": "指定便利支付",
-          "value": "mobile_pay",
-          "groups": [
-            {
-              "label_full": "指定行動支付 (6個)",
-              "label_short": "便利支付",
-              "merchants": [
-                "icashPay(排除7-11)",
-                "全支付(排除全聯)",
-                "HGPAY",
-                "中油PAY",
-                "家樂福PAY",
-                "寶雅pay"
-              ]
-            }
-          ]
-        },
-        "transit": {
-          "name": "icash Pay 交通",
-          "value": "transit",
-          "groups": [
-            {
-              "label_full": "指定計程車隊",
-              "label_short": "計程車",
-              "merchants": [
-                "台灣大車隊",
-                "大都會車隊",
-                "yoxi車隊"
-              ]
-            },
-            {
-              "label_full": "指定停車場站",
-              "label_short": "停車場",
-              "merchants": [
-                "嘟嘟房停車場",
-                "俥亭停車",
-                "日月亭停車場",
-                "宜舍停車場",
-                "uTagGo合作停車場(限支援線上付)",
-                "臺南智慧停車柱"
-              ]
-            },
-            {
-              "label_full": "指定加油站",
-              "label_short": "加油站",
-              "merchants": [
-                "速邁樂(限人工島,不含金門站)",
-                "台灣中油(限人工島,限直營站)"
-              ]
-            }
-          ]
-        }
-      }
+    "c1": {
+      "text": "(1) 指定娛樂平台：\nApp Store (帳單顯示 APPLE.COM；買 Apple 硬體不算), Google Play, Garena, GASH, MyCard, Nintendo, PlayStation, Steam, 巴哈姆特, Logitech, NOVA, 三創生活園區, 寬宏售票, KKTIX, 年代售票, 拓元售票\n(2) 潮玩動漫：\nAnimate, 野獸國, POPMART, 鼎美玩具, KHTOY, TOYSNAP, 東海模型\n(3) 影音串流平台：\nYouTube Premium, Netflix, Disney+, Spotify, Twitch, TikTok, 愛奇藝, Catchplay, KKBOX, KKTV, LiTV\n(4) 生活補給通路：\nUberEats, foodpanda, 麥當勞, 肯德基, 摩斯漢堡, 拿坡里, Pizzahut, 蝦皮, 淘寶"
+    },
+    "c12": {
+      "text": "(1) 網購：蝦皮購物、momo購物網、PChome線上購物、淘寶、東森購物、YAHOO奇摩購物中心、friDay購物、台灣樂天、生活市集、Amazon、Coupang酷澎\n(2) 百貨：漢神巨蛋、漢神百貨、遠東SOGO、遠東百貨\n(3) 日本：日本實體消費且交易幣別為日幣\n(4) 行動支付：全支付（綁定本卡之一般消費，不含全聯/大全聯/超商/繳費）\n已分期交易不享任何回饋（0%）\n透過 LINE Pay 等第三方支付可能無法辨識商店名稱，恕不回饋"
+    },
+    "c12g": {
+      "text": "【Green 食】\n星巴克、路易莎咖啡、藏壽司、摩斯漢堡、築間幸福鍋物、義美食品、馬可先生麵包坊、miacucina、小小樹食、陽明春天、屋馬餐廳、熱浪島南洋蔬食茶堂、草蔬宴義式蔬食、原素食府、三個傻瓜印度蔬食餐廳、東風新意餐廳、養心茶樓、山海樓、農人餐桌、一之軒\n\n【Green 宿】\n捷絲旅、台北晶華酒店、北投/礁溪晶泉丰旅、蘭城/台南/太魯閣晶英酒店、承億酒店/文旅、煙波大飯店、翰品酒店、希爾頓酒店、國賓大飯店、福容大飯店、新驛旅店、兆品酒店、圓山大飯店、城市商旅、遠雄悅來大飯店、凱撒大飯店、老爺酒店\n\n【Green 遊】\n影城:威秀影城、新光影城、喜樂時代影城\n售票系統:寬宏售票、KKTIX、拓元售票、年代售票\n出遊:ChargeSPOT\n\n【Green 購】\n3C家電:全國電子、STUDIO A、Straight A\n綠色生活:家樂福(萬家福、樂家康)、愛買\n綠色時尚:UNIQLO、H&M、ZARA、GU、GAP、NET\n有機商店:O'right歐萊德、AESOP、10/10 hope、Green&Safe、台灣主婦聯盟、里仁、棉花田生機園地、聖德科斯、義美生機、統一生機、綠藤生機、茶籽堂、艾瑪絲AROMASE、長庚生技、大研生醫、營養師輕食、安永鮮物、野菜村有機生活館、無毒的家、無毒農、健康食彩、直接跟農夫買\n\n【Green 行】\n大眾運輸:臺北捷運、新北捷運、桃園捷運、臺中捷運、高雄捷運\n綠色交通:iRent、GoSmart、GoShare、Gogoro Network、Wemo Scooter、LINE GO、TESLA充電費、宏碁智通、裕電俥電(YES!來電)、全國特急電、特爾電力、華城EVALUE、SharkParking蝦趴、ZOCHA、BEGIN、EVOASIS充電費用、eMoving、eMoving電池資費\n\n【Green 其他】\n綠色支付:悠遊付\n綠色公益:荒野保護協會、社團法人臺灣寶島淨鄉團、財團法人臺灣海洋保育與漁業永續基金會"
+    },
+    "c2_1": {
+      "text": "2026 下半年（官網 7/1~12/31，需電子化帳單）\n(1) 蔬食餐廳：仙桃素、鈺善閣、祥和蔬食料理、曙光居、毛蔬亞洲蔬食、MIACUCINA、小小樹食、陽明春天、寬心園、養心茶樓、熱浪島南洋蔬食茶堂、原素食府\n(2) 電動車充/換電：EVALUE、EVOASIS、台灣特斯拉（官網/App 充電）、全國特急電、Gogoro App 資費方案、eMoving\n(3) 共享交通：iRent、GoShare、WeMo Scooter\n(4) 生機選品：聖德科斯、里仁、棉花田、台灣主婦聯盟、安永鮮物、GREEN&SAFE、野菜村、直接跟農夫買、甘樂文創、鮮乳坊、茶籽堂、AESOP、10/10 HOPE、歐萊德、綠藤生機（排除百貨店、店中店）\n(5) 綠色捐贈：臺灣野灣野生動物保育協會、黑潮海洋文教基金會、台灣重新思考環境教育協會、荒野保護協會、台灣千里步道協會、看見齊柏林基金會、主婦聯盟環境保護基金會\n百貨/商場內或第三方串接的交易，帳單沒顯示店名就不算"
+    },
+    "c2_2": {
+      "text": "台灣聯通、詮營、ViVi PARK、嘟嘟房、車麻吉\n(每日1次、每次2小時、每月最高5次)"
+    },
+    "c3": {
+      "text": "行動支付\nApple Pay、Google Pay、Samsung Pay、Garmin Pay\n運動健身\nWorld Gym、健身工廠、Curves、運動中心、Anytime Fitness、DAZN、喬山健康科技(限街邊實體門市)、Welltivity 數位大健康生活平台、喬山生機、Nuli女力APP(限官網刷卡訂閱)、摩曼頓、超核心健身中心\n醫藥保健\n屈臣氏、康是美、寶雅、好心肝健檢中心、杏一藥局、大樹藥局、丁丁藥局、新高橋藥局\n電競娛樂\nApp Store、Google Play 商店應用程式、Nintendo、PlayStation、Steam"
+    },
+    "c4_1": {
+      "text": "2026 下半年「理想生活」（7/1~12/31，每月需在將來銀行 App 登錄，不能補登）\n(1) 國外消費：消費國別非台灣或幣別非台幣\n(2) 旅遊交通：ezTravel 易遊網、KKday、55688 台灣大車隊、高鐵（含高鐵 App 線上刷卡）\n(3) 國內行動支付：LINE Pay、街口支付、icash Pay\n(4) 國內日常：餐飲（MCC 5811/5812/5814/5462）、Uber Eats、foodpanda\n(5) 娛樂數位：Apple 媒體服務、Google Play\n單筆滿 $1,000 加碼 45 點，每月上限 225 點（5 筆）\n不含一卡通自動加值、繳費稅平台、NCCC 小額支付特店"
+    },
+    "c4_2": {
+      "text": "(1) 海外及航空：消費國別非台灣或幣別非台幣、航空 MCC 3000~3350/4511/4723 (星宇、華航、長榮、國泰、虎航、阿聯酋、酷航、樂桃、捷星、日航、ANA、亞航、聯合、越捷、大韓、達美、土耳其、卡達、法航)\n(2) 旅行社：易遊網、雄獅、可樂、東南、五福、燦星、山富、長汎、鳳凰、易飛網、理想、永利、三賀"
+    },
+    "c5": {
+      "text": "指定通路 (需綁定 LINE Pay，請款名稱需出現「連加*」或「連支*」)：\n餐飲：王品集團、三商集團、輕井澤集團、海底撈、築間、春水堂、壽司郎、爭鮮、八方雲集、麥當勞、肯德基、摩斯漢堡、漢堡王、星巴克、路易莎、cama、50嵐、得正、麻古茶坊、可不可熟成紅茶\n藥妝：屈臣氏、寶雅、唐吉訶德、大樹、杏一、丁丁、佑全、躍獅\n家居寵物：IKEA、Hola、小北百貨、汪喵星球、東森寵物、咕咕G、魚中魚、寵物公園\n運動：迪卡儂、鞋全家福、摩曼頓\n部分店家的線上、百貨商場、店中店門市不適用；每月總回饋池 100 萬點，額滿提前結束"
+    },
+    "c6": {
+      "text": "★ 行動支付：LINE Pay、街口支付、icash Pay (含APP內繳費)\n★ 海外消費：含實體及線上交易 (需非台幣/非台灣)\n★ 機票：國內外航空公司 (限透過航空公司官網購買)"
+    },
+    "c7": {
+      "text": "統一時代百貨台北店、DREAM PLAZA、新光三越百貨、icash Pay、悠遊付、蝦皮購物"
+    },
+    "c8_1": {
+      "text": "(1) 指定寵物連鎖：寵物公園、東森寵物、魚中魚、凱朵寵物、貓狗隊長、毛孩市集、金吉利、好狗命、好狗運、金王子、愛貓園、大樹寵物、福壽寵物旗艦館\n(加碼每月可刷$4,210，免當期滿$3,000)\n(2) 2026 新增品牌：汪喵星球、怪獸部落、超凝小姐、Hero Mama\n(3) 醫療與美容：獸醫診所、動物醫院、寵物旅館、寵物美容 (MCC 0742, 5995)"
+    },
+    "c8_2": {
+      "text": "(1) 百貨/Outlet：遠東百貨、SOGO、巨城、大遠百、南紡、夢時代、skmpark、尚順、大魯閣(湳雅)、桃知道、大江、台茂、新月、遠雄、宏匯、CITYLINK、美麗華、大葉高島屋、統一時代、故宮、秀泰、環球、IKEA、麗寶、LaLaport\n(2) 超市量販/生機：愛買、家樂福、美廉社、小北、大買家、喜互惠、棉花田、聖德科斯、永豐餘生技、里仁、台灣主婦聯盟、健康食彩、安麗、葡眾、美樂家\n(3) 交通電信：國內加油(中油/台亞/台塑)、gogoro、Tesla、台灣大車隊、yoxi、Uber(台灣)、GoShare、iRent、WeMo、遠傳/台哥大帳單\n(4) 教育/書店：台灣蔦屋、誠品、博客來、金石堂、巨匠、聯成、朱宗慶、雲門"
+    },
+    "c8_3": {
+      "text": "(1) 國內餐廳：國內各大指定餐廳 (MCC 5811, 5812, 5813, 5814)\n(2) 婦幼藥局/居家：大樹、杏一、維康、躍獅、卡多摩、宜兒樂、營養銀行、麗兒采家、媽咪樂居家服務、潔客幫\n(3) 運動健身：佐登妮絲、健身工廠、World Gym、BEING spa、BEING sport、Curves可爾姿"
+    },
+    "cathay_am": {
+      "text": "【國外】非台幣一般交易（海外實體、外幣線上消費皆算）\n【旅遊】雄獅旅遊、東南旅遊、可樂旅遊、易遊網、KKday、Klook、國泰航空、台灣虎航、星宇航空\n【免稅】昇恆昌、采盟\n【生活】屈臣氏、蝦皮購物、寶雅、台灣高鐵、台灣中油、台亞加油站、星巴克\n【娛樂】World Gym、健身工廠、威秀影城、秀泰影城、國賓影城、拓元售票、寬宏售票、年代售票、牛耳藝術售票\n活動期間 2025/12/10～2026/12/31"
+    },
+    "dbs1": {
+      "text": "Tesla充電資費、Gogoro(含PBGN)電池資費\n社會企業：鮮乳坊、茶籽堂、nextdoorfresh、直接跟農夫買、玩轉學校、甘樂文創、禾乃川、馳綠、艾瑪絲、覺亞、EVOPURE+優織隆、綠藤、藍鵲茶、銀色大門、多扶假期、淨毒五郎"
+    },
+    "feib1_1": {
+      "text": "百貨超市：SOGO、遠百、巨城、遠企、愛買、city'super\n網購：momo購物網、蝦皮購物、coupang酷澎\n服飾：ZARA、UNIQLO、NET、H&M\n藥妝：屈臣氏、康是美、寶雅\n行動支付：LINE Pay消費"
+    },
+    "hsbc_live": {
+      "text": "【網購】\n蝦皮購物、momo購物網、PChome、Yahoo購物、博客來、東森購物、GOMAJI、eBay、Amazon（依 MCC 判定，不保證每家都算）\n\n【百貨/購物中心】\n新光三越、SOGO、遠東SOGO、遠東百貨、遠東巨城、微風廣場、京站、台北101、大遠百、統一時代百貨、美麗華、大葉高島屋、漢神百貨、漢神巨蛋、漢神名店百貨、環球購物中心、秀泰生活、華泰名品城、誠品生活、LaLaport、三井Outlet、夢時代、宏匯廣場、南紡、台茂、CITYLINK、SKM Park、太平洋百貨、ATT 4 FUN、中友百貨、遠企購物中心、麗寶OUTLET、比漾廣場、大江國際購物中心、GLOBAL MALL、義大世界、寶雅、遠雄廣場\n\n【電影院】\n威秀影城、國賓影城、新光影城、喜樂時代影城、秀泰影城、日新威秀\n\n【主題樂園】\n六福村、麗寶樂園、香港迪士尼樂園、東京迪士尼、大阪環球影城\n\n也適用餐飲 (MCC 5441/5499/5812/5813/5814)，不含 foodpanda、Uber Eats\n不含：第三方支付 (街口/LINE Pay 等) 綁卡交易\n綁 Apple Pay/Google Pay/Samsung Pay 在指定通路只有 0.88%，要用實體卡刷\n歐盟與英國實體消費不適用加碼"
+    },
+    "hsbc_titan": {
+      "text": "【行動支付】街口支付、PayPal\n【外送】Uber Eats\n【網購】momo購物網、Amazon、ASOS、HERMES、SELFRIDGES、Shopbop、MYTHERESA、eBay、Farfetch、GMARKET、DOKODEMO\n【訂房】Agoda、Booking.com\n【影音訂閱】Netflix、Disney+、YouTube、Spotify\n【遊戲】Nintendo\n限實體卡或感應刷卡，不含第三方支付綁卡"
+    },
+    "ileo1_digitalSub": {
+      "text": "Netflix, ChatGPT, Disney+, YouTube Premium, Microsoft 365, Gemini, Perplexity, NotebookLM\n基本 2% + 加碼 5% = 共 7%\n需每月登錄, 限量名額"
+    },
+    "ileo1_specified": {
+      "text": "愛支付：LINE Pay、街口支付\n愛數位：中華電信、台灣大哥大、遠傳、神腦、iTunes、Netflix、ChatGPT、Disney+\n愛購物：momo購物網、蝦皮購物、YAHOO奇摩、PChome、東森購物、Amazon、eBay、誠品、博客來、屈臣氏、康是美、寶雅\n愛饗樂：海外外幣消費、旅行社、航空公司、昇恆昌、KKday、Klook、foodpanda、Uber Eats"
+    },
+    "j2": {
+      "text": "(1) 服飾：UNIQLO、GU、思夢樂、GLOBAL WORK、niko and …、LOWRYS FARM、LAKOLE、studio CLIP、repipi armario、HARE、Heather、PAGEBOY、RAGEBLUE、LEPSIM、JEANASIS\n(2) 生活/藥妝：DAISO大創、Standard Products、THREEPPY、日藥本舖、松本清、Tomod's、札幌藥妝、TSUTAYA BOOKSTORE、HANDS台隆手創館、宜得利家居"
+    },
+    "j2_hotShop": {
+      "text": "(1) 便利商店：7-ELEVEN、FamilyMart、LAWSON\n(2) 遊樂園：東京迪士尼、大阪環球影城（不含園外街邊店、附屬飯店、官網購票）\n(3) 百貨公司：永旺 AEON、三越、高島屋\n(4) 量販：BIC CAMERA、Yodobashi、唐吉訶德\n不含網路交易；帳單需顯示上述商店名稱"
+    },
+    "j3": {
+      "text": "(1) 熊好遊 (交通/住宿)：交通IC卡：SUICA、PASMO、ICOCA / 自駕租車：TOYOTA、Times、NIPPON、OTS、ORIX / 鐵路/航空：JR、日本航空 / 住宿：樂天旅遊、東橫INN、星野集團\n(2) 熊好玩 (樂園)：東京迪士尼、哈利波特影城、日本環球影城、豪斯登堡、九州非洲獅樂園、名古屋樂高樂園、吉伊卡哇樂園\n(3) 熊好吃 (餐飲)：勝烈亭、敘敘苑、牛角、力丸燒肉、六歌仙、shake shack、DOUTOR、Fuglen、鳥貴族、一蘭拉麵、松屋、SUKIYA、壽司郎、藏壽司\n(4) 熊好買 (購物)：BicCamera、Yodobashi、松本清、唐吉軻德、大國藥妝、無印良品、MITSUI購物園區、UNIQLO、GU"
+    },
+    "j4": {
+      "text": "(1) 國外實體：非台灣地區且非台幣之一般交易\n(2) 指定網購：Suica/PASMO/ICOCA儲值、大國藥妝、Sugi藥妝、Rakuten、Mercari、Amazon、iHerb、Selfridge、eBay、淘寶、Gmarket、Olive Young\n(3) 旅遊通路：航空公司、旅行社、Booking.com、Agoda、Hotels.com、Expedia、Trip.com、Airbnb、Klook、KKday、Trivago、AsiaYo"
+    },
+    "kgi1_mobilePay": {
+      "text": "12 種行動支付：Apple Pay、Google Pay、LINE Pay、街口支付、Pi拍錢包、悠遊付、OPEN錢包、橘子支付、icash Pay、歐付寶、全盈+PAY、全支付\nGoogle Pay 限感應（請款明細 GOP 開頭），Google Play 等填卡號交易不算\n不含：透過行動支付的超商、停車費；全聯福利中心"
+    },
+    "miao1_1": {
+      "text": "「享樂生活」單筆滿額 10% 加碼活動已於 2026/6/30 結束，2026 下半年未續辦。"
+    },
+    "miao1_2": {
+      "text": "「享樂假期」單筆滿額 10% 加碼活動已於 2026/6/30 結束，2026 下半年未續辦。"
+    },
+    "miao1_3": {
+      "text": "「享樂網購 / 3C」單筆滿額 10% 加碼活動已於 2026/6/30 結束，2026 下半年未續辦。"
+    },
+    "op1_channel": {
+      "text": "超商：7-11、全家實體門市 (實體卡/LINE Pay/OPEN錢包/icash Pay/FamiPay/全盈+PAY/Apple Pay/Google Pay/Samsung Pay；代收繳費、稅費不算)\n加油：中油、台塑、全國加油站、台亞、福懋、速邁樂 (不限特定站點，含自助)\n行車服務：Gogoro、USPACE、UDRIVE悠駕租車、MyCharge、WeMo、iRent、GoShare\nDCB代收：App Store、Google Play、Netflix、YouTube Premium、KKBOX、Max\n影音：MyVideo、GeForce NOW、Nintendo、Steam、Disney+\n指定AI：ChatGPT、Gemini、Perplexity、Copilot、Grok\n其他：myfone 門市、海外消費（不含歐洲經濟區實體商店）"
+    },
+    "scsb_minions_cinema": {
+      "text": "六大指定影城：威秀影城、秀泰影城、新光影城、國賓影城、in89豪華影城、喜樂時代影城\n國賓影城現場購票要刷 LINE Pay 才算\n消費當下要已經設定上海商銀帳戶自動扣繳卡費"
+    },
+    "scsb_minions_transit": {
+      "text": "Apple Pay 一次付清：高鐵、臺鐵、台北捷運、新北捷運（含淡海輕軌、環狀線）、桃園捷運、台中捷運、高雄捷運\nApple 錢包交通卡儲值：Suica、ICOCA、PASMO\n不含：悠遊卡自動加值、TPASS 通勤月票"
+    },
+    "sunny1_mobilePay": {
+      "text": "行動支付：LINE Pay、街口支付、台灣 Pay、悠遊付\n外送平台：foodpanda、Uber Eats\n不含便利商店、停車場、麥當勞等小額支付特店，也不含繳費稅與公用事業代繳"
+    },
+    "ubear1_1": {
+      "text": "(1) 行動支付：LINE Pay、街口支付、全支付(繳費及全聯不適用)、全盈+PAY、Pi拍錢包、橘子支付、悠遊付\n(2) 電商平台：momo購物網、蝦皮、PChome、Yahoo、博客來、淘寶、Amazon\n(3) 訂房旅遊：Booking.com、Agoda、Hotels.com、Klook、KKday、高鐵線上購票\n(4) 外送/交通：Uber Eats、foodpanda、Uber、台灣大車隊APP\n(5) 其他線上消費：iCloud、Google Play、Apple媒體服務\n不含：超商、保費、小額支付平台、指定數位訂閱平台\n分期零利率僅享加碼2%，無基本1%"
+    },
+    "ubear1_2": {
+      "text": "Netflix、ChatGPT、Gemini、Steam、Nintendo、PlayStation\nGoogle One / Google Services 也算訂閱\nSpotify 已於 2025/9 移除"
+    },
+    "ubot_lb": {
+      "text": "網購：MOMO、PChome（不含商店街）、蝦皮、淘寶、酷澎\n影音：Netflix、Disney+、Spotify、KKBOX、LINE TV、KKTV、CatchPlay\n遊戲：Steam、PlayStation、Nintendo、Blizzard、Garena、MyCard\n購票：tixCraft 拓元、KKTIX\n海外網購(如淘寶)：選「國外消費」+ 勾「指定通路」可疊到 5.5%"
+    },
+    "ubot_m_travel": {
+      "text": "航空：國內外航空（依收單商店刷卡授權型態判定）\n旅遊平台：Klook、KKday、Funnow、萬達通\n訂房網：國內飯店（系統判定）、Booking.com、Agoda、Hotels.com、Expedia、Trip.com、AsiaYo、ezTravel、Airbnb\n台鐵：台鐵購票（不含高鐵）\n指定客運：國光、統聯、和欣、葛瑪蘭\n指定計程車：Uber、LINE GO、yoxi、台灣大車隊、大都會計程車\n指定租車：聯邦、和運、格上租車\n旅行社：東南、山富、五福、雄獅、鳳凰、可樂旅遊（康福）"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
-  "version": "2026Q2.6",
-  "updated": "2026-05-03",
+  "version": "2026Q4.1",
+  "updated": "2026-12-04",
   "cards": {
     "cube1": {
       "name": "國泰CUBE卡",
@@ -877,8 +877,8 @@
           "value": "tianti",
           "rate_type": "fixed",
           "rate": 0.033,
-          "valid_from": "2026-01-01",
-          "valid_until": "2026-06-30",
+          "valid_from": "2026-07-01",
+          "valid_until": "2026-12-31",
           "groups": [
             {
               "label_full": "超商量販",
@@ -886,10 +886,12 @@
               "merchants": [
                 "7-ELEVEN (限台新Pay)",
                 "全家便利商店 (限台新Pay)",
-                "家樂福",
+                "萬家福（原家樂福）",
+                "樂家康",
                 "大買家",
-                "唐吉軻德",
-                "LOPIA"
+                "唐吉訶德",
+                "LOPIA",
+                "智生活"
               ]
             },
             {
@@ -939,23 +941,30 @@
           "value": "dabi",
           "rate_type": "fixed",
           "rate": 0.033,
-          "valid_from": "2026-01-01",
-          "valid_until": "2026-06-30",
+          "valid_from": "2026-07-01",
+          "valid_until": "2026-12-31",
           "groups": [
             {
               "label_full": "指定百貨",
               "label_short": "指定百貨",
               "merchants": [
-                "新光三越",
+                "新光三越(含skm pay)",
+                "遠東百貨",
                 "遠東SOGO",
-                "廣三SOGO",
+                "漢神巨蛋",
+                "漢神百貨",
+                "漢神洲際",
                 "微風",
                 "台北101",
                 "遠東巨城",
+                "廣三SOGO",
                 "南紡購物中心",
-                "漢神百貨",
-                "漢神巨蛋",
-                "誠品生活"
+                "誠品生活(含線上)",
+                "京站",
+                "三創生活",
+                "夢時代",
+                "統一時代(含DREAM PLAZA)",
+                "中友百貨"
               ]
             },
             {
@@ -987,8 +996,7 @@
                 "GU",
                 "ZARA",
                 "NET",
-                "lativ",
-                "GAP"
+                "lululemon"
               ]
             }
           ]
@@ -998,8 +1006,8 @@
           "value": "haoxiang",
           "rate_type": "fixed",
           "rate": 0.033,
-          "valid_from": "2026-01-01",
-          "valid_until": "2026-06-30",
+          "valid_from": "2026-07-01",
+          "valid_until": "2026-12-31",
           "groups": [
             {
               "label_full": "全台餐飲",
@@ -1025,22 +1033,8 @@
                 "KKTIX",
                 "年代售票",
                 "寬宏售票",
-                "OPENTIX兩廳院文化生活"
-              ]
-            },
-            {
-              "label_full": "指定樂園",
-              "label_short": "指定樂園",
-              "merchants": [
-                "義大遊樂世界",
-                "麗寶樂園",
-                "六福村主題遊樂園",
-                "九族文化村",
-                "劍湖山世界主題遊樂園",
-                "Xpark",
-                "國立海洋生物博物館",
-                "遠雄海洋公園",
-                "小人國主題樂園"
+                "OPENTIX兩廳院文化生活",
+                "FunNow"
               ]
             },
             {
@@ -1048,13 +1042,15 @@
               "label_short": "指定飯店",
               "merchants": [
                 "晶華國際酒店集團",
+                "雲朗觀光",
                 "台灣萬豪國際集團旗下飯店",
-                "煙波飯店",
+                "煙波國際觀光集團",
                 "老爺酒店集團",
                 "福華集團",
                 "漢來飯店事業群",
                 "台北君悅酒店",
                 "高雄洲際酒店",
+                "臺中勤美洲際酒店",
                 "礁溪寒沐酒店"
               ]
             },
@@ -1076,8 +1072,8 @@
           "value": "shuqu",
           "rate_type": "fixed",
           "rate": 0.033,
-          "valid_from": "2026-01-01",
-          "valid_until": "2026-06-30",
+          "valid_from": "2026-07-01",
+          "valid_until": "2026-12-31",
           "groups": [
             {
               "label_full": "網購平台",
@@ -1095,7 +1091,6 @@
                 "PayEasy",
                 "iHerb",
                 "SHEIN",
-                "Selfridges",
                 "Farfetch",
                 "Olive Young"
               ]
@@ -1142,8 +1137,8 @@
           "value": "wanlv",
           "rate_type": "fixed",
           "rate": 0.033,
-          "valid_from": "2026-01-01",
-          "valid_until": "2026-06-30",
+          "valid_from": "2026-07-01",
+          "valid_until": "2026-12-31",
           "groups": [
             {
               "label_full": "海外消費",
@@ -1216,7 +1211,7 @@
                 "加利利旅行社",
                 "鳳凰國際旅行社",
                 "山富旅遊",
-                "百威旅行社"
+                "行健旅遊"
               ]
             }
           ]
@@ -1252,6 +1247,179 @@
               "merchants": [
                 "速邁樂(限人工島,不含金門站)",
                 "台灣中油(限人工島,限直營站)"
+              ]
+            }
+          ]
+        },
+        "chill10": {
+          "name": "Chill刷 10%",
+          "value": "chill10",
+          "rate_type": "fixed",
+          "rate": 0.1,
+          "valid_from": "2026-07-08",
+          "valid_until": "2026-12-31",
+          "groups": [
+            {
+              "label_full": "歡聚微醺",
+              "label_short": "歡聚微醺",
+              "merchants": [
+                "詹記麻辣火鍋",
+                "萬客什鍋",
+                "海底撈",
+                "屋馬燒肉",
+                "茶六燒肉堂",
+                "新村站著吃",
+                "燒肉政宗",
+                "碳佐麻里",
+                "雞湯大叔",
+                "gonna共樂遊",
+                "BRUN 不然",
+                "CAFE ACME",
+                "The Antipodean",
+                "貳樓",
+                "樂子the Diner",
+                "Fake Sober",
+                "Draft Land",
+                "臺虎精釀(含啜飲室)",
+                "ABV系列",
+                "Bar TCRC",
+                "Bar Home",
+                "Phowa",
+                "MOONROCK",
+                "台灣代駕",
+                "Motodomo 愛車管家"
+              ]
+            },
+            {
+              "label_full": "日常續命",
+              "label_short": "日常續命",
+              "merchants": [
+                "50嵐",
+                "得正",
+                "八曜和茶",
+                "五桐號",
+                "龜記",
+                "UG TEA",
+                "叮哥茶飲",
+                "CAFE!N",
+                "%Arabica",
+                "COMPOSE COFFEE"
+              ]
+            }
+          ]
+        },
+        "chill5": {
+          "name": "Chill刷 5%",
+          "value": "chill5",
+          "rate_type": "fixed",
+          "rate": 0.05,
+          "valid_from": "2026-07-08",
+          "valid_until": "2026-12-31",
+          "groups": [
+            {
+              "label_full": "約會犒賞",
+              "label_short": "約會犒賞",
+              "merchants": [
+                "饗饗INPARADISE",
+                "NAGOMI"
+              ]
+            },
+            {
+              "label_full": "應援追星",
+              "label_short": "應援追星",
+              "merchants": [
+                "WEVERSE",
+                "K-MONSTAR",
+                "微樂客",
+                "五大唱片",
+                "仙女樹",
+                "FANME",
+                "NOL"
+              ]
+            },
+            {
+              "label_full": "熬夜追更",
+              "label_short": "熬夜追更",
+              "merchants": [
+                "巴哈姆特",
+                "BOOK WALKER",
+                "Animate",
+                "樂天KOBO",
+                "Readmoo讀墨",
+                "Netflix",
+                "Disney+",
+                "愛爾達"
+              ]
+            },
+            {
+              "label_full": "營養補給",
+              "label_short": "營養補給",
+              "merchants": [
+                "好好生醫",
+                "POPCARE好在乎",
+                "營養師輕食",
+                "VITABOX",
+                "MYPROTEIN",
+                "UrMart優馬選品"
+              ]
+            },
+            {
+              "label_full": "體態養成",
+              "label_short": "體態養成",
+              "merchants": [
+                "Anytime Fitness",
+                "健身工廠",
+                "World Gym",
+                "超核心Hypercore",
+                "KX PILATES",
+                "虎鐵健身",
+                "17FIT"
+              ]
+            },
+            {
+              "label_full": "運動品牌",
+              "label_short": "運動品牌",
+              "merchants": [
+                "Adidas",
+                "New Balance",
+                "PUMA",
+                "Onitsuka Tiger",
+                "Nike",
+                "HOKA",
+                "Salomon",
+                "lululemon"
+              ]
+            },
+            {
+              "label_full": "數位外掛",
+              "label_short": "數位外掛",
+              "merchants": [
+                "Pinkoi（10/1 起）"
+              ]
+            }
+          ]
+        },
+        "chill33": {
+          "name": "Chill刷 3.3%",
+          "value": "chill33",
+          "rate_type": "fixed",
+          "rate": 0.033,
+          "valid_from": "2026-07-08",
+          "valid_until": "2026-12-31",
+          "groups": [
+            {
+              "label_full": "數位外掛",
+              "label_short": "數位外掛",
+              "merchants": [
+                "Apple 直營(含官網)",
+                "Studio A(含Straight A)",
+                "DJI",
+                "Insta360",
+                "GoPro",
+                "蝦皮",
+                "淘寶",
+                "酷澎",
+                "Uber Eats"
               ]
             }
           ]

@@ -1,5 +1,5 @@
 {
-  "version": "2026Q4.2",
+  "version": "2026Q4.3",
   "updated": "2026-12-04",
   "cards": {
     "cube1": {
@@ -40,8 +40,8 @@
               "merchants": [
                 "蝦皮購物",
                 "momo購物網",
-                "PChome 24h購物",
-                "小樹購"
+                "PChome 24h購物 (不含儲值及電子票券)",
+                "小樹購 (不含電子票券)"
               ]
             },
             {
@@ -251,14 +251,14 @@
                 "Agoda",
                 "Airbnb",
                 "Booking.com",
-                "Trip.com"
+                "Trip.com",
+                "ezTravel易遊網"
               ]
             },
             {
               "label_full": "旅行社",
               "label_short": "旅行社",
               "merchants": [
-                "易遊網",
                 "雄獅",
                 "可樂",
                 "東南",
@@ -296,7 +296,7 @@
               "label_short": "超市/量販",
               "merchants": [
                 "全聯福利中心 實體門市 (不含大全聯)",
-                "家樂福",
+                "萬家福(樂家康)",
                 "LOPIA台灣"
               ]
             },

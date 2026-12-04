@@ -472,8 +472,33 @@
    "note": "當月三通路累積滿 $5,000；每月可刷 $4,000"
   },
   {
-   "id": "ileo1_shopee",
-   "title": "一銀iLEO卡 蝦皮購物 單筆滿 $1,000 加碼 3%",
+   "id": "ileo1_pchome",
+   "title": "一銀信用卡 PChome線上購物 單筆滿 $1,000 加碼 3%",
+   "cids": [
+    "ileo1",
+    "fb1"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 16,
+    "time": "16:00"
+   },
+   "from": "2026-07-01",
+   "until": "2026-12-31",
+   "quota": "每月限 2,000 名",
+   "how": "第一銀行信用卡官網活動頁登錄（當月訂單限當月登錄；8 月為 14 日）",
+   "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565701869556&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
+   "note": "每月上限 $1,000＝可刷 $33,333；一銀各信用卡通用（排除公司卡、簽帳金融卡）",
+   "rids": [
+    "ileo1_ecom3_reg"
+   ],
+   "shops": [
+    "PChome"
+   ]
+  },
+  {
+   "id": "ileo1_yahoo",
+   "title": "一銀信用卡 Yahoo奇摩購物中心、拍賣 單筆滿 $1,000 加碼 3%",
    "cids": [
     "ileo1",
     "fb1"
@@ -483,16 +508,36 @@
     "day": 16,
     "time": "15:00"
    },
+   "from": "2026-07-01",
    "until": "2026-12-31",
-   "quota": "各平台名額不同，見蝦皮活動頁",
-   "how": "第一銀行信用卡登錄活動頁（ccard.firstbank.com.tw/cmsweb/Act/iLeo_Index）；當月訂單限當月登錄",
-   "url": "https://ccard.firstbank.com.tw/cmsweb/Act/iLeo_Index",
-   "note": "每月可刷 $33,333；單筆分期滿 $10,000 再加 2%（可刷 $75,000）",
-   "rids": [
-    "ileo1_shopee_reg"
-   ],
+   "quota": "每月限 700 名",
+   "how": "第一銀行信用卡官網活動頁登錄（當月訂單限當月登錄；8 月為 14 日）",
+   "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565701881603&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
+   "note": "每月上限 $1,000＝可刷 $33,333；一銀各信用卡通用（排除公司卡、簽帳金融卡）",
    "shops": [
-    "蝦皮"
+    "Yahoo"
+   ]
+  },
+  {
+   "id": "ileo1_ettoday",
+   "title": "一銀信用卡 東森購物 單筆滿 $1,000 加碼 3%",
+   "cids": [
+    "ileo1",
+    "fb1"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 16,
+    "time": "15:00"
+   },
+   "from": "2026-07-01",
+   "until": "2026-12-31",
+   "quota": "每月限 2,000 名",
+   "how": "第一銀行信用卡官網活動頁登錄（當月訂單限當月登錄；8 月為 14 日）",
+   "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565701879669&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
+   "note": "每月上限 $1,000＝可刷 $33,333；一銀各信用卡通用（排除公司卡、簽帳金融卡）",
+   "shops": [
+    "東森"
    ]
   },
   {

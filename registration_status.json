@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:02:47.018Z",
+  "updated": "2026-12-04T02:19:06.120Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -242,8 +242,10 @@
       "since": "2026-11-15"
     },
     "c8_relax_reward": {
-      "status": "ok",
-      "since": "2026-10-31"
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2026-12-04",
+      "fails": 1
     },
     "ubot_j2_ayataka": {
       "status": "ok",
@@ -267,10 +269,16 @@
     },
     "ubot_ipass_green10": {
       "status": "ok",
-      "since": "2026-11-03"
+      "since": "2026-11-03",
+      "rewardFull": true,
+      "rewardMonth": "2026-12",
+      "rewardHit": "聯邦信用卡 綁定 iPASS MONEY 10% 綠點 12 月名額已滿"
     },
     "c10_icash_autoload": {
       "status": "ok",
+      "rewardFull": true,
+      "rewardMonth": "2026-12",
+      "rewardHit": "中信 UniOpen 卡 自動加值 10% 12 月名額已滿",
       "since": "2026-10-23"
     },
     "c10_books_weekend": {

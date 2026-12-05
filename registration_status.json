@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:19:06.120Z",
+  "updated": "2026-12-05T09:30:14.189Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -80,6 +80,18 @@
     "ileo1_delivery": {
       "status": "ok",
       "since": "2026-10-18"
+    },
+    "ileo1_pchome": {
+      "status": "ok",
+      "since": "2026-12-05"
+    },
+    "ileo1_yahoo": {
+      "status": "ok",
+      "since": "2026-12-05"
+    },
+    "ileo1_ettoday": {
+      "status": "ok",
+      "since": "2026-12-05"
     },
     "j1_jkt": {
       "status": "ok",
@@ -238,10 +250,8 @@
       "since": "2026-11-15"
     },
     "c8_relax_reward": {
-      "status": "unreachable",
-      "hit": "fetch failed",
-      "since": "2026-12-04",
-      "fails": 1
+      "status": "ok",
+      "since": "2026-12-05"
     },
     "ubot_j2_ayataka": {
       "status": "ok",

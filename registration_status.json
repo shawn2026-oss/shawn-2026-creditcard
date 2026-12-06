@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:30:14.189Z",
+  "updated": "2026-12-06T09:11:20.220Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -394,6 +394,18 @@
     "dbs_ce_q4_monthly": {
       "status": "ok",
       "since": "2026-11-21"
+    },
+    "dbs_momo_dec": {
+      "status": "ok",
+      "since": "2026-12-06"
+    },
+    "dbs_shopee_dec": {
+      "status": "ok",
+      "since": "2026-12-06"
+    },
+    "dbs_mrt_applepay": {
+      "status": "ok",
+      "since": "2026-12-06"
     },
     "hsbc_mrt_q4": {
       "status": "ok",

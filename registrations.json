@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-06",
  "items": [
   {
    "id": "ubot_delivery",
@@ -1451,7 +1451,7 @@
    "url": "https://www.dbs.com.tw/personal-zh/cards/offers/20260912ovsdining/index.html",
    "regUrl": "https://apps.apple.com/tw/app/id1299625717",
    "regType": "app",
-   "note": "開放時間未公布；海外實體餐廳，以當地交易日單筆最高餐飲計"
+   "note": "海外實體餐廳、餐館、速食店、酒吧；每日以當日最高一筆餐飲計，每日最高回饋 $300、每月最高 $1,000；12 月場 12/1 起登錄至 12/31"
   },
   {
    "id": "dbs_q4_ovs_travel",
@@ -4105,6 +4105,69 @@
    "how": "星展 Card+「活動登錄」勾選「網購星精彩」，每月登錄",
    "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_09.html",
    "note": "消費期間 10/1–12/31；博客來、friDay購物、樂天、露天、生活市集、91APP 合作品牌及指定藍新商店；滿 $5,000／$15,000／$32,000／$50,000 送 300／1,000／2,500／4,500，每月擇優一次；行動支付不適用"
+  },
+  {
+   "id": "dbs_momo_dec",
+   "title": "星展卡 momo 12 月分期滿額送刷卡金（雙12 滿 $35,000 送 $3,000）",
+   "cids": [
+    "dbs1",
+    "c1"
+   ],
+   "shops": [
+    "momo"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "15:30",
+    "day": 16
+   },
+   "from": "2026-12-16",
+   "until": "2026-12-31",
+   "quota": "依門檻 100–1,000 名",
+   "how": "星展 Card+ 登錄",
+   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_02.html",
+   "note": "限分期；LINE Pay／街口／悠遊付／全支付／Apple Pay 不適用；不含 mo店+、mofun旅遊網、電視購物、型錄；每月擇一回饋（累積加碼除外）。登錄梯次：雙12（12/1–12/14）單筆分期滿 3.5 萬送 3,000、累積分期滿 7.5 萬加碼 2,000 於 12/16 15:30；全月單筆分期滿 8,000 送 500／滿 2 萬送 1,212、週二單筆分期滿 6,000 送 600 於 12/30 15:30；機車館 12 期以上滿 6 萬送 7,500 mo幣 12/30 16:00 於 momo 活動網站登錄"
+  },
+  {
+   "id": "dbs_shopee_dec",
+   "title": "星展卡 蝦皮 12 月分期滿額送刷卡金",
+   "cids": [
+    "dbs1",
+    "c1"
+   ],
+   "shops": [
+    "蝦皮"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "11:00",
+    "day": 28
+   },
+   "from": "2026-12-28",
+   "until": "2026-12-31",
+   "quota": "依門檻 30–2,000 份",
+   "how": "星展 Card+ 登錄",
+   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+   "note": "限分期；所有門檻須個別登錄，每門檻擇優一次；LINE Pay、街口、Pi 錢包、悠遊付、全支付、PX Pay 不適用。全月（12/1–12/31）分期滿 6,000 送 500、滿 3.6 萬送 3,000 於 12/28 11:00；12/1–12/17 分期滿 1,000 送 250、滿 2 萬送 2,000 於 12/28 14:00；12/18–12/25 分期滿 2.5 萬送 2,500、汽機車館 6 期以上滿 6 萬送 5,000 於 12/28 16:00"
+  },
+  {
+   "id": "dbs_mrt_applepay",
+   "title": "星展信用卡 Apple Pay 搭北捷 每 6 天送次日車資（每月最高 $100）",
+   "cids": [
+    "dbs1",
+    "c1"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "time": "14:00",
+    "day": 2
+   },
+   "from": "2026-09-02",
+   "until": "2026-12-31",
+   "quota": "登錄不限，回饋每月 3,000 名",
+   "how": "星展 Card+「活動登錄」，每月都要登錄",
+   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/applepaytpmrt/default.html",
+   "note": "限 Apple Pay 感應搭台北捷運（含環狀線），實體卡與乘車碼不適用；當月第 6、12、18、24、30 個搭乘日的次日車資回饋刷卡金，每月最高 $100；9/1–12/31 新申辦星展eco永續卡正卡另加碼，合計每月最高 $500；回饋名額依當月搭乘總金額排序；未登錄月份不能補登"
   },
   {
    "id": "hsbc_mrt_q4",

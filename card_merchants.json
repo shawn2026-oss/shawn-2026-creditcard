@@ -1,6 +1,6 @@
 {
-  "version": "2026Q4.3",
-  "updated": "2026-12-04",
+  "version": "2026Q4.4",
+  "updated": "2026-12-06",
   "cards": {
     "cube1": {
       "name": "國泰CUBE卡",
@@ -815,7 +815,7 @@
           "rate_type": "fixed",
           "rate": 0.035,
           "valid_from": "2026-01-01",
-          "valid_until": "2026-12-31",
+          "valid_until": "2027-06-30",
           "groups": [
             {
               "label_full": "旅遊交通",
@@ -931,7 +931,7 @@
           "rate_type": "fixed",
           "rate": 0.033,
           "valid_from": "2026-07-01",
-          "valid_until": "2026-12-31",
+          "valid_until": "2027-12-31",
           "groups": [
             {
               "label_full": "超商量販",
@@ -995,7 +995,7 @@
           "rate_type": "fixed",
           "rate": 0.033,
           "valid_from": "2026-07-01",
-          "valid_until": "2026-12-31",
+          "valid_until": "2027-12-31",
           "groups": [
             {
               "label_full": "指定百貨",
@@ -1060,7 +1060,7 @@
           "rate_type": "fixed",
           "rate": 0.033,
           "valid_from": "2026-07-01",
-          "valid_until": "2026-12-31",
+          "valid_until": "2027-12-31",
           "groups": [
             {
               "label_full": "全台餐飲",
@@ -1126,7 +1126,7 @@
           "rate_type": "fixed",
           "rate": 0.033,
           "valid_from": "2026-07-01",
-          "valid_until": "2026-12-31",
+          "valid_until": "2027-12-31",
           "groups": [
             {
               "label_full": "網購平台",
@@ -1191,7 +1191,7 @@
           "rate_type": "fixed",
           "rate": 0.033,
           "valid_from": "2026-07-01",
-          "valid_until": "2026-12-31",
+          "valid_until": "2027-12-31",
           "groups": [
             {
               "label_full": "海外消費",

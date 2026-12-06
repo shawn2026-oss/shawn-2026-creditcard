@@ -1,6 +1,6 @@
 {
-  "news": "2.4.4更新，國泰CUBE卡新增JCB冬日遊，指定支付、超商與歐洲消費回饋判斷更準",
-  "latest_version": "2.4.4",
+  "news": "2.4.5更新，加碼活動結束後自動改成常態回饋，查保費的回饋也更準",
+  "latest_version": "2.4.5",
   "min_version": "1.0.0",
   "force_update_message": "此版本已過舊，請更新至最新版本。"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:14:35.658Z",
+  "updated": "2026-12-10T15:42:46.617Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -42,8 +42,10 @@
       "since": "2026-10-18"
     },
     "feib1_5pct": {
-      "status": "ok",
-      "since": "2026-10-18"
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2026-12-10",
+      "fails": 1
     },
     "feib1_easycard": {
       "status": "ok",

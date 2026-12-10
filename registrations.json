@@ -211,7 +211,7 @@
    ],
    "schedule": {
     "type": "monthly",
-    "day": 10,
+    "day": 8,
     "time": "12:00",
     "shift": "prev",
     "baseDay": 10

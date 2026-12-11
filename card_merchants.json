@@ -1,6 +1,6 @@
 {
-  "version": "2026Q4.4",
-  "updated": "2026-12-06",
+  "version": "2026Q4.5",
+  "updated": "2026-12-11",
   "cards": {
     "cube1": {
       "name": "國泰CUBE卡",
@@ -1582,7 +1582,7 @@
       "text": "(1) 網購：蝦皮購物、momo購物網、PChome線上購物、淘寶、東森購物、YAHOO奇摩購物中心、friDay購物、台灣樂天、生活市集、Amazon、Coupang酷澎\n(2) 百貨：漢神巨蛋、漢神百貨、遠東SOGO、遠東百貨\n(3) 日本：日本實體消費且交易幣別為日幣\n(4) 行動支付：全支付（綁定本卡之一般消費，不含全聯/大全聯/超商/繳費）\n已分期交易不享任何回饋（0%）\n透過 LINE Pay 等第三方支付可能無法辨識商店名稱，恕不回饋"
     },
     "c12g": {
-      "text": "【Green 食】\n星巴克、路易莎咖啡、藏壽司、摩斯漢堡、築間幸福鍋物、義美食品、馬可先生麵包坊、miacucina、小小樹食、陽明春天、屋馬餐廳、熱浪島南洋蔬食茶堂、草蔬宴義式蔬食、原素食府、三個傻瓜印度蔬食餐廳、東風新意餐廳、養心茶樓、山海樓、農人餐桌、一之軒\n\n【Green 宿】\n捷絲旅、台北晶華酒店、北投/礁溪晶泉丰旅、蘭城/台南/太魯閣晶英酒店、承億酒店/文旅、煙波大飯店、翰品酒店、希爾頓酒店、國賓大飯店、福容大飯店、新驛旅店、兆品酒店、圓山大飯店、城市商旅、遠雄悅來大飯店、凱撒大飯店、老爺酒店\n\n【Green 遊】\n影城:威秀影城、新光影城、喜樂時代影城\n售票系統:寬宏售票、KKTIX、拓元售票、年代售票\n出遊:ChargeSPOT\n\n【Green 購】\n3C家電:全國電子、STUDIO A、Straight A\n綠色生活:家樂福(萬家福、樂家康)、愛買\n綠色時尚:UNIQLO、H&M、ZARA、GU、GAP、NET\n有機商店:O'right歐萊德、AESOP、10/10 hope、Green&Safe、台灣主婦聯盟、里仁、棉花田生機園地、聖德科斯、義美生機、統一生機、綠藤生機、茶籽堂、艾瑪絲AROMASE、長庚生技、大研生醫、營養師輕食、安永鮮物、野菜村有機生活館、無毒的家、無毒農、健康食彩、直接跟農夫買\n\n【Green 行】\n大眾運輸:臺北捷運、新北捷運、桃園捷運、臺中捷運、高雄捷運\n綠色交通:iRent、GoSmart、GoShare、Gogoro Network、Wemo Scooter、LINE GO、TESLA充電費、宏碁智通、裕電俥電(YES!來電)、全國特急電、特爾電力、華城EVALUE、SharkParking蝦趴、ZOCHA、BEGIN、EVOASIS充電費用、eMoving、eMoving電池資費\n\n【Green 其他】\n綠色支付:悠遊付\n綠色公益:荒野保護協會、社團法人臺灣寶島淨鄉團、財團法人臺灣海洋保育與漁業永續基金會"
+      "text": "【Green 食】\n星巴克、路易莎咖啡、藏壽司、摩斯漢堡、築間幸福鍋物、義美食品、馬可先生麵包坊、miacucina、小小樹食、陽明春天、屋馬餐廳、熱浪島南洋蔬食茶堂、草蔬宴義式蔬食、原素食府、三個傻瓜印度蔬食餐廳、東風新意餐廳、養心茶樓、山海樓、農人餐桌、一之軒、Q burger、麥味登(這兩家走小額支付，只有加碼4%、沒有基本1%)\n\n【Green 宿】\n捷絲旅、台北晶華酒店、北投/礁溪晶泉丰旅、蘭城/台南/太魯閣晶英酒店、承億酒店/文旅、煙波大飯店、翰品酒店、希爾頓酒店、國賓大飯店、福容大飯店、新驛旅店、兆品酒店、圓山大飯店、城市商旅、遠雄悅來大飯店、凱撒大飯店、老爺酒店\n\n【Green 遊】\n影城:威秀影城、新光影城、喜樂時代影城\n售票系統:寬宏售票、KKTIX、拓元售票、年代售票\n出遊:ChargeSPOT\n\n【Green 購】\n3C家電:全國電子、STUDIO A、Straight A\n綠色生活:家樂福(萬家福、樂家康)、愛買\n綠色時尚:UNIQLO、H&M、ZARA、GU、GAP、NET\n有機商店:O'right歐萊德、AESOP、10/10 hope、Green&Safe、台灣主婦聯盟、里仁、棉花田生機園地、聖德科斯、義美生機、統一生機、綠藤生機、茶籽堂、艾瑪絲AROMASE、長庚生技、大研生醫、營養師輕食、安永鮮物、野菜村有機生活館、無毒的家、無毒農、健康食彩、直接跟農夫買\n\n【Green 健身】(2026/9/1起)\nWorld Gym、健身工廠、Curves、喬山健康科技、Welltivity、Nuli女力APP、摩曼頓、Anytime Fitness、超核心健身中心、DAZN、台北市運動中心、新北市運動中心\n\n【Green 電競】(2026/9/1起)\nApp Store、Google Play、Nintendo、PlayStation、Steam、暴雪娛樂\n\n【Green 行】\n大眾運輸:臺北捷運、新北捷運、桃園捷運、臺中捷運、高雄捷運\n綠色交通:iRent、GoSmart、GoShare、Gogoro Network、Wemo Scooter、LINE GO、TESLA充電費、宏碁智通、裕電俥電(YES!來電)、全國特急電、特爾電力、華城EVALUE、SharkParking蝦趴、ZOCHA、BEGIN、EVOASIS充電費用、eMoving、eMoving電池資費\n\n【Green 其他】\n綠色支付:悠遊付\n綠色公益:荒野保護協會、社團法人臺灣寶島淨鄉團、財團法人臺灣海洋保育與漁業永續基金會"
     },
     "c2_1": {
       "text": "2026 下半年（官網 7/1~12/31，需電子化帳單）\n(1) 蔬食餐廳：仙桃素、鈺善閣、祥和蔬食料理、曙光居、毛蔬亞洲蔬食、MIACUCINA、小小樹食、陽明春天、寬心園、養心茶樓、熱浪島南洋蔬食茶堂、原素食府\n(2) 電動車充/換電：EVALUE、EVOASIS、台灣特斯拉（官網/App 充電）、全國特急電、Gogoro App 資費方案、eMoving\n(3) 共享交通：iRent、GoShare、WeMo Scooter\n(4) 生機選品：聖德科斯、里仁、棉花田、台灣主婦聯盟、安永鮮物、GREEN&SAFE、野菜村、直接跟農夫買、甘樂文創、鮮乳坊、茶籽堂、AESOP、10/10 HOPE、歐萊德、綠藤生機（排除百貨店、店中店）\n(5) 綠色捐贈：臺灣野灣野生動物保育協會、黑潮海洋文教基金會、台灣重新思考環境教育協會、荒野保護協會、台灣千里步道協會、看見齊柏林基金會、主婦聯盟環境保護基金會\n百貨/商場內或第三方串接的交易，帳單沒顯示店名就不算"
@@ -1627,13 +1627,13 @@
       "text": "百貨超市：SOGO、遠百、巨城、遠企、愛買、city'super\n網購：momo購物網、蝦皮購物、coupang酷澎\n服飾：ZARA、UNIQLO、NET、H&M\n藥妝：屈臣氏、康是美、寶雅\n行動支付：LINE Pay消費"
     },
     "hsbc_live": {
-      "text": "【網購】\n蝦皮購物、momo購物網、PChome、Yahoo購物、博客來、東森購物、GOMAJI、eBay、Amazon（依 MCC 判定，不保證每家都算）\n\n【百貨/購物中心】\n新光三越、SOGO、遠東SOGO、遠東百貨、遠東巨城、微風廣場、京站、台北101、大遠百、統一時代百貨、美麗華、大葉高島屋、漢神百貨、漢神巨蛋、漢神名店百貨、環球購物中心、秀泰生活、華泰名品城、誠品生活、LaLaport、三井Outlet、夢時代、宏匯廣場、南紡、台茂、CITYLINK、SKM Park、太平洋百貨、ATT 4 FUN、中友百貨、遠企購物中心、麗寶OUTLET、比漾廣場、大江國際購物中心、GLOBAL MALL、義大世界、寶雅、遠雄廣場\n\n【電影院】\n威秀影城、國賓影城、新光影城、喜樂時代影城、秀泰影城、日新威秀\n\n【主題樂園】\n六福村、麗寶樂園、香港迪士尼樂園、東京迪士尼、大阪環球影城\n\n也適用餐飲 (MCC 5441/5499/5812/5813/5814)，不含 foodpanda、Uber Eats\n不含：第三方支付 (街口/LINE Pay 等) 綁卡交易\n綁 Apple Pay/Google Pay/Samsung Pay 在指定通路只有 0.88%，要用實體卡刷\n歐盟與英國實體消費不適用加碼"
+      "text": "【網購】\n蝦皮購物、momo購物網、PChome、Yahoo購物、博客來、東森購物、酷澎、GOMAJI、eBay、Amazon（依 MCC 判定，不保證每家都算）\n\n【百貨/購物中心】\n新光三越、SOGO、遠東SOGO、遠東百貨、遠東巨城、微風廣場、京站、台北101、大遠百、統一時代百貨、美麗華、大葉高島屋、漢神百貨、漢神巨蛋、漢神名店百貨、環球購物中心、秀泰生活、華泰名品城、誠品生活、LaLaport、三井Outlet、夢時代、宏匯廣場、南紡、台茂、CITYLINK、SKM Park、太平洋百貨、ATT 4 FUN、中友百貨、遠企購物中心、麗寶OUTLET、比漾廣場、大江國際購物中心、GLOBAL MALL、義大世界、寶雅、遠雄廣場\n\n【電影院】\n威秀影城、國賓影城、新光影城、喜樂時代影城、秀泰影城、日新威秀\n\n【主題樂園】\n六福村、麗寶樂園、香港迪士尼樂園、東京迪士尼、大阪環球影城\n\n也適用餐飲 (MCC 5441/5499/5812/5813/5814)，不含 foodpanda、Uber Eats\n不含：第三方支付 (街口/LINE Pay 等) 綁卡交易\n綁 Apple Pay/Google Pay/Samsung Pay 在指定通路只有 0.88%，要用實體卡刷\n歐盟與英國實體消費不適用加碼"
     },
     "hsbc_titan": {
       "text": "【行動支付】街口支付、PayPal\n【外送】Uber Eats\n【網購】momo購物網、Amazon、ASOS、HERMES、SELFRIDGES、Shopbop、MYTHERESA、eBay、Farfetch、GMARKET、DOKODEMO\n【訂房】Agoda、Booking.com\n【影音訂閱】Netflix、Disney+、YouTube、Spotify\n【遊戲】Nintendo\n限實體卡或感應刷卡，不含第三方支付綁卡"
     },
     "ileo1_digitalSub": {
-      "text": "Netflix, ChatGPT, Disney+, YouTube Premium, Microsoft 365, Gemini, Perplexity, NotebookLM\n基本 2% + 加碼 5% = 共 7%\n需每月登錄, 限量名額"
+      "text": "Netflix, Disney+, YouTube Premium, ChatGPT, Gemini, Perplexity, NotebookLM, Canva, Claude, Gamma, Speak AI\n基本 2% + 加碼 5% = 共 7%\n需每月登錄, 限量名額"
     },
     "ileo1_specified": {
       "text": "愛支付：LINE Pay、街口支付\n愛數位：中華電信、台灣大哥大、遠傳、神腦、iTunes、Netflix、ChatGPT、Disney+\n愛購物：momo購物網、蝦皮購物、YAHOO奇摩、PChome、東森購物、Amazon、eBay、誠品、博客來、屈臣氏、康是美、寶雅\n愛饗樂：海外外幣消費、旅行社、航空公司、昇恆昌、KKday、Klook、foodpanda、Uber Eats"
@@ -1645,7 +1645,7 @@
       "text": "(1) 便利商店：7-ELEVEN、FamilyMart、LAWSON\n(2) 遊樂園：東京迪士尼、大阪環球影城（不含園外街邊店、附屬飯店、官網購票）\n(3) 百貨公司：永旺 AEON、三越、高島屋\n(4) 量販：BIC CAMERA、Yodobashi、唐吉訶德\n不含網路交易；帳單需顯示上述商店名稱"
     },
     "j3": {
-      "text": "(1) 熊好遊 (交通/住宿)：交通IC卡：SUICA、PASMO、ICOCA / 自駕租車：TOYOTA、Times、NIPPON、OTS、ORIX / 鐵路/航空：JR、日本航空 / 住宿：樂天旅遊、東橫INN、星野集團\n(2) 熊好玩 (樂園)：東京迪士尼、哈利波特影城、日本環球影城、豪斯登堡、九州非洲獅樂園、名古屋樂高樂園、吉伊卡哇樂園\n(3) 熊好吃 (餐飲)：勝烈亭、敘敘苑、牛角、力丸燒肉、六歌仙、shake shack、DOUTOR、Fuglen、鳥貴族、一蘭拉麵、松屋、SUKIYA、壽司郎、藏壽司\n(4) 熊好買 (購物)：BicCamera、Yodobashi、松本清、唐吉軻德、大國藥妝、無印良品、MITSUI購物園區、UNIQLO、GU"
+      "text": "(1) 熊好遊 (交通/住宿)：交通IC卡：SUICA、PASMO、ICOCA / 自駕租車：TOYOTA、Times、NIPPON、OTS、ORIX、Budget / 鐵路/航空：JR、日本航空 / 住宿：樂天旅遊(日文版網頁)、東橫INN、星野集團、Prince Hotel\n(2) 熊好玩 (樂園)：東京迪士尼、哈利波特影城、日本環球影城、豪斯登堡、九州非洲獅樂園、名古屋樂高樂園、吉伊卡哇樂園\n(3) 熊好吃 (餐飲)：勝烈亭、敘敘苑、牛角、力丸燒肉、六歌仙、shake shack、DOUTOR、Fuglen、鳥貴族、一蘭拉麵、松屋、SUKIYA、壽司郎、藏壽司、人形町今半\n(4) 熊好買 (購物)：BicCamera、Yodobashi、松本清、唐吉軻德、大國藥妝、無印良品、日本MITSUI、LaLaport購物園區、UNIQLO、GU、Montbell、Alpen"
     },
     "j4": {
       "text": "(1) 國外實體：非台灣地區且非台幣之一般交易\n(2) 指定網購：Suica/PASMO/ICOCA儲值、大國藥妝、Sugi藥妝、Rakuten、Mercari、Amazon、iHerb、Selfridge、eBay、淘寶、Gmarket、Olive Young\n(3) 旅遊通路：航空公司、旅行社、Booking.com、Agoda、Hotels.com、Expedia、Trip.com、Airbnb、Klook、KKday、Trivago、AsiaYo"
@@ -1681,7 +1681,7 @@
       "text": "Netflix、ChatGPT、Gemini、Steam、Nintendo、PlayStation\nGoogle One / Google Services 也算訂閱\nSpotify 已於 2025/9 移除"
     },
     "ubot_lb": {
-      "text": "網購：MOMO、PChome（不含商店街）、蝦皮、淘寶、酷澎\n影音：Netflix、Disney+、Spotify、KKBOX、LINE TV、KKTV、CatchPlay\n遊戲：Steam、PlayStation、Nintendo、Blizzard、Garena、MyCard\n購票：tixCraft 拓元、KKTIX\n海外網購(如淘寶)：選「國外消費」+ 勾「指定通路」可疊到 5.5%"
+      "text": "網購：MOMO、PChome（不含商店街）、蝦皮、淘寶、酷澎\n影音：Netflix、Disney+、Spotify、KKBOX、LINE TV、KKTV、CatchPlay、愛爾達ELTA TV\n遊戲：Steam、PlayStation、Nintendo、Blizzard、Garena、MyCard\n購票：tixCraft 拓元、KKTIX\n海外網購(如淘寶)：選「國外消費」+ 勾「指定通路」可疊到 5.5%"
     },
     "ubot_m_travel": {
       "text": "航空：國內外航空（依收單商店刷卡授權型態判定）\n旅遊平台：Klook、KKday、Funnow、萬達通\n訂房網：國內飯店（系統判定）、Booking.com、Agoda、Hotels.com、Expedia、Trip.com、AsiaYo、ezTravel、Airbnb\n台鐵：台鐵購票（不含高鐵）\n指定客運：國光、統聯、和欣、葛瑪蘭\n指定計程車：Uber、LINE GO、yoxi、台灣大車隊、大都會計程車\n指定租車：聯邦、和運、格上租車\n旅行社：東南、山富、五福、雄獅、鳳凰、可樂旅遊（康福）"

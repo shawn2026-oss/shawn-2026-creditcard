@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:52:16.488Z",
+  "updated": "2026-12-13T14:45:40.094Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -129,10 +129,6 @@
       "status": "ok",
       "since": "2026-11-29"
     },
-    "cathay_shopee_1212": {
-      "status": "ok",
-      "since": "2026-11-29"
-    },
     "cathay_shopee_travel_w2": {
       "status": "ok",
       "since": "2026-11-29"
@@ -186,10 +182,6 @@
       "since": "2026-10-18"
     },
     "hsbc_q4_installment": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "hsbc_q4_double12": {
       "status": "ok",
       "since": "2026-10-18"
     },

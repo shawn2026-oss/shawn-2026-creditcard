@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:02:28.414Z",
+  "updated": "2026-12-15T20:41:16.225Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -340,8 +340,10 @@
       "since": "2026-11-09"
     },
     "scsb_cvs5": {
-      "status": "ok",
-      "since": "2026-11-14"
+      "status": "unreachable",
+      "hit": "HTTP 500 / 213 字",
+      "since": "2026-12-16",
+      "fails": 1
     },
     "c7_dining_q4": {
       "status": "ok",

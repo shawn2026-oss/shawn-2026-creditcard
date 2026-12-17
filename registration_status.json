@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:42:53.435Z",
+  "updated": "2026-12-17T07:33:39.849Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -343,7 +343,7 @@
       "status": "unreachable",
       "hit": "HTTP 500 / 213 字",
       "since": "2026-12-16",
-      "fails": 2
+      "fails": 3
     },
     "c7_dining_q4": {
       "status": "ok",

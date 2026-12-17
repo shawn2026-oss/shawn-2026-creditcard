@@ -39,5 +39,6 @@
     "2027-10-25",
     "2027-12-24",
     "2027-12-31"
-  ]
+  ],
+  "funnel_endpoint": "https://crm-funnel-analytics.motor1688.workers.dev/v1/event"
 }

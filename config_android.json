@@ -1,6 +1,6 @@
 {
-  "news": "2.4.8更新，預先支援CUBE卡與熊本熊卡2027新權益，記帳歷史匯出更好找",
-  "latest_version": "2.4.8",
+  "news": "2.4.9更新，預先支援台新Richart卡2027權益自動切換",
+  "latest_version": "2.4.9",
   "min_version": "1.0.0",
   "force_update_message": "此版本已過舊，請更新至最新版本。"
 }

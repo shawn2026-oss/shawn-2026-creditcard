@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:56:54.153Z",
+  "updated": "2026-12-19T06:42:43.348Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -50,8 +50,10 @@
       "since": "2026-11-24"
     },
     "scsb_minions_applepay": {
-      "status": "ok",
-      "since": "2026-11-14"
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2026-12-19",
+      "fails": 1
     },
     "yuanta_applepay20": {
       "status": "ok",
@@ -336,14 +338,16 @@
       "since": "2026-11-09"
     },
     "scsb_twpay5": {
-      "status": "ok",
-      "since": "2026-11-09"
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2026-12-19",
+      "fails": 1
     },
     "scsb_cvs5": {
       "status": "unreachable",
-      "hit": "HTTP 500 / 213 字",
+      "hit": "fetch failed",
       "since": "2026-12-16",
-      "fails": 4
+      "fails": 5
     },
     "c7_dining_q4": {
       "status": "ok",

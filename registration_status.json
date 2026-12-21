@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:51:07.340Z",
+  "updated": "2026-12-21T07:37:58.075Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -42,18 +42,18 @@
       "since": "2026-10-18"
     },
     "feib1_5pct": {
-      "status": "ok",
-      "since": "2026-12-12"
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2026-12-21",
+      "fails": 1
     },
     "feib1_easycard": {
       "status": "ok",
       "since": "2026-11-24"
     },
     "scsb_minions_applepay": {
-      "status": "unreachable",
-      "hit": "fetch failed",
-      "since": "2026-12-19",
-      "fails": 2
+      "status": "ok",
+      "since": "2026-12-21"
     },
     "yuanta_applepay20": {
       "status": "ok",
@@ -338,16 +338,14 @@
       "since": "2026-11-09"
     },
     "scsb_twpay5": {
-      "status": "unreachable",
-      "hit": "fetch failed",
-      "since": "2026-12-19",
-      "fails": 2
+      "status": "ok",
+      "since": "2026-12-21"
     },
     "scsb_cvs5": {
       "status": "unreachable",
-      "hit": "fetch failed",
+      "hit": "HTTP 500 / 213 字",
       "since": "2026-12-16",
-      "fails": 6
+      "fails": 7
     },
     "c7_dining_q4": {
       "status": "ok",
@@ -364,10 +362,6 @@
     "c7_mercuries_insurance": {
       "status": "ok",
       "since": "2026-11-21"
-    },
-    "cube_ubereats_anniv": {
-      "status": "ok",
-      "since": "2026-11-29"
     },
     "fubon_shopee_q4": {
       "status": "ok",

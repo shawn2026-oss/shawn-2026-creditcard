@@ -1,6 +1,6 @@
 {
-  "news": "2.4.9更新，預先支援台新Richart卡2027權益自動切換",
-  "latest_version": "2.4.9",
+  "news": "2.5.0更新，自動記帳店名對照可改名改分類，也能手動新增",
+  "latest_version": "2.5.0",
   "min_version": "1.0.0",
   "force_update_message": "此版本已過舊，請更新至最新版本。"
 }

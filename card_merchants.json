@@ -1,6 +1,6 @@
 {
-  "version": "2026Q4.5",
-  "updated": "2026-12-11",
+  "version": "2026Q4.6",
+  "updated": "2026-12-22",
   "cards": {
     "cube1": {
       "name": "國泰CUBE卡",
@@ -31,8 +31,8 @@
             "level2",
             "level3"
           ],
-          "valid_from": "2026-07-01",
-          "valid_until": "2026-12-31",
+          "valid_from": "2027-01-01",
+          "valid_until": "2027-06-30",
           "groups": [
             {
               "label_full": "網購平台",
@@ -41,16 +41,8 @@
                 "蝦皮購物",
                 "momo購物網",
                 "PChome 24h購物 (不含儲值及電子票券)",
-                "小樹購 (不含電子票券)"
-              ]
-            },
-            {
-              "label_full": "國際電商",
-              "label_short": "國際電商",
-              "merchants": [
-                "Coupang酷澎(台灣)",
-                "淘寶",
-                "天貓"
+                "小樹購 (不含電子票券)",
+                "Coupang酷澎(台灣)"
               ]
             },
             {
@@ -80,6 +72,13 @@
                 "Notion",
                 "Perplexity",
                 "Speak"
+              ]
+            },
+            {
+              "label_full": "回饋上限",
+              "label_short": "回饋上限",
+              "merchants": [
+                "2027/3/1 起各方案每月回饋上限調整為消費日當日信用額度＋20萬"
               ]
             }
           ]
@@ -171,8 +170,8 @@
             "level2",
             "level3"
           ],
-          "valid_from": "2026-07-01",
-          "valid_until": "2026-12-31",
+          "valid_from": "2027-01-01",
+          "valid_until": "2027-06-30",
           "groups": [
             {
               "label_full": "海外消費",
@@ -200,10 +199,7 @@
                 "Grab",
                 "台灣高鐵",
                 "yoxi",
-                "台灣大車隊",
-                "iRent",
-                "和運租車",
-                "格上租車"
+                "台灣大車隊"
               ]
             },
             {
@@ -233,10 +229,25 @@
               ]
             },
             {
-              "label_full": "飯店",
-              "label_short": "飯店",
+              "label_full": "國內指定飯店集團",
+              "label_short": "國內指定飯店集團",
               "merchants": [
-                "國內飯店住宿",
+                "國泰飯店觀光事業",
+                "台灣萬豪",
+                "晶華",
+                "台灣洲際",
+                "寒舍",
+                "雲朗觀光",
+                "煙波",
+                "台灣長榮",
+                "老爺",
+                "虹夕諾雅谷關"
+              ]
+            },
+            {
+              "label_full": "海外飯店",
+              "label_short": "海外飯店",
+              "merchants": [
                 "星野集團",
                 "全球迪士尼飯店",
                 "東橫INN"
@@ -249,26 +260,21 @@
                 "KKday",
                 "Klook",
                 "Agoda",
-                "Airbnb",
-                "Booking.com",
                 "Trip.com",
                 "ezTravel易遊網"
               ]
             },
             {
-              "label_full": "旅行社",
-              "label_short": "旅行社",
+              "label_full": "指定旅行社 (限直營)",
+              "label_short": "指定旅行社 (限直營)",
               "merchants": [
                 "雄獅",
                 "可樂",
                 "東南",
                 "五福",
-                "燦星",
                 "山富",
-                "長汎假期",
                 "鳳凰",
                 "Ezfly",
-                "理想旅遊",
                 "永利",
                 "三賀"
               ]
@@ -280,31 +286,21 @@
           "value": "select",
           "rate_type": "fixed",
           "rate": 0.02,
-          "valid_from": "2026-07-01",
-          "valid_until": "2026-12-31",
+          "valid_from": "2027-01-01",
+          "valid_until": "2027-06-30",
           "groups": [
             {
               "label_full": "超商",
               "label_short": "超商",
               "merchants": [
-                "7-ELEVEN 實體門市",
                 "全家便利商店 實體門市"
               ]
             },
             {
-              "label_full": "超市/量販",
-              "label_short": "超市/量販",
+              "label_full": "超市",
+              "label_short": "超市",
               "merchants": [
-                "全聯福利中心 實體門市 (不含大全聯)",
-                "萬家福(樂家康)",
                 "LOPIA台灣"
-              ]
-            },
-            {
-              "label_full": "生活家居",
-              "label_short": "生活家居",
-              "merchants": [
-                "IKEA宜家家居"
               ]
             },
             {
@@ -321,21 +317,17 @@
                 "U-POWER",
                 "EVOASIS",
                 "EVALUE",
-                "TAIL",
                 "iCharging",
                 "車麻吉 (不含加油)",
                 "uTagGo (不含月租停車)"
               ]
             },
             {
-              "label_full": "不適用",
-              "label_short": "不適用",
+              "label_full": "改走其他方案",
+              "label_short": "改走其他方案",
               "merchants": [
-                "全支付綁卡交易",
-                "PX Pay線上購物/儲值",
-                "全聯小時達",
-                "全聯全電商",
-                "大全聯"
+                "7-ELEVEN 請切「台塑家」",
+                "全聯請切「全支付」並綁全支付/PX Pay"
               ]
             }
           ]

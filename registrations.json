@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-22",
  "items": [
   {
    "id": "ubot_delivery",
@@ -150,7 +150,7 @@
    "how": "王道銀行活動登錄頁（o-bank.com/egift/RegisterCampaign），每月 1 日 12:00，遇假日順延次一營業日（11 月為 11/2）",
    "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_6",
    "regUrl": "https://www.o-bank.com/egift/RegisterCampaign",
-   "note": "Apple Pay／LINE Pay／街口／悠遊付／全盈+／iPASS MONEY／icash Pay／全支付，單筆滿 $300；每月可刷 $24,000；Uber Eats 內 LINE Pay 不算；全支付綁卡 2026/7/1–2027/1/3 筆筆最高 5% 全點，每週上限 30 點，不適用全聯、日韓跨境",
+   "note": "Apple Pay／LINE Pay／街口／悠遊付／全盈+／iPASS MONEY／icash Pay／全支付，單筆滿 $300；每月可刷 $24,000；Uber Eats 內 LINE Pay 不算；全支付綁卡 2026/7/1–2027/1/3 筆筆最高 5% 全點，每週刷 $600 封頂，不適用全聯、日韓跨境",
    "rids": [
     "orange1_reg_pay_q4"
    ]
@@ -262,7 +262,7 @@
    "how": "遠東商銀官網活動頁登錄（當月內登錄即可，不用搶時間）",
    "url": "https://www.feib.com.tw/activity?id=1980",
    "regUrl": "https://ecard.feib.com.tw/ActivityPromotion/index.do",
-   "note": "百貨／超市／網購／服飾／藥妝／LINE Pay；每月可刷 $6,000；每月每戶回饋上限 $300，每月限 10,000 名，當月要登錄",
+   "note": "百貨／超市／網購／服飾／藥妝／LINE Pay；每月刷 $6,000 封頂，每月限 10,000 名，當月要登錄",
    "rids": [
     "feib1_channel_pay",
     "feib1_channel_merchant"
@@ -325,7 +325,7 @@
    "quota": "限 40,000 名（依達成條件先後）",
    "how": "元大銀行官網信用卡優惠活動頁登錄，2026/8/18 14:00～12/31 23:59，活動期間登錄一次",
    "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6ae9eccdb90000053f09",
-   "note": "限 Visa／Mastercard 首次綁 Apple Pay；每筆一般消費 20% 刷卡金，每戶整個活動上限 200 元（刷 $1,000）；App Store、iCloud 要在 Apple 帳號付款方式選 Wallet 裡的元大卡；刷卡金約 2027/2 底前入帳",
+   "note": "限 Visa／Mastercard 首次綁 Apple Pay；每筆一般消費 20% 刷卡金，每戶整個活動刷 $1,000 封頂；App Store、iCloud 要在 Apple 帳號付款方式選 Wallet 裡的元大卡；刷卡金約 2027/2 底前入帳",
    "rids": [
     "yuanta_d_applepay20"
    ]
@@ -488,7 +488,7 @@
    "quota": "每月限 2,000 名",
    "how": "第一銀行信用卡官網活動頁登錄（當月訂單限當月登錄；8 月為 14 日）",
    "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565701869556&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
-   "note": "每月上限 $1,000＝可刷 $33,333；一銀各信用卡通用（排除公司卡、簽帳金融卡）",
+   "note": "每月刷 $33,333 封頂；一銀各信用卡通用（排除公司卡、簽帳金融卡）",
    "rids": [
     "ileo1_ecom3_reg"
    ],
@@ -513,7 +513,7 @@
    "quota": "每月限 700 名",
    "how": "第一銀行信用卡官網活動頁登錄（當月訂單限當月登錄；8 月為 14 日）",
    "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565701881603&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
-   "note": "每月上限 $1,000＝可刷 $33,333；一銀各信用卡通用（排除公司卡、簽帳金融卡）",
+   "note": "每月刷 $33,333 封頂；一銀各信用卡通用（排除公司卡、簽帳金融卡）",
    "shops": [
     "Yahoo"
    ]
@@ -535,7 +535,7 @@
    "quota": "每月限 2,000 名",
    "how": "第一銀行信用卡官網活動頁登錄（當月訂單限當月登錄；8 月為 14 日）",
    "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565701879669&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
-   "note": "每月上限 $1,000＝可刷 $33,333；一銀各信用卡通用（排除公司卡、簽帳金融卡）",
+   "note": "每月刷 $33,333 封頂；一銀各信用卡通用（排除公司卡、簽帳金融卡）",
    "shops": [
     "東森"
    ]
@@ -642,7 +642,7 @@
    "url": "https://www.nextbank.com.tw/announcement/45c1e31fa40000000285cadc56793797/event1186",
    "regUrl": "https://apps.apple.com/tw/app/id1528472238",
    "regType": "app",
-   "note": "單筆滿 $1,000 每筆回 45 N點，每月最多算 5 筆（上限 225 點）；國外／旅遊交通／LINE Pay／街口／icash Pay／餐飲／外送／Apple・Google 數位；每月都要登錄",
+   "note": "單筆滿 $1,000 每筆回 45 N點，每月最多算 5 筆；國外／旅遊交通／LINE Pay／街口／icash Pay／餐飲／外送／Apple・Google 數位；每月都要登錄",
    "rids": [
     "c4_life"
    ]
@@ -697,7 +697,7 @@
     "2026-11": "https://esun.co/CPC2611",
     "2026-12": "https://esun.co/CPC2612"
    },
-   "note": "當月於台灣中油直營站加油累積滿 $3,000；限實體卡或綁 Apple Pay／Google Pay／Samsung Pay／中油Pay，LINE Pay、街口等第三方支付不適用；加碼 3% e point，每月每歸戶上限 100 點",
+   "note": "當月於台灣中油直營站加油累積滿 $3,000；限實體卡或綁 Apple Pay／Google Pay／Samsung Pay／中油Pay，LINE Pay、街口等第三方支付不適用；加碼 3% e point，每月每歸戶刷 $3,333 封頂",
    "rids": [
     "c7_cpc_q4",
     "ubear1_cpc_q4",
@@ -1017,7 +1017,7 @@
    "regUrlByMonth": {
     "2026-12": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/Activity/RegisterEvent?EventId=PP2614&mac=e95f6eaaf9f026087444ef2156a81867860ed81167e5bfb5d7a9e742bf633851&PRJCD=ACTIVITY"
    },
-   "note": "全盈+PAY 適用通路都算（含全家、繳稅、水電瓦斯），不限金額、不限首綁；全家和繳費屬非一般消費，沒有卡片原本回饋（UNI 卡在全家可再疊專屬 5% 合計 11%）；每歸戶每月上限 100 點（刷 $1,667）；簽帳金融卡不適用",
+   "note": "全盈+PAY 適用通路都算（含全家、繳稅、水電瓦斯），不限金額、不限首綁；全家和繳費屬非一般消費，沒有卡片原本回饋（UNI 卡在全家可再疊專屬 5% 合計 11%）；每歸戶每月刷 $1,667 封頂；簽帳金融卡不適用",
    "rids": [
     "c7_pluspay6",
     "j3_pluspay6",
@@ -1053,7 +1053,7 @@
    "regUrlByMonth": {
     "2026-12": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/Activity/RegisterEvent?EventId=PP2612&mac=31a9ec2915599651a7ea848953e9dcb882cbc80ef9a6acc55649242f010f0590&PRJCD=ACTIVITY"
    },
-   "note": "全家便利商店（含門市消費、代收繳費、隨買跨店取）不限金額；每歸戶每月上限 50 點（刷 $1,000），可與玉山卡全盈+PAY 6% 疊加（最高 11%）",
+   "note": "全家便利商店（含門市消費、代收繳費、隨買跨店取）不限金額；每歸戶每月刷 $1,000 封頂，可與玉山卡全盈+PAY 6% 疊加（最高 11%）",
    "rids": [
     "c7_family_pluspay5",
     "bill_c7_3"
@@ -1358,7 +1358,7 @@
    "url": "https://www.dbs.com.tw/personal-zh/cards/offers/2026q4dining/index.html",
    "regUrl": "https://apps.apple.com/tw/app/id1299625717",
    "regType": "app",
-   "note": "開放時間未公布；每月 3 筆國內餐飲、單筆 NT$888 以上；金豬食堂週三 LINE Pay 綁星展卡 LINE POINTS 5%，每月上限 250 點，限現場用餐"
+   "note": "開放時間未公布；每月 3 筆國內餐飲、單筆 NT$888 以上；金豬食堂週三 LINE Pay 綁星展卡 LINE POINTS 5%，每月刷 $5,000 封頂，限現場用餐"
   },
   {
    "id": "dbs_q4_500bowl",
@@ -1456,7 +1456,7 @@
    "url": "https://www.dbs.com.tw/personal-zh/cards/offers/20260912ovsdining/index.html",
    "regUrl": "https://apps.apple.com/tw/app/id1299625717",
    "regType": "app",
-   "note": "海外實體餐廳、餐館、速食店、酒吧；每日以當日最高一筆餐飲計，每日最高回饋 $300、每月最高 $1,000；星展eco永續卡另加碼 1%；12 月場 12/1 起登錄至 12/31"
+   "note": "海外實體餐廳、餐館、速食店、酒吧；每日以當日最高一筆餐飲計，以加碼 10% 算每日刷 $3,000、每月刷 $10,000 封頂；星展eco永續卡另加碼 1%；12 月場 12/1 起登錄至 12/31"
   },
   {
    "id": "dbs_q4_ovs_travel",
@@ -1680,7 +1680,7 @@
    "how": "聯邦 eCard「一般登錄活動專區」→ 當月「聯邦陪您輕鬆玩世界」，須消費當月登錄",
    "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
    "regUrl": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
-   "note": "航空／旅行社／飯店／旅遊平台月累積滿 $20,000 送 300 起，最高 $200,000 送 5,000；分期另加碼，每戶每月上限 9,500 元"
+   "note": "航空／旅行社／飯店／旅遊平台月累積滿 $20,000 送 300 起，最高 $200,000 送 5,000；分期另加碼，滿額禮加分期加碼每戶每月最多送 9,500 元"
   },
   {
    "id": "ubot_sub_q4",
@@ -1883,7 +1883,7 @@
    "quota": "不限名額",
    "how": "玉山 Pi 拍錢包信用卡活動頁登錄，活動期間登錄一次（2026/2/28～8/31 已登錄者不用再登）",
    "url": "https://event.esunbank.com.tw/credit/pi-card/index.html",
-   "note": "當月國內一般消費累積滿 $10,000 +0.8%、滿 $30,000 +2%；每月加碼上限 3,000 P幣（刷 $150,000）",
+   "note": "當月國內一般消費累積滿 $10,000 +0.8%、滿 $30,000 +2%；加碼每月刷 $150,000 封頂",
    "rids": [
     "esun_pi_month"
    ]
@@ -2353,7 +2353,7 @@
    "until": "2026-12-31",
    "how": "申辦玉山帳戶自動扣繳卡費並登錄",
    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8077",
-   "note": "每歸戶回饋上限 250 元；9/30 前已在扣繳者不適用"
+   "note": "每歸戶刷 $5,000 封頂；9/30 前已在扣繳者不適用"
   },
   {
    "id": "fubon_coupang_q4",
@@ -2439,7 +2439,7 @@
    "until": "2026-12-31",
    "how": "My Japan+ App 登錄（日本時間）",
    "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000332",
-   "note": "每卡上限 ¥5,000；其他行動支付、電子支付或第三方支付不適用"
+   "note": "以最高 30% 算每卡刷 ¥16,667 封頂；其他行動支付、電子支付或第三方支付不適用"
   },
   {
    "id": "ubot_shopee_nov_single",
@@ -2847,7 +2847,7 @@
    "quota": "500 名",
    "how": "上海商銀官網登錄，每月第一個週三 16:00 開放（12 月是 12/2）",
    "url": "https://www.scsb.com.tw/content/card/hotPage/5623",
-   "note": "每月每戶上限 $100；限 VISA、Mastercard 信用卡，排除 JCB；請款名稱須含「T:」或「99t」",
+   "note": "每月每戶刷 $2,000 封頂；限 VISA、Mastercard 信用卡，排除 JCB；請款名稱須含「T:」或「99t」",
    "rids": [
     "scsb_minions_twpay_reg"
    ]
@@ -2865,7 +2865,7 @@
    "until": "2026-12-31",
    "how": "上海商銀官網登錄，活動期間登錄一次，當月完成登錄才算當月",
    "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
-   "note": "當月登錄且一般消費累計達 $5,000；每歸戶每月上限 $200；登錄前三個營業日須設定本行帳戶自動扣繳卡費；外送平台與悠遊卡自動加值不適用",
+   "note": "當月登錄且一般消費累計達 $5,000；以 5% 算每歸戶每月刷 $4,000 封頂；登錄前三個營業日須設定本行帳戶自動扣繳卡費；外送平台與悠遊卡自動加值不適用",
    "rids": [
     "scsb_minions_cvs_seven",
     "scsb_minions_cvs_family"
@@ -2885,7 +2885,7 @@
    "until": "2026-12-31",
    "how": "玉山Wallet「我的 > 玉山Unicard－我的方案」領取（10/31 12:00 起開放），每月須在當月最後一天前完成領取",
    "url": "https://event.esunbank.com.tw/credit/unicard/campaign.html",
-   "note": "11/1～12/31；國內餐飲（MCC 5811～5814）當月累計滿 $5,000 加碼 3%，每歸戶每月上限 300 點；限實體卡或 Apple／Google／Samsung Pay，第三方支付不算；麥當勞、肯德基等小額支付餐廳、外送平台、酒吧、KTV、飯店、百貨商場不算；同時是百大指定通路的，優先算百大、不再加碼",
+   "note": "11/1～12/31；國內餐飲（MCC 5811～5814）當月累計滿 $5,000 加碼 3%，每歸戶每月刷 $10,000 封頂；限實體卡或 Apple／Google／Samsung Pay，第三方支付不算；麥當勞、肯德基等小額支付餐廳、外送平台、酒吧、KTV、飯店、百貨商場不算；同時是百大指定通路的，優先算百大、不再加碼",
    "rids": [
     "c7_dining_q4"
    ]
@@ -3171,7 +3171,7 @@
    "until": "2027-12-31",
    "how": "玉山Wallet 領取加碼 0.3% 優惠",
    "url": "https://event.esunbank.com.tw/credit/unicard/campaign.html",
-   "note": "傳統型保單 1.2%＋領取後加碼 0.3%，加碼每歸戶每月上限 1,000 點；投資型、躉繳、產險及已登錄分期 0 利率不適用；不得與壽險 1.1% 併享"
+   "note": "傳統型保單 1.2%＋領取後加碼 0.3%，加碼每歸戶每月保費刷 $333,333 封頂；投資型、躉繳、產險及已登錄分期 0 利率不適用；不得與壽險 1.1% 併享"
   },
   {
    "id": "cathay_momo_nov",
@@ -3814,7 +3814,7 @@
   },
   {
    "id": "sinopac_overseas_q4",
-   "title": "永豐卡 海外實體消費 單月超過 $40,000 部分加碼（上限 $600）",
+   "title": "永豐卡 海外實體消費 單月超過 $40,000 部分加碼（有封頂）",
    "cids": [
     "c3",
     "j4",
@@ -3835,7 +3835,7 @@
    "how": "永豐銀行網站線上登錄，活動期間登錄一次即可",
    "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
    "regUrl": "https://mma.sinopac.com/SinoCard/Activity/Register?Code=XH89",
-   "note": "消費期間 10/1–12/31，限海外實體商店外幣交易，只就超過 $40,000 的部分回饋，每戶上限 $600；海外刷台幣、訂房網站刷台幣、機上消費不適用；2027/2 起回饋"
+   "note": "消費期間 10/1–12/31，限海外實體商店外幣交易，只就超過 $40,000 的部分回饋，加碼有封頂（加碼比例未收錄，暫無法換算成可刷金額）；海外刷台幣、訂房網站刷台幣、機上消費不適用；2027/2 起回饋"
   },
   {
    "id": "sinopac_furniture_q4",
@@ -4215,7 +4215,7 @@
    "how": "一銀官網活動登錄專區登錄，當月訂單限當月登錄",
    "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565701869556&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
    "regUrl": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
-   "note": "每月上限 $1,000；與分期加碼合計每戶上限 $2,500；行動支付限台灣Pay、街口、LINE Pay、Apple Pay、Google Pay"
+   "note": "每月刷 $33,333 封頂（分期 2% 加碼另計，刷 $75,000 封頂）；行動支付限台灣Pay、街口、LINE Pay、Apple Pay、Google Pay"
   },
   {
    "id": "fb_pchome_inst2",
@@ -4238,7 +4238,7 @@
    "how": "一銀官網活動登錄專區登錄，與滿千 3% 分別登錄",
    "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565701869556&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
    "regUrl": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
-   "note": "加碼每月上限 $1,500；可與單筆滿千 3% 同享"
+   "note": "加碼每月刷 $75,000 封頂；可與單筆滿千 3% 同享"
   },
   {
    "id": "fb_yahoo_3pct",
@@ -4261,7 +4261,7 @@
    "how": "一銀官網活動登錄專區登錄，當月訂單限當月登錄",
    "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
    "regUrl": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
-   "note": "Yahoo購物中心、拍賣適用；每月上限 $1,000；與分期加碼合計每戶上限 $2,500"
+   "note": "Yahoo購物中心、拍賣適用；每月刷 $33,333 封頂（分期 2% 加碼另計，刷 $75,000 封頂）"
   },
   {
    "id": "fb_yahoo_inst2",
@@ -4284,7 +4284,7 @@
    "how": "一銀官網活動登錄專區登錄，與滿千 3% 分別登錄",
    "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
    "regUrl": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
-   "note": "加碼每月上限 $1,500；可與單筆滿千 3% 同享"
+   "note": "加碼每月刷 $75,000 封頂；可與單筆滿千 3% 同享"
   },
   {
    "id": "fb_shopee_inst2",
@@ -4307,7 +4307,7 @@
    "how": "一銀官網活動登錄專區登錄，當月訂單限當月登錄",
    "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565701873763&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
    "regUrl": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
-   "note": "每月上限 $1,500；行動支付僅街口適用"
+   "note": "每月刷 $75,000 封頂；行動支付僅街口適用"
   },
   {
    "id": "fb_momo_nov_cum",
@@ -4465,7 +4465,7 @@
    "quota": "每月 8,000 名",
    "how": "登錄一次即可，自登錄當月起算，不可回溯前月",
    "url": "https://www.o-bank.com/web/event/o-for-youth/index.html",
-   "note": "限 1996/10/1–2008/12/31 出生；Apple Pay、LINE Pay 加碼每月上限 $300；Google Play、Apple 媒體服務、Nintendo、Steam 加碼每月上限 $300"
+   "note": "限 1996/10/1–2008/12/31 出生；Apple Pay、LINE Pay 加碼每月刷 $15,000 封頂；Google Play、Apple 媒體服務、Nintendo、Steam 加碼每月刷 $15,000 封頂"
   },
   {
    "id": "kgi_ec_nov_15",
@@ -4504,7 +4504,7 @@
    "quota": "每月限 1,000 名（依消費順序）",
    "how": "免登錄；須於消費當月底前在 iPASS MONEY App 首頁「一卡通綠點」專區同意加入綠點（一次），錢包帳戶 → 支付工具 → 綁定王道簽帳金融卡",
    "url": "https://www.o-bank.com/retail/event/event-compaign",
-   "note": "每人每月可刷 $2,000（上限 100 點，1 點折 1 元）；單筆滿 $300 可與「刷支付 +5%」同筆疊加",
+   "note": "每人每月刷 $2,000 封頂（1 點折 1 元）；單筆滿 $300 可與「刷支付 +5%」同筆疊加",
    "rids": [
     "orange1_ipass5"
    ]

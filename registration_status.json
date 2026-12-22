@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:37:58.075Z",
+  "updated": "2026-12-22T07:45:29.123Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -42,10 +42,8 @@
       "since": "2026-10-18"
     },
     "feib1_5pct": {
-      "status": "unreachable",
-      "hit": "fetch failed",
-      "since": "2026-12-21",
-      "fails": 1
+      "status": "ok",
+      "since": "2026-12-22"
     },
     "feib1_easycard": {
       "status": "ok",
@@ -345,7 +343,7 @@
       "status": "unreachable",
       "hit": "HTTP 500 / 213 字",
       "since": "2026-12-16",
-      "fails": 7
+      "fails": 8
     },
     "c7_dining_q4": {
       "status": "ok",

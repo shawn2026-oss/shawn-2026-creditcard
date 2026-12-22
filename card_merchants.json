@@ -795,6 +795,43 @@
               ]
             }
           ]
+        },
+        "allpay": {
+          "name": "全支付",
+          "value": "allpay",
+          "valid_from": "2027-01-01",
+          "valid_until": "2027-06-30",
+          "groups": [
+            {
+              "label_full": "量販超市",
+              "label_short": "量販超市",
+              "merchants": [
+                "全聯福利中心",
+                "大全聯"
+              ]
+            },
+            {
+              "label_full": "其他",
+              "label_short": "其他",
+              "merchants": [
+                "全支付國內合作通路"
+              ]
+            },
+            {
+              "label_full": "條件",
+              "label_short": "條件",
+              "merchants": [
+                "以全支付或 PX Pay 綁定 CUBE 信用卡消費（實體卡刷全聯不適用）"
+              ]
+            },
+            {
+              "label_full": "不適用",
+              "label_short": "不適用",
+              "merchants": [
+                "繳費、儲值、公益捐款"
+              ]
+            }
+          ]
         }
       }
     },

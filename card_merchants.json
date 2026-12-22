@@ -93,7 +93,7 @@
             "level3"
           ],
           "valid_from": "2026-07-01",
-          "valid_until": "2026-12-31",
+          "valid_until": "2027-06-30",
           "groups": [
             {
               "label_full": "國內百貨",
@@ -754,7 +754,7 @@
           "name": "fpg",
           "value": "fpg",
           "valid_from": "2026-07-01",
-          "valid_until": "2026-12-31",
+          "valid_until": "2027-06-30",
           "groups": [
             {
               "label_full": "加油站",

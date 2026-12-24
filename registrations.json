@@ -86,6 +86,47 @@
    ]
   },
   {
+   "id": "ubot_j2_2027h1_autopay",
+   "title": "聯邦吉鶴卡 2027上半年自扣加碼（國內2%／日本實體3.5%無上限）",
+   "cids": [
+    "j2"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2026-12-24",
+   "until": "2027-06-30",
+   "quota": "名額不限（活動期間登錄乙次即可）",
+   "how": "聯邦銀行活動登錄專區（card.ubot.com.tw）勾選「116年吉鶴卡自扣加碼回饋」，不溯及未登錄月份",
+   "url": "https://card.ubot.com.tw/eCard/activity/index.aspx",
+   "regUrl": "https://card.ubot.com.tw/eCard/activity/index.aspx",
+   "note": "2027/1/1–6/30 綁定聯邦實體帳戶或 New New Bank 自扣並完成登錄，國內一般消費由1%升至2%無上限、日本實體由2.5%升至3.5%無上限",
+   "rids": [
+    "j2_autopay_tw_2027",
+    "j2_autopay_jp_2027"
+   ]
+  },
+  {
+   "id": "ubot_j2_2027h1_jp_pay",
+   "title": "聯邦吉鶴卡 日本行動支付加碼 +2.5%（Apple Pay／Google Pay）",
+   "cids": [
+    "j2"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2026-12-24",
+   "until": "2027-06-30",
+   "quota": "名額不限（活動期間登錄乙次即可）",
+   "how": "聯邦銀行活動登錄專區（card.ubot.com.tw）勾選「吉鶴卡日本行動支付加碼2.5%」，不溯及未登錄月份",
+   "url": "https://card.ubot.com.tw/eCard/activity/index.aspx",
+   "regUrl": "https://card.ubot.com.tw/eCard/activity/index.aspx",
+   "note": "2027/1/1–6/30 於日本實體商店（不含網路、交通類）綁 Apple Pay／Google Pay 單筆感應滿台幣$100，加碼2.5%（每自然月刷$24,000封頂；搭日本實體3.5%最高6%）",
+   "rids": [
+    "j2_mobilepay_jp_2027"
+   ]
+  },
+  {
    "id": "ubot_j2_jp_mpay",
    "title": "聯邦吉鶴卡 日本 Apple Pay／Google Pay 加碼 1.5%（登錄一次）",
    "cids": [

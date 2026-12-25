@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "items": [
   {
    "id": "ubot_delivery",
@@ -1217,6 +1217,40 @@
    "url": "https://event.esunbank.com.tw/credit/kumamon-card/japan-discount.html",
    "regUrl": "https://esun.co/Hppc9",
    "note": "疊日本一般消費 2.5% 合計 8.5%；加碼每歸戶每期帳單可刷 $8,333"
+  },
+  {
+   "id": "j3_2027q1_kr_25pct",
+   "title": "玉山熊本熊卡 2027 Q1韓國實體消費2.5%無上限",
+   "cids": [
+    "j3"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2027-01-01",
+   "until": "2027-03-31",
+   "quota": "不限名額",
+   "how": "玉山官網活動頁登錄（esun.co/voFp5，預計2027/1/1開放），活動期間登錄一次即可",
+   "url": "https://event.esunbank.com.tw/credit/kumamon-card/japan-discount.html",
+   "regUrl": "https://esun.co/voFp5",
+   "note": "韓國實體商店以韓元（KRW）結帳，活動期間累積滿NT$6,666享2.5%現金回饋無上限（不含1.5%國外交易服務費）；可與韓國指定商店加碼6%疊加最高8.5%"
+  },
+  {
+   "id": "j3_2027q1_6pct",
+   "title": "玉山熊本熊卡 2027 Q1指定商店加碼6%",
+   "cids": [
+    "j3"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2027-01-01",
+   "until": "2027-03-31",
+   "quota": "不限名額",
+   "how": "玉山官網活動頁登錄（esun.co/7SJqP，預計2027/1/1開放），活動期間登錄一次即可",
+   "url": "https://event.esunbank.com.tw/credit/kumamon-card/japan-discount.html",
+   "regUrl": "https://esun.co/7SJqP",
+   "note": "日本指定商店、韓國指定商店（T-money、OLIVE YOUNG、現代/樂天百貨、樂天超市、新世界免稅店、NOL World）、台灣指定通路綁街口支付、日本PayPay共用額度，每歸戶每期帳單刷$6,667封頂；街口支付便利商店與繳稅費不適用"
   },
   {
    "id": "j5_select7",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:41:02.795Z",
+  "updated": "2026-12-25T07:53:50.150Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -17,13 +17,13 @@
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 1
+      "fails": 2
     },
     "ubot_j2_2027h1_jp_pay": {
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 1
+      "fails": 2
     },
     "ubot_j2_jp_mpay": {
       "status": "ok",
@@ -65,8 +65,10 @@
       "since": "2026-11-24"
     },
     "scsb_minions_applepay": {
-      "status": "ok",
-      "since": "2026-12-21"
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2026-12-25",
+      "fails": 1
     },
     "yuanta_applepay20": {
       "status": "ok",
@@ -151,10 +153,6 @@
       "status": "ok",
       "since": "2026-11-29"
     },
-    "cathay_shopee_travel_w2": {
-      "status": "ok",
-      "since": "2026-11-29"
-    },
     "esun_pluspay_firstbind": {
       "status": "ok",
       "since": "2026-10-18"
@@ -182,6 +180,14 @@
     "j3_jp_6pct": {
       "status": "ok",
       "since": "2026-10-18"
+    },
+    "j3_2027q1_kr_25pct": {
+      "status": "ok",
+      "since": "2026-12-25"
+    },
+    "j3_2027q1_6pct": {
+      "status": "ok",
+      "since": "2026-12-25"
     },
     "j5_select7": {
       "status": "ok",
@@ -362,14 +368,16 @@
       "since": "2026-11-09"
     },
     "scsb_twpay5": {
-      "status": "ok",
-      "since": "2026-12-21"
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2026-12-25",
+      "fails": 1
     },
     "scsb_cvs5": {
       "status": "unreachable",
-      "hit": "HTTP 500 / 213 字",
+      "hit": "fetch failed",
       "since": "2026-12-16",
-      "fails": 10
+      "fails": 11
     },
     "c7_dining_q4": {
       "status": "ok",

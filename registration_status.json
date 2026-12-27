@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:36:21.367Z",
+  "updated": "2026-12-27T07:34:28.164Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -17,13 +17,13 @@
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 3
+      "fails": 4
     },
     "ubot_j2_2027h1_jp_pay": {
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 3
+      "fails": 4
     },
     "ubot_j2_jp_mpay": {
       "status": "ok",
@@ -68,7 +68,7 @@
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-25",
-      "fails": 2
+      "fails": 3
     },
     "yuanta_applepay20": {
       "status": "ok",
@@ -371,13 +371,13 @@
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-25",
-      "fails": 2
+      "fails": 3
     },
     "scsb_cvs5": {
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-16",
-      "fails": 12
+      "fails": 13
     },
     "c7_dining_q4": {
       "status": "ok",

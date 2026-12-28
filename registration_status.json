@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:34:28.164Z",
+  "updated": "2026-12-28T08:34:33.204Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -17,13 +17,13 @@
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 4
+      "fails": 5
     },
     "ubot_j2_2027h1_jp_pay": {
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 4
+      "fails": 5
     },
     "ubot_j2_jp_mpay": {
       "status": "ok",
@@ -65,10 +65,8 @@
       "since": "2026-11-24"
     },
     "scsb_minions_applepay": {
-      "status": "unreachable",
-      "hit": "fetch failed",
-      "since": "2026-12-25",
-      "fails": 3
+      "status": "ok",
+      "since": "2026-12-28"
     },
     "yuanta_applepay20": {
       "status": "ok",
@@ -368,16 +366,14 @@
       "since": "2026-11-09"
     },
     "scsb_twpay5": {
-      "status": "unreachable",
-      "hit": "fetch failed",
-      "since": "2026-12-25",
-      "fails": 3
+      "status": "ok",
+      "since": "2026-12-28"
     },
     "scsb_cvs5": {
       "status": "unreachable",
-      "hit": "fetch failed",
+      "hit": "HTTP 500 / 213 字",
       "since": "2026-12-16",
-      "fails": 13
+      "fails": 14
     },
     "c7_dining_q4": {
       "status": "ok",
@@ -452,8 +448,10 @@
       "since": "2026-11-21"
     },
     "fb_shopee_inst2": {
-      "status": "ok",
-      "since": "2026-11-21"
+      "status": "unreachable",
+      "hit": "timeout",
+      "since": "2026-12-28",
+      "fails": 1
     },
     "orange1_youth": {
       "status": "ok",

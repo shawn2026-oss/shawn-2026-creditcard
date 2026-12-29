@@ -1285,7 +1285,27 @@
    "quota": "每季限 5,000 名",
    "how": "永豐 MMA 活動登錄頁（Code=XI88），2027/3/25 10:00 開放",
    "url": "https://mma.sinopac.com/SinoCard/Activity/Register?Code=XI88",
-   "note": "每卡戶每季可刷 $20,000；活動已延到 2027/3/31",
+   "note": "每卡戶每季可刷$20,000；限日韓泰非新台幣實體消費（DCC、新台幣不算）；兩季需各自登錄，第二季請另登錄Code=XJ97；活動至2027/6/30",
+   "rids": [
+    "c12_quarterly"
+   ]
+  },
+  {
+   "id": "c12_jkt_2027q2",
+   "title": "永豐現金回饋JCB 日韓泰季滿 $20,000 加碼 5%（2027 第二季）",
+   "cids": [
+    "c12"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "10:00"
+   },
+   "from": "2027-06-25",
+   "until": "2027-06-30",
+   "quota": "每季限 5,000 名",
+   "how": "永豐 MMA 活動登錄頁（Code=XJ97），2027/6/25 10:00 開放",
+   "url": "https://mma.sinopac.com/SinoCard/Activity/Register?Code=XJ97",
+   "note": "每卡戶每季可刷$20,000；限日韓泰非新台幣實體消費（DCC、新台幣不算）；兩季需各自登錄，不沿用第一季資格；活動至2027/6/30",
    "rids": [
     "c12_quarterly"
    ]

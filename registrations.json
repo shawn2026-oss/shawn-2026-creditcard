@@ -521,8 +521,12 @@
    ],
    "schedule": {
     "type": "monthly",
-    "day": 16,
-    "time": "16:00"
+    "day": 22,
+    "time": "16:00",
+    "overrides": {
+     "2027-01": 22
+    },
+    "baseDay": 16
    },
    "from": "2026-07-01",
    "until": "2026-12-31",
@@ -4347,7 +4351,11 @@
    "schedule": {
     "type": "monthly",
     "time": "16:00",
-    "day": 16
+    "day": 22,
+    "overrides": {
+     "2027-01": 22
+    },
+    "baseDay": 16
    },
    "from": "2026-07-16",
    "until": "2026-12-31",
@@ -4370,7 +4378,11 @@
    "schedule": {
     "type": "monthly",
     "time": "16:00",
-    "day": 16
+    "day": 22,
+    "overrides": {
+     "2027-01": 22
+    },
+    "baseDay": 16
    },
    "from": "2026-07-16",
    "until": "2026-12-31",

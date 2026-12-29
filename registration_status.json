@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:34:33.204Z",
+  "updated": "2026-12-29T08:39:47.041Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -17,13 +17,13 @@
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 5
+      "fails": 6
     },
     "ubot_j2_2027h1_jp_pay": {
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 5
+      "fails": 6
     },
     "ubot_j2_jp_mpay": {
       "status": "ok",
@@ -194,6 +194,10 @@
     "c12_jkt_2027q1": {
       "status": "ok",
       "since": "2026-10-18"
+    },
+    "c12_jkt_2027q2": {
+      "status": "ok",
+      "since": "2026-12-29"
     },
     "sinopac_superpay_q4": {
       "status": "ok",
@@ -373,7 +377,7 @@
       "status": "unreachable",
       "hit": "HTTP 500 / 213 字",
       "since": "2026-12-16",
-      "fails": 14
+      "fails": 15
     },
     "c7_dining_q4": {
       "status": "ok",
@@ -448,10 +452,8 @@
       "since": "2026-11-21"
     },
     "fb_shopee_inst2": {
-      "status": "unreachable",
-      "hit": "timeout",
-      "since": "2026-12-28",
-      "fails": 1
+      "status": "ok",
+      "since": "2026-12-29"
     },
     "orange1_youth": {
       "status": "ok",

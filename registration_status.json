@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T08:39:47.041Z",
+  "updated": "2026-12-30T08:16:00.707Z",
   "items": {
     "ubot_delivery": {
       "status": "ok",
@@ -17,13 +17,13 @@
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 6
+      "fails": 7
     },
     "ubot_j2_2027h1_jp_pay": {
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 6
+      "fails": 7
     },
     "ubot_j2_jp_mpay": {
       "status": "ok",
@@ -220,40 +220,58 @@
       "since": "2026-10-18"
     },
     "dbs_q4_collect5": {
-      "status": "ok",
-      "since": "2026-10-18"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "dbs_q4_dining": {
-      "status": "ok",
-      "since": "2026-10-18"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "dbs_q4_500bowl": {
-      "status": "ok",
-      "since": "2026-10-18"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "dbs_q4_domestic_travel": {
-      "status": "ok",
-      "since": "2026-10-18"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "dbs_q4_insurance": {
-      "status": "ok",
-      "since": "2026-10-18"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "dbs_q4_big_insurance": {
-      "status": "ok",
-      "since": "2026-10-18"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "dbs_q4_ovs_dining": {
-      "status": "ok",
-      "since": "2026-10-18"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "dbs_q4_ovs_travel": {
-      "status": "ok",
-      "since": "2026-10-18"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "cathay_apple_w2": {
-      "status": "ok",
-      "since": "2026-11-29"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 454 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "j1_asia_select": {
       "status": "ok",
@@ -362,8 +380,10 @@
       "since": "2026-11-09"
     },
     "dbs_dining_lottery": {
-      "status": "ok",
-      "since": "2026-11-09"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "feib_shopee_inst_month": {
       "status": "ok",
@@ -377,7 +397,7 @@
       "status": "unreachable",
       "hit": "HTTP 500 / 213 字",
       "since": "2026-12-16",
-      "fails": 15
+      "fails": 16
     },
     "c7_dining_q4": {
       "status": "ok",
@@ -416,20 +436,28 @@
       "since": "2026-11-21"
     },
     "dbs_ce_q4_monthly": {
-      "status": "ok",
-      "since": "2026-11-21"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "dbs_momo_dec": {
-      "status": "ok",
-      "since": "2026-12-06"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "dbs_shopee_dec": {
-      "status": "ok",
-      "since": "2026-12-06"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "dbs_mrt_applepay": {
-      "status": "ok",
-      "since": "2026-12-06"
+      "status": "unreachable",
+      "hit": "HTTP 403 / 767 字",
+      "since": "2026-12-30",
+      "fails": 1
     },
     "hsbc_mrt_q4": {
       "status": "ok",

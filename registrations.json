@@ -1683,24 +1683,67 @@
    "note": "每月領券時間為前一月最後一日 10:00（12 月券以 Richart Life App 顯示為準）；每戶每月可刷 $33,334；逾期不補領"
   },
   {
-   "id": "c11_linepay_coupon_2027q1",
-   "title": "台新Richart卡 LINE Pay 加碼 0.7%（每月領券，最高 3.0%）",
+   "id": "c11_linepay_coupon_2027_01",
+   "title": "台新Richart卡 LINE Pay 加碼 0.7%（1 月券）",
    "cids": [
     "c11"
    ],
    "schedule": {
-    "type": "monthly",
-    "day": 1,
+    "type": "once",
     "time": "10:00"
    },
-   "from": "2026-12-31",
-   "until": "2027-03-31",
-   "quota": "每月限 250,000 張",
-   "how": "Richart Life App「優惠 → 優惠券 → Richart卡加碼」每月獨立領 LINE Pay 券（1 月券 12/31 10:00 開放）；須台新帳戶自扣＋綁定台新 LINE 官方帳號個人化服務",
+   "from": "2027-01-05",
+   "until": "2027-01-31",
+   "quota": "限 250,000 張，領完為止",
+   "how": "Richart Life App「優惠 → 優惠券 → Richart卡加碼」領 LINE Pay 券，1/5 10:00 開放；須設定台新帳戶自扣卡費、綁定台新 LINE 官方帳號個人化服務",
    "url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/77509a62-84c5-11f0-b432-0050568c09e3",
    "regUrl": "https://apps.apple.com/tw/app/id1185371908",
    "regType": "app",
-   "note": "2027/1/1–3/31 領券加碼 +0.7%（搭 Pay著刷 2.3% 最高 3.0%，沒領券 2.3%），每自然月刷$42,858封頂；每月獨立領券不得帶到下月",
+   "note": "1 月的台灣 LINE Pay 消費 +0.7%（搭 Pay著刷 2.3%，最高 3.0%），刷 $42,858 封頂；每個月的券要分開領，逾期不補",
+   "rids": [
+    "c11_linepay_2027q1"
+   ]
+  },
+  {
+   "id": "c11_linepay_coupon_2027_02",
+   "title": "台新Richart卡 LINE Pay 加碼 0.7%（2 月券）",
+   "cids": [
+    "c11"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "10:00"
+   },
+   "from": "2027-01-29",
+   "until": "2027-02-28",
+   "quota": "限 250,000 張，領完為止",
+   "how": "Richart Life App「優惠 → 優惠券 → Richart卡加碼」領 LINE Pay 券，1/29 10:00 開放；須設定台新帳戶自扣卡費、綁定台新 LINE 官方帳號個人化服務",
+   "url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/77509a62-84c5-11f0-b432-0050568c09e3",
+   "regUrl": "https://apps.apple.com/tw/app/id1185371908",
+   "regType": "app",
+   "note": "2 月的台灣 LINE Pay 消費 +0.7%（搭 Pay著刷 2.3%，最高 3.0%），刷 $42,858 封頂；每個月的券要分開領，逾期不補",
+   "rids": [
+    "c11_linepay_2027q1"
+   ]
+  },
+  {
+   "id": "c11_linepay_coupon_2027_03",
+   "title": "台新Richart卡 LINE Pay 加碼 0.7%（3 月券）",
+   "cids": [
+    "c11"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "10:00"
+   },
+   "from": "2027-02-26",
+   "until": "2027-03-31",
+   "quota": "限 250,000 張，領完為止",
+   "how": "Richart Life App「優惠 → 優惠券 → Richart卡加碼」領 LINE Pay 券，2/26 10:00 開放；須設定台新帳戶自扣卡費、綁定台新 LINE 官方帳號個人化服務",
+   "url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/77509a62-84c5-11f0-b432-0050568c09e3",
+   "regUrl": "https://apps.apple.com/tw/app/id1185371908",
+   "regType": "app",
+   "note": "3 月的台灣 LINE Pay 消費 +0.7%（搭 Pay著刷 2.3%，最高 3.0%），刷 $42,858 封頂；每個月的券要分開領，逾期不補",
    "rids": [
     "c11_linepay_2027q1"
    ]

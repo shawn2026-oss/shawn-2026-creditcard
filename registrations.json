@@ -5069,6 +5069,69 @@
    "rids": [
     "c7_dining_2027q1"
    ]
+  },
+  {
+   "id": "ctbc_lp_overseas_2027q1",
+   "title": "中信LINE Pay卡 海外實體 登錄加碼 +2.2%（2027 第一季）",
+   "cids": [
+    "ctbc_lp",
+    "ctbc_lp_jcb"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 2,
+    "days": [
+     2,
+     20
+    ],
+    "time": "12:00"
+   },
+   "from": "2027-01-01",
+   "until": "2027-03-31",
+   "quota": "每次限 8,000 名",
+   "how": "中國信託 LINE Pay 卡活動頁登錄；2 日沒搶到，當月 20 日中午 12:00 還有一次",
+   "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+   "note": "一季登錄一次即可；VISA、JCB 合計每季刷 $20,454 封頂。加碼每季限 25,000 名，登錄後先刷先算；消費要在 2027/4/20 前入帳；網路交易、條碼支付、第三方支付不算",
+   "rids": [
+    "ctbc_lp_oversea_bonus_2027q1",
+    "ctbc_lp_jcb_oversea_bonus_2027q1"
+   ]
+  },
+  {
+   "id": "ctbc_lp_visa_merchants_2027h1",
+   "title": "中信LINE Pay卡(VISA) 指定通路 5%（星巴克／Uber Eats／蝦皮／酷澎／Netflix／IKEA／Trip.com／Airbnb／ZARA／寶雅／lululemon／雄獅）",
+   "cids": [
+    "ctbc_lp"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 2,
+    "time": "12:00"
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "quota": "每通路每月限 8,000 名",
+   "how": "中國信託 LINE Pay 卡活動頁逐通路登錄，每月 2 日中午 12:00 開放；每季登錄一次即整季有效",
+   "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html",
+   "note": "每通路每季可刷 $2,500"
+  },
+  {
+   "id": "ctbc_lp_jcb_merchants_2027h1",
+   "title": "中信LINE Pay卡(JCB) 指定通路 10%（摩斯／壽司郎／藏壽司／客美多／UNIQLO／GU／唐吉訶德／宜得利／台灣虎航／すき家／日藥本舖）",
+   "cids": [
+    "ctbc_lp_jcb"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 2,
+    "time": "12:00"
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "quota": "每通路每月限 5,000 名",
+   "how": "中國信託 LINE Pay 卡活動頁逐通路登錄，每月 2 日中午 12:00 開放；每季登錄一次即整季有效",
+   "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html",
+   "note": "每通路每季可刷 $2,222；韓國新世界百貨也在名單內，到 3/31，限韓國實體門市"
   }
  ]
 }

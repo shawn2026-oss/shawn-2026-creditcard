@@ -4740,6 +4740,335 @@
    "rids": [
     "orange1_ipass5"
    ]
+  },
+  {
+   "id": "esun_icash_711_2027h1",
+   "title": "玉山 7-ELEVEN 綁 icash Pay 加碼 6%",
+   "cids": [
+    "miao1",
+    "ubear1"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 15,
+    "time": "10:00"
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "quota": "每月限 7,000 名",
+   "how": "玉山銀行官網活動頁登錄（限正卡）",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8023",
+   "note": "每月可刷 $3,333"
+  },
+  {
+   "id": "kgi1_mobilepay_2027",
+   "title": "凱基魔Buy卡 行動支付 +3.3%",
+   "cids": [
+    "kgi1"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 1,
+    "unknown": true
+   },
+   "from": "2027-01-01",
+   "until": "2027-12-31",
+   "how": "凱基銀行官網「活動登錄」（每月登錄，開放時間以官網為準）",
+   "url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
+   "note": "當月行動支付國內消費滿 $3,000 才有；每月可刷 $9,090"
+  },
+  {
+   "id": "esun_poya_weekend_2027",
+   "title": "玉山寶雅聯名卡 週末狂歡日 13%",
+   "cids": [
+    "esun_poya"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2027-01-01",
+   "until": "2027-12-31",
+   "how": "玉山寶雅悠遊聯名卡活動頁登錄，活動期間登錄一次",
+   "url": "https://event.esunbank.com.tw/credit/poya-card-b/index.html",
+   "note": "週六、日在寶雅門市或寶雅線上買單筆滿 $999 13%，每月可刷 $2,307",
+   "rids": [
+    "esun_poya_weekend"
+   ]
+  },
+  {
+   "id": "cathay_shopee_travel_2027q1",
+   "title": "國泰蝦皮聯名卡 指定外送／交通／旅遊 +6.5%（2027 第一季）",
+   "cids": [
+    "cathay_shopee"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "16:00"
+   },
+   "from": "2027-03-23",
+   "until": "2027-03-25",
+   "quota": "限 10,000 名",
+   "how": "國泰世華官網登錄專區或國泰優惠 App，3/23 16:00～3/25 23:59（限正卡人資料）",
+   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202506/sp-travel",
+   "note": "1/1～3/31 在指定外送、交通、旅遊通路刷這張卡共 7%，這一波可刷 $46,154",
+   "rids": [
+    "cathay_shopee_travel_2027h1",
+    "cathay_shopee_travel_uber_2027h1"
+   ]
+  },
+  {
+   "id": "cathay_shopee_travel_2027q2",
+   "title": "國泰蝦皮聯名卡 指定外送／交通／旅遊 +6.5%（2027 第二季）",
+   "cids": [
+    "cathay_shopee"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "16:00"
+   },
+   "from": "2027-06-23",
+   "until": "2027-06-25",
+   "quota": "限 10,000 名",
+   "how": "國泰世華官網登錄專區或國泰優惠 App，6/23 16:00～6/25 23:59（限正卡人資料）",
+   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202506/sp-travel",
+   "note": "4/1～6/30 在指定外送、交通、旅遊通路刷這張卡共 7%，這一波可刷 $46,154",
+   "rids": [
+    "cathay_shopee_travel_2027h1",
+    "cathay_shopee_travel_uber_2027h1"
+   ]
+  },
+  {
+   "id": "cathay_shopee_0111",
+   "title": "國泰蝦皮聯名卡 1/11 促刷檔期 +6%",
+   "cids": [
+    "cathay_shopee"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "16:00"
+   },
+   "from": "2027-01-11",
+   "until": "2027-01-11",
+   "how": "國泰世華官網登錄專區或國泰優惠 App，1/11 當天 16:00～23:59 登錄",
+   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202411/sp-campaign",
+   "note": "1/11 當天在蝦皮刷這張卡 +6% 蝦幣，每戶可刷 $33,334",
+   "shops": [
+    "蝦皮"
+   ]
+  },
+  {
+   "id": "feib1_channel_2027h1",
+   "title": "遠銀快樂卡 指定通路當月滿 $5,000 回 $300",
+   "cids": [
+    "feib1"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 1
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "quota": "每月限 15,000 名",
+   "how": "遠東商銀官網活動頁登錄（當月內登錄）",
+   "url": "https://www.feib.com.tw/activity?id=1980",
+   "note": "百貨超市／服飾／momo、蝦皮、酷澎／LINE Pay；每月一次",
+   "rids": [
+    "feib1_channel_pay_2027h1",
+    "feib1_channel_merchant_2027h1"
+   ]
+  },
+  {
+   "id": "feib1_easycard_2027h1",
+   "title": "遠銀快樂卡 悠遊卡自動加值 5%",
+   "cids": [
+    "feib1"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 1
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "how": "遠東商銀官網活動頁登錄（當月內登錄）",
+   "url": "https://www.feib.com.tw/activity?id=1980",
+   "note": "每月可刷 $1,000"
+  },
+  {
+   "id": "ileo1_delivery_2027h1",
+   "title": "一銀信用卡 Uber Eats／foodpanda／MOS 線上儲值 當月滿 $5,000 加碼 5%",
+   "cids": [
+    "ileo1",
+    "fb1"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 22,
+    "time": "10:00"
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "quota": "每月限 1,200 名",
+   "how": "第一銀行信用卡官網活動頁登錄",
+   "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565705058441&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
+   "note": "當月三通路累積滿 $5,000；每月可刷 $4,000",
+   "rids": [
+    "ileo1_delivery5_2027h1",
+    "fb1_delivery5_2027h1"
+   ]
+  },
+  {
+   "id": "ileo1_voucher_2027h1",
+   "title": "一銀iLEO卡 平台／數位訂閱 領券 5%",
+   "cids": [
+    "ileo1"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 15,
+    "time": "10:00"
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "quota": "每月限 3,000 名",
+   "how": "第一銀行信用卡官網活動頁登錄（5 月改 14 日）",
+   "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565707769555&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
+   "note": "momo、蝦皮、酷澎、Klook、KKday；當月一般消費滿 5 筆、iLEO 帳戶扣繳並申請電子帳單；每月可刷 $4,000",
+   "rids": [
+    "ileo1_shopee_voucher_2027h1"
+   ]
+  },
+  {
+   "id": "fb1_new_2027h1",
+   "title": "一銀icash聯名卡 新戶日本、韓國 10%",
+   "cids": [
+    "fb1"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2027-01-01",
+   "until": "2027-07-31",
+   "how": "第一銀行信用卡官網活動頁登錄，7/31 前完成",
+   "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565705367638&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
+   "note": "2027/1/1～6/30 首次核卡，核卡 60 天內；可刷 $5,000",
+   "rids": [
+    "fb1_new_jpkr_2027"
+   ]
+  },
+  {
+   "id": "esun_cpc_2027q1",
+   "title": "玉山卡 中油直營站加油滿 $3,000 加碼 3%",
+   "cids": [
+    "c7",
+    "j3",
+    "ubear1",
+    "miao1"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 22,
+    "time": "12:00"
+   },
+   "from": "2027-01-01",
+   "until": "2027-03-31",
+   "quota": "每月限 20,000 名",
+   "how": "玉山銀行官網活動頁或玉山Wallet App登錄（限正卡），1/22、2/22、3/22 12:00 起至當月最後一日",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7032",
+   "note": "當月於台灣中油直營站加油累積滿 $3,000；每月每歸戶刷 $3,333 封頂；LINE Pay、街口等第三方支付不適用",
+   "rids": [
+    "c7_cpc_2027q1",
+    "j3_cpc_2027q1",
+    "ubear1_cpc_2027q1",
+    "miao1_cpc_2027q1"
+   ]
+  },
+  {
+   "id": "esun_pluspay5_2027q1",
+   "title": "玉山卡 綁全盈+PAY 單筆滿 $100 加碼 5%",
+   "cids": [
+    "c7",
+    "j3",
+    "ubear1",
+    "miao1",
+    "esun_pi",
+    "esun_poya"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "10:00"
+   },
+   "from": "2027-01-04",
+   "until": "2027-03-31",
+   "how": "玉山官網活動頁 1/4 10:00 起登錄一次（限正卡），登錄那個月才開始算",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8053",
+   "note": "含全家、繳稅、水電瓦斯；每歸戶每月刷 $2,000 封頂",
+   "rids": [
+    "c7_pluspay5_2027q1",
+    "j3_pluspay5_2027q1",
+    "ubear1_pluspay5_2027q1",
+    "miao1_pluspay5_2027q1",
+    "esun_pi_pluspay5_2027q1",
+    "esun_poya_pluspay5_2027q1",
+    "c7_pluspay5_2027q1_ng",
+    "j3_pluspay5_2027q1_ng",
+    "ubear1_pluspay5_2027q1_ng",
+    "miao1_pluspay5_2027q1_ng",
+    "esun_pi_pluspay5_2027q1_ng",
+    "esun_poya_pluspay5_2027q1_ng"
+   ]
+  },
+  {
+   "id": "c7_family_pluspay_2027q1",
+   "title": "玉山UNI卡 全家綁全盈+PAY 加碼 5%",
+   "cids": [
+    "c7"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "10:00"
+   },
+   "from": "2027-01-04",
+   "until": "2027-03-31",
+   "how": "玉山官網活動頁 1/4 10:00 起登錄一次（限正卡），登錄那個月才開始算",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8053",
+   "note": "限 Mastercard 版；每歸戶每月刷 $2,000 封頂，可與全盈+PAY 5% 疊加（最高 10%）",
+   "rids": [
+    "c7_family_pluspay5_2027q1"
+   ]
+  },
+  {
+   "id": "c7_pxmart_wed_2027h1",
+   "title": "玉山UNI卡 週三玉山日 全聯單筆滿 $1,000 送 100 點",
+   "cids": [
+    "c7"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "how": "玉山Wallet「我的 > 玉山Unicard－我的方案」領取",
+   "url": "https://event.esunbank.com.tw/credit/unicard/campaign.html",
+   "note": "每週三綁全支付或 PX Pay 於全聯／大全聯實體門市單筆滿 $1,000；每週三限送一次"
+  },
+  {
+   "id": "c7_dining_2027q1",
+   "title": "玉山UNI卡 國內餐飲當月滿 $5,000 加碼 3%",
+   "cids": [
+    "c7"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 1
+   },
+   "from": "2027-01-01",
+   "until": "2027-02-28",
+   "how": "玉山Wallet「我的 > 玉山Unicard－我的方案」領取，每月須在當月最後一天前完成",
+   "url": "https://event.esunbank.com.tw/credit/unicard/campaign.html",
+   "note": "國內餐飲（MCC 5811～5814）當月累計滿 $5,000，每歸戶每月刷 $10,000 封頂；第三方支付不算",
+   "rids": [
+    "c7_dining_2027q1"
+   ]
   }
  ]
 }

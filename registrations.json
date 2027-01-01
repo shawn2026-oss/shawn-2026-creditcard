@@ -5132,6 +5132,186 @@
    "how": "中國信託 LINE Pay 卡活動頁逐通路登錄，每月 2 日中午 12:00 開放；每季登錄一次即整季有效",
    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html",
    "note": "每通路每季可刷 $2,222；韓國新世界百貨也在名單內，到 3/31，限韓國實體門市"
+  },
+  {
+   "id": "orange1_pay5_2027q1",
+   "title": "王道簽帳金融卡 王道支付趣 +5%",
+   "cids": [
+    "orange1",
+    "obank_ohigh"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 4,
+    "time": "14:00",
+    "shift": "next",
+    "baseDay": 1
+   },
+   "from": "2027-01-01",
+   "until": "2027-03-31",
+   "quota": "每月限 5,000 名",
+   "how": "王道銀行活動登錄頁（o-bank.com/egift/RegisterCampaign），每月 1 日 14:00 起，遇假日順延次一營業日（1/4、2/1、3/2），無限卡免登錄",
+   "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331",
+   "regUrl": "https://www.o-bank.com/egift/RegisterCampaign",
+   "note": "Apple Pay／LINE Pay／街口／悠遊付／全盈+PAY／iPASS MONEY／icash Pay／全支付，單筆滿 $300；每月可刷 $24,000；Uber Eats／Uber／SHOPLINE 內建 LINE Pay 不算",
+   "rids": [
+    "orange1_reg_pay_2027q1",
+    "obank_ohigh_reg_pay_2027q1"
+   ]
+  },
+  {
+   "id": "orange1_dept_2027q1",
+   "title": "王道簽帳金融卡 百貨好食集 +5%",
+   "cids": [
+    "orange1",
+    "obank_ohigh"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 4,
+    "time": "14:00",
+    "shift": "next",
+    "baseDay": 3
+   },
+   "from": "2027-01-01",
+   "until": "2027-03-31",
+   "quota": "每月限 6,000 名",
+   "how": "王道銀行活動登錄頁（o-bank.com/egift/RegisterCampaign），每月 3 日 14:00 起，遇假日順延次一營業日（1/4、2/3、3/3），無限卡免登錄",
+   "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_1",
+   "regUrl": "https://www.o-bank.com/egift/RegisterCampaign",
+   "note": "限實體卡、不適用行動支付；指定百貨 MCC 5311／餐飲；每月可刷 $10,000",
+   "rids": [
+    "orange1_dept_2027q1",
+    "obank_ohigh_dept_2027q1"
+   ]
+  },
+  {
+   "id": "orange1_overseas_2027q1",
+   "title": "王道簽帳金融卡 海外購物是王道 +5%",
+   "cids": [
+    "orange1",
+    "obank_ohigh"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 5,
+    "time": "14:00",
+    "shift": "next",
+    "baseDay": 5
+   },
+   "from": "2027-01-01",
+   "until": "2027-03-31",
+   "quota": "每月限 5,000 名",
+   "how": "王道銀行活動登錄頁（o-bank.com/egift/RegisterCampaign），每月 5 日 14:00 起，遇假日順延次一營業日（1/5、2/11、3/5），無限卡免登錄",
+   "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_3",
+   "regUrl": "https://www.o-bank.com/egift/RegisterCampaign",
+   "note": "海外實體／海外網購，不適用行動支付（含支付寶、微信、VNPAY）、排除部分歐洲 31 國；每月可刷 $30,000",
+   "rids": [
+    "orange1_overseas_2027q1",
+    "obank_ohigh_overseas_2027q1"
+   ]
+  },
+  {
+   "id": "orange1_insurance_2027q1",
+   "title": "王道簽帳金融卡 王道安心繳刷保費 +2%",
+   "cids": [
+    "orange1",
+    "obank_ohigh"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 15,
+    "time": "14:00",
+    "shift": "next",
+    "baseDay": 15
+   },
+   "from": "2027-01-01",
+   "until": "2027-03-31",
+   "quota": "每月限 5,000 名",
+   "how": "王道銀行活動登錄頁（o-bank.com/egift/RegisterCampaign），每月 15 日 14:00 起，遇假日順延次一營業日（1/15、2/15、3/15），無限卡免登錄",
+   "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_2",
+   "regUrl": "https://www.o-bank.com/egift/RegisterCampaign",
+   "note": "當月國內台幣保費累積滿 $3,000 才有，不適用行動支付／帳戶轉帳／繳費平台；每月可刷 $60,000",
+   "rids": [
+    "orange1_insurance_2027q1",
+    "obank_ohigh_insurance_2027q1"
+   ]
+  },
+  {
+   "id": "ubot_digital_2027h1",
+   "title": "聯邦卡 外送／影音／遊戲／AI 5%（當月滿 $8,000 升級 10%）",
+   "cids": [
+    "c5",
+    "c2",
+    "j2",
+    "ubot_m",
+    "ubot_lb"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 10,
+    "time": "15:00"
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "quota": "每月限 6,000 名",
+   "how": "聯邦官網「限時登錄活動專區」→ 其他平台 →「指定數位訂閱」，消費當月登錄",
+   "url": "https://activity.ubot.com.tw/aws_act/2027/202701sub/index.htm",
+   "regUrl": "https://cardweb.ubot.com.tw/register_extra",
+   "note": "單筆滿 $159；聯邦卡合計每月 5% 可刷 $2,000、10% 可刷 $3,000；LINE Pay／街口等第三方支付不算",
+   "rids": [
+    "c5_ubot_digital_2027",
+    "c2_ubot_digital_2027",
+    "j2_ubot_digital_2027",
+    "ubot_m_ubot_digital_2027",
+    "ubot_lb_ubot_digital_2027"
+   ]
+  },
+  {
+   "id": "ubot_market_2027h1",
+   "title": "聯邦卡 美廉社／小北百貨／樂家康 6%",
+   "cids": [
+    "c5",
+    "c2",
+    "j2",
+    "ubot_m",
+    "ubot_lb"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 15,
+    "time": "11:00"
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "quota": "每月限 8,000 名",
+   "how": "聯邦官網「活動登錄」→「一般活動登錄專區」，消費當月登錄",
+   "url": "https://activity.ubot.com.tw/aws_act/2027/202701supermarket/index.htm",
+   "regUrl": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+   "note": "單筆滿 $300；聯邦卡合計每月可刷 $1,667",
+   "rids": [
+    "c5_ubot_market_2027",
+    "c2_ubot_market_2027",
+    "j2_ubot_market_2027",
+    "ubot_m_ubot_market_2027",
+    "ubot_lb_ubot_market_2027"
+   ]
+  },
+  {
+   "id": "c11_fx_task",
+   "title": "台新Richart卡 權益方案隨你切 換匯任務加碼 +2.7%",
+   "cids": [
+    "c11"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2027-01-01",
+   "until": "2027-01-31",
+   "quota": "每月限 5,000 名（依完成換匯先後）",
+   "how": "Richart Life App 或 Richart App 領券（擇一），並以 Richart App 完成一筆換匯",
+   "url": "https://richart.tw/TSDIB_RichartWeb/discount/discount-details?discount=278",
+   "note": "當月透過 Richart App 任換匯一筆且月底美元活存餘額達 USD 500；各權益加碼 +2.7%，合計每月上限 200 點"
   }
  ]
 }

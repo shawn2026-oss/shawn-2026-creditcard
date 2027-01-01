@@ -1,354 +1,57 @@
 {
-  "updated": "2026-12-31T08:17:41.935Z",
+  "updated": "2027-01-01T08:43:27.911Z",
   "items": {
-    "ubot_delivery": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "esun_icash_711": {
-      "status": "full",
-      "month": "2026-12",
-      "hit": "人工確認額滿（12/31 08:53）",
-      "manual": true,
-      "since": "2026-12-31"
-    },
-    "ubot_j2_jp_transit": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
     "ubot_j2_2027h1_autopay": {
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 8
+      "fails": 9
     },
     "ubot_j2_2027h1_jp_pay": {
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 8
-    },
-    "ubot_j2_jp_mpay": {
-      "status": "ok",
-      "since": "2026-10-24"
+      "fails": 9
     },
     "ubot_j2_5th": {
       "status": "ok",
       "since": "2026-10-18"
     },
-    "orange1_pay5": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "orange1_overseas": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "orange1_dept": {
-      "status": "ok",
-      "since": "2026-12-02"
-    },
-    "orange1_insurance": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "kgi1_mobilepay": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "feib1_5pct": {
-      "status": "full",
-      "month": "2026-12",
-      "hit": "人工確認額滿（12/23 12:42）",
-      "manual": true,
-      "since": "2026-12-23"
-    },
-    "feib1_easycard": {
-      "status": "ok",
-      "since": "2026-11-24"
-    },
-    "scsb_minions_applepay": {
-      "status": "ok",
-      "since": "2026-12-28"
-    },
-    "yuanta_applepay20": {
-      "status": "ok",
-      "since": "2026-11-28"
-    },
-    "yuanta_applepay_mc2000": {
-      "status": "ok",
-      "since": "2026-11-28"
-    },
-    "fb1_pay3": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "ctbc_lp_overseas_q4": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "ctbc_lp_visa_merchants": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "ctbc_lp_jcb_merchants": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "ileo1_delivery": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "ileo1_pchome": {
-      "status": "ok",
-      "since": "2026-12-05"
-    },
-    "ileo1_yahoo": {
-      "status": "ok",
-      "since": "2026-12-05"
-    },
-    "ileo1_ettoday": {
-      "status": "ok",
-      "since": "2026-12-05"
-    },
-    "j1_jkt": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "j1_jp_transit": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "j5_jkt_q4": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "sunny1_donki_q4": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "c4_life": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "esun_icash_wanchiafu": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "esun_cpc_q4": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "esun_travel_q4": {
-      "status": "full",
-      "month": "2026-12",
-      "hit": "人工確認額滿（12/23 17:05）",
-      "manual": true,
-      "since": "2026-12-23"
-    },
-    "esun_travel_q4_bonus": {
-      "status": "ok",
-      "since": "2026-12-23"
-    },
-    "cathay_shopee_shopee_app": {
-      "status": "ok",
-      "since": "2026-11-29"
-    },
-    "esun_pluspay_firstbind": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "esun_pluspay6": {
-      "status": "ok",
-      "since": "2026-11-10"
-    },
-    "c7_family_pluspay": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "c7_pxmart_wed": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "c7_upower": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "c7_insurance": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "j3_jp_6pct": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
     "j3_2027q1_kr_25pct": {
-      "status": "unreachable",
-      "hit": "HTTP 200 / 13 字",
-      "since": "2026-12-31",
-      "fails": 1
+      "status": "ok",
+      "since": "2027-01-01"
     },
     "j3_2027q1_6pct": {
       "status": "unreachable",
       "hit": "HTTP 200 / 13 字",
       "since": "2026-12-31",
-      "fails": 1
-    },
-    "j5_select7": {
-      "status": "ok",
-      "since": "2026-11-09"
+      "fails": 2
     },
     "c12_jkt_2027q1": {
-      "status": "ok",
-      "since": "2026-10-18"
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2027-01-01",
+      "fails": 1
     },
     "c12_jkt_2027q2": {
-      "status": "ok",
-      "since": "2026-12-29"
-    },
-    "sinopac_superpay_q4": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "j4_overseas_q4": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "daway1_1000days": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "hsbc_q4_installment": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "hsbc_q4_fuel": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "dbs_q4_collect5": {
       "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
+      "hit": "fetch failed",
+      "since": "2027-01-01",
+      "fails": 1
     },
-    "dbs_q4_dining": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "dbs_q4_500bowl": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "dbs_q4_domestic_travel": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "dbs_q4_insurance": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "dbs_q4_big_insurance": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "dbs_q4_ovs_dining": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "dbs_q4_ovs_travel": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "cathay_apple_w2": {
+    "c11_linepay_coupon_2027_01": {
       "status": "ok",
-      "since": "2026-12-31"
+      "since": "2027-01-01"
     },
-    "j1_asia_select": {
+    "c11_linepay_coupon_2027_02": {
       "status": "ok",
-      "since": "2026-10-18"
+      "since": "2027-01-01"
     },
-    "c11_linepay_coupon": {
+    "c11_linepay_coupon_2027_03": {
       "status": "ok",
-      "since": "2026-10-18"
-    },
-    "c11_linepay_coupon_2027q1": {
-      "status": "ok",
-      "since": "2026-12-24"
-    },
-    "c6_jko_billpay": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "feib1_monthly_spend": {
-      "status": "ok",
-      "since": "2026-11-15"
-    },
-    "c8_relax_reward": {
-      "status": "ok",
-      "since": "2026-12-08"
+      "since": "2027-01-01"
     },
     "ubot_j2_ayataka": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "ubot_overseas_3pct": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "ubot_travel_q4": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "ubot_sub_q4": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "c2_ipass_greenpoints": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "ubot_ipass_green10": {
-      "status": "ok",
-      "since": "2026-11-03",
-      "rewardFull": true,
-      "rewardMonth": "2026-12",
-      "rewardHit": "聯邦信用卡 綁定 iPASS MONEY 10% 綠點 12 月名額已滿"
-    },
-    "c10_icash_autoload": {
-      "status": "ok",
-      "since": "2026-10-23",
-      "rewardFull": true,
-      "rewardMonth": "2026-12",
-      "rewardHit": "中信 UniOpen 卡 自動加值 10% 12 月名額已滿"
-    },
-    "c10_books_weekend": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "ileo1_coupon": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "fb1_autoload2": {
-      "status": "ok",
-      "since": "2026-10-18"
-    },
-    "orange1_shopfest": {
       "status": "ok",
       "since": "2026-10-18"
     },
@@ -360,141 +63,9 @@
       "status": "ok",
       "since": "2026-11-08"
     },
-    "esun_poya_weekend": {
-      "status": "ok",
-      "since": "2026-11-08"
-    },
-    "esun_autopay_5pct": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "fubon_coupang_q4": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "fubon_taobao_q4": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "fubon_pchome_q4": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "j1_myjapan_hakata_sapporo": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "dbs_dining_lottery": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "feib_shopee_inst_month": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "scsb_twpay5": {
-      "status": "ok",
-      "since": "2026-12-28"
-    },
-    "scsb_cvs5": {
-      "status": "unreachable",
-      "hit": "HTTP 500 / 213 字",
-      "since": "2026-12-16",
-      "fails": 17
-    },
-    "c7_dining_q4": {
-      "status": "ok",
-      "since": "2026-11-09"
-    },
-    "easywallet_dining_weekly": {
-      "status": "ok",
-      "since": "2026-11-12"
-    },
-    "esun_fpcc_pay_firstbind": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
     "c7_mercuries_insurance": {
       "status": "ok",
       "since": "2026-11-21"
-    },
-    "fubon_shopee_q4": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "fubon_home_inst_q4": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_travel_q4": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_overseas_q4": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "sinopac_furniture_q4": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "dbs_ce_q4_monthly": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "dbs_momo_dec": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "dbs_shopee_dec": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "dbs_mrt_applepay": {
-      "status": "unreachable",
-      "hit": "HTTP 403 / 767 字",
-      "since": "2026-12-30",
-      "fails": 2
-    },
-    "hsbc_mrt_q4": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "fb_pchome_3pct": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "fb_pchome_inst2": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "fb_yahoo_3pct": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "fb_yahoo_inst2": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "fb_shopee_inst2": {
-      "status": "ok",
-      "since": "2026-12-29"
-    },
-    "orange1_youth": {
-      "status": "ok",
-      "since": "2026-11-21"
-    },
-    "orange1_ipass_green5": {
-      "status": "ok",
-      "since": "2026-12-03"
     }
   }
 }

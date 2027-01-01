@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2027-01-01",
  "items": [
   {
    "id": "ubot_delivery",
@@ -587,7 +587,7 @@
   },
   {
    "id": "j1_jkt",
-   "title": "富邦J卡 日韓泰實體 +3%（每季登錄一次即可）",
+   "title": "富邦J卡 日韓泰實體 +3%（2027 第一季，登錄一次即可）",
    "cids": [
     "j1"
    ],
@@ -596,21 +596,24 @@
     "day": 20,
     "time": "16:00"
    },
-   "until": "2026-12-31",
+   "from": "2027-01-01",
+   "until": "2027-03-31",
    "quota": "每月限 20,000 名",
    "how": "Fubon+ App「優惠 → 活動登錄」；一季內登錄成功一次就整季有效",
-   "note": "單筆滿 $1,000；日韓每季可刷 $33,333、泰國 $20,000",
-   "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+   "note": "單筆滿 $1,000，日韓泰共用每季刷 $33,333 封頂；交通卡儲值不算",
+   "url": "https://www.fubon.com/banking/personal/credit_card/all_card/omiyage/omiyage.htm",
    "regUrl": "https://apps.apple.com/tw/app/id6479990131",
    "regType": "app",
    "rids": [
     "j1_jpkr_physical",
-    "j1_th_physical"
+    "j1_th_physical",
+    "j1_jpkr_physical_2027q1",
+    "j1_th_physical_2027q1"
    ]
   },
   {
    "id": "j1_jp_transit",
-   "title": "富邦J卡 日本交通卡儲值 +7%（每季登錄一次即可）",
+   "title": "富邦J卡 日本交通卡儲值 +7%（2027 第一季，登錄一次即可）",
    "cids": [
     "j1"
    ],
@@ -619,15 +622,41 @@
     "day": 18,
     "time": "16:00"
    },
-   "until": "2026-12-31",
+   "from": "2027-01-01",
+   "until": "2027-03-31",
    "quota": "每月限 10,000 名",
    "how": "Fubon+ App「優惠 → 活動登錄」；一季內登錄成功一次就整季有效",
-   "note": "單筆儲值滿 $2,000；每季可刷 $2,857",
+   "note": "Apple Pay 綁 J 卡儲值 Suica／PASMO／ICOCA，單筆滿 $2,000，每季刷 $2,857 封頂；和實體 +3% 分開登錄",
    "url": "https://www.fubon.com/banking/personal/credit_card/all_card/omiyage/omiyage.htm",
    "regUrl": "https://apps.apple.com/tw/app/id6479990131",
    "regType": "app",
    "rids": [
-    "j1_suica"
+    "j1_suica",
+    "j1_suica_2027q1"
+   ]
+  },
+  {
+   "id": "costco1_overseas_2027h1",
+   "title": "富邦Costco卡 海外實體 +4%／精選通路 +2%",
+   "cids": [
+    "costco1"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 1,
+    "time": "00:00"
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "quota": "每月限 50,000 名",
+   "how": "Fubon+ App「優惠 → 活動登錄」；每月都要登錄，限正卡",
+   "note": "海外刷 $15,000 或精選刷 $30,000 封頂，兩項共用；LINE Pay、街口等電子支付不算",
+   "url": "https://www.fubon.com/banking/personal/credit_card/all_card/costco/costco.htm",
+   "regUrl": "https://apps.apple.com/tw/app/id6479990131",
+   "regType": "app",
+   "rids": [
+    "costco1_overseas_2027",
+    "costco1_select_2027"
    ]
   },
   {

@@ -5403,6 +5403,111 @@
    "shops": [
     "蝦皮"
    ]
+  },
+  {
+   "id": "mega_ftc_2027q1",
+   "title": "兆豐 Mega One卡／BT21卡 優惠自由選 +1%（2027 第一季）",
+   "cids": [
+    "mega_one",
+    "mega_bt21"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 5,
+    "time": "10:00",
+    "overrides": {
+     "2027-01": 5
+    },
+    "baseDay": 2
+   },
+   "from": "2027-01-01",
+   "until": "2027-03-31",
+   "quota": "每個通路每月限 2,500 名",
+   "how": "兆豐官網活動頁，1/5、2/2、3/2 10:00 開放（限正卡人）；每月四類選一類登錄，選了不能改：旅遊假期、國內吃住、數位訂閱、指定支付",
+   "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/116q1ftc",
+   "note": "要用電子帳單並設定帳戶自動扣繳，當月一般消費滿 3 筆；每月刷 $15,000 封頂，兩張卡同一戶合併計算、每月也只能登錄一類"
+  },
+  {
+   "id": "mega_one_autopay_2027h1",
+   "title": "兆豐 Mega One卡 國外消費自扣加碼 +0.12%",
+   "cids": [
+    "mega_one"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "how": "兆豐官網活動頁登錄一次，從登錄當月算到 6/30；2026 年登錄過的不用再登",
+   "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2025megaonebuy",
+   "regUrl": "https://marketing.megabank.com.tw/campaign_login/megaonebuy",
+   "note": "要用電子帳單並設定帳戶自動扣繳；國外網購也算，每戶每月刷 $416,667 封頂"
+  },
+  {
+   "id": "mega_twpay_2027",
+   "title": "兆豐信用卡 台灣Pay 掃碼 1.5%",
+   "cids": [
+    "mega_bt21",
+    "mega_one"
+   ],
+   "schedule": {
+    "type": "monthly",
+    "day": 4,
+    "time": "11:00",
+    "overrides": {
+     "2027-01": 4,
+     "2027-03": 2,
+     "2027-05": 3,
+     "2027-08": 2
+    },
+    "baseDay": 1
+   },
+   "from": "2027-01-01",
+   "until": "2027-12-31",
+   "quota": "每月限 8,000 名",
+   "how": "兆豐官網活動頁，每月第一個銀行營業日 11:00 開放，每月都要登錄",
+   "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twponepointfive",
+   "note": "用兆豐行動銀行或台灣行動支付 App 掃碼或出示付款碼；感應、輸入卡號、繳費繳稅、儲值不算；每戶每月刷 $6,667 封頂"
+  },
+  {
+   "id": "j5_jkt_2027q1",
+   "title": "永豐三井聯名卡 日韓泰季滿 $30,000 加碼 2%（2027 第一季）",
+   "cids": [
+    "j5"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "10:00"
+   },
+   "from": "2027-03-17",
+   "until": "2027-03-31",
+   "quota": "每季限 3,000 名",
+   "how": "永豐 MMA 活動登錄頁（Code=XJ92），3/17 10:00 開放，正卡人登錄",
+   "url": "https://mma.sinopac.com/SinoCard/Activity/Register?Code=XJ92",
+   "note": "限 JCB 卡別、要設定永豐帳戶自動扣繳；算 1～3 月 在日本、韓國、泰國實體店的消費，每卡戶每季刷 $50,000 封頂；第三方支付、新台幣結帳不算；兩季要各自登錄",
+   "rids": [
+    "j5_target"
+   ]
+  },
+  {
+   "id": "j5_jkt_2027q2",
+   "title": "永豐三井聯名卡 日韓泰季滿 $30,000 加碼 2%（2027 第二季）",
+   "cids": [
+    "j5"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "10:00"
+   },
+   "from": "2027-06-17",
+   "until": "2027-06-30",
+   "quota": "每季限 3,000 名",
+   "how": "永豐 MMA 活動登錄頁（Code=XJ93），6/17 10:00 開放，正卡人登錄",
+   "url": "https://mma.sinopac.com/SinoCard/Activity/Register?Code=XJ93",
+   "note": "限 JCB 卡別、要設定永豐帳戶自動扣繳；算 4～6 月 在日本、韓國、泰國實體店的消費，每卡戶每季刷 $50,000 封頂；第三方支付、新台幣結帳不算；兩季要各自登錄",
+   "rids": [
+    "j5_target"
+   ]
   }
  ]
 }

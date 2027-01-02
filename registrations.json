@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "id": "ubot_delivery",
@@ -5312,6 +5312,89 @@
    "how": "Richart Life App 或 Richart App 領券（擇一），並以 Richart App 完成一筆換匯",
    "url": "https://richart.tw/TSDIB_RichartWeb/discount/discount-details?discount=278",
    "note": "當月透過 Richart App 任換匯一筆且月底美元活存餘額達 USD 500；各權益加碼 +2.7%，合計每月上限 200 點"
+  },
+  {
+   "id": "scsb_minions_cvs_2027h1",
+   "title": "上海小小兵回饋卡 7-11／全家／全聯 指定支付 5%",
+   "cids": [
+    "scsb_minions"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "16:00"
+   },
+   "from": "2027-01-04",
+   "until": "2027-06-29",
+   "how": "上海商銀官網活動登錄頁，1/4 16:00～6/29 17:00，活動期間登錄一次；當月的消費要在當月底前登錄，登錄前三個營業日要先設定上海商銀帳戶自動扣繳卡費",
+   "url": "https://www.scsb.com.tw/content/card/hotPage/6177",
+   "note": "7-11 icash Pay、全家 全盈+PAY、全聯／大全聯 全支付；當月一般消費滿 $5,000，三家每月共可刷 $4,000",
+   "rids": [
+    "scsb_minions_cvs_seven_2027h1",
+    "scsb_minions_cvs_family_2027h1",
+    "scsb_minions_cvs_pxmart_2027h1"
+   ]
+  },
+  {
+   "id": "cathay_shopee_shopee_app_2027q1",
+   "title": "國泰蝦皮聯名卡 蝦皮直營 +1%／超級品牌日 +6%（2027 第一季）",
+   "cids": [
+    "cathay_shopee"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2027-01-01",
+   "until": "2027-03-31",
+   "how": "蝦皮 App 聯名卡活動頁登錄，每季一次（1～3 月 登一次）；當月的消費要在當月底前登錄",
+   "url": "https://shopee.tw/m/ShopeeCUBcobrandcard",
+   "note": "超級品牌日／超級名店日 +6%，每月可刷 $16,667；今日旗艦店不算",
+   "rids": [
+    "cathay_shopee_super"
+   ],
+   "shops": [
+    "蝦皮"
+   ]
+  },
+  {
+   "id": "cathay_shopee_shopee_app_2027q2",
+   "title": "國泰蝦皮聯名卡 蝦皮直營 +1%／超級品牌日 +6%（2027 第二季）",
+   "cids": [
+    "cathay_shopee"
+   ],
+   "schedule": {
+    "type": "once"
+   },
+   "from": "2027-04-01",
+   "until": "2027-06-30",
+   "how": "蝦皮 App 聯名卡活動頁登錄，每季一次（4～6 月 登一次）；當月的消費要在當月底前登錄",
+   "url": "https://shopee.tw/m/ShopeeCUBcobrandcard",
+   "note": "超級品牌日／超級名店日 +6%，每月可刷 $16,667；今日旗艦店不算",
+   "rids": [
+    "cathay_shopee_super"
+   ],
+   "shops": [
+    "蝦皮"
+   ]
+  },
+  {
+   "id": "cathay_shopee_sp_202701",
+   "title": "國泰蝦皮聯名卡 1 月蝦皮滿額送蝦幣",
+   "cids": [
+    "cathay_shopee"
+   ],
+   "schedule": {
+    "type": "once",
+    "time": "16:00"
+   },
+   "from": "2027-01-20",
+   "until": "2027-01-20",
+   "quota": "限 1,500 名",
+   "how": "國泰世華官網登錄專區或國泰優惠 App，1/20 16:00～23:59（限正卡人資料）",
+   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202410/sp-permonth",
+   "note": "1/1～1/31 在蝦皮刷這張卡單筆滿 $6,500 送 650 蝦幣",
+   "shops": [
+    "蝦皮"
+   ]
   }
  ]
 }

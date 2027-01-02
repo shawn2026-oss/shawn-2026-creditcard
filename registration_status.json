@@ -1,21 +1,33 @@
 {
-  "updated": "2027-01-01T08:43:27.911Z",
+  "updated": "2027-01-02T08:05:08.536Z",
   "items": {
     "ubot_j2_2027h1_autopay": {
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 9
+      "fails": 10
     },
     "ubot_j2_2027h1_jp_pay": {
       "status": "unreachable",
       "hit": "fetch failed",
       "since": "2026-12-24",
-      "fails": 9
+      "fails": 10
     },
     "ubot_j2_5th": {
       "status": "ok",
       "since": "2026-10-18"
+    },
+    "j1_jkt": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "j1_jp_transit": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "costco1_overseas_2027h1": {
+      "status": "ok",
+      "since": "2027-01-02"
     },
     "j3_2027q1_kr_25pct": {
       "status": "ok",
@@ -25,19 +37,15 @@
       "status": "unreachable",
       "hit": "HTTP 200 / 13 字",
       "since": "2026-12-31",
-      "fails": 2
+      "fails": 3
     },
     "c12_jkt_2027q1": {
-      "status": "unreachable",
-      "hit": "fetch failed",
-      "since": "2027-01-01",
-      "fails": 1
+      "status": "ok",
+      "since": "2027-01-02"
     },
     "c12_jkt_2027q2": {
-      "status": "unreachable",
-      "hit": "fetch failed",
-      "since": "2027-01-01",
-      "fails": 1
+      "status": "ok",
+      "since": "2027-01-02"
     },
     "c11_linepay_coupon_2027_01": {
       "status": "ok",
@@ -66,6 +74,144 @@
     "c7_mercuries_insurance": {
       "status": "ok",
       "since": "2026-11-21"
+    },
+    "esun_icash_711_2027h1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "kgi1_mobilepay_2027": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "esun_poya_weekend_2027": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "cathay_shopee_travel_2027q1": {
+      "status": "unreachable",
+      "hit": "HTTP 403 / 455 字",
+      "since": "2027-01-02",
+      "fails": 1
+    },
+    "cathay_shopee_travel_2027q2": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "cathay_shopee_0111": {
+      "status": "unreachable",
+      "hit": "HTTP 403 / 455 字",
+      "since": "2027-01-02",
+      "fails": 1
+    },
+    "feib1_channel_2027h1": {
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2027-01-02",
+      "fails": 1
+    },
+    "feib1_easycard_2027h1": {
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2027-01-02",
+      "fails": 1
+    },
+    "ileo1_delivery_2027h1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "ileo1_voucher_2027h1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "fb1_new_2027h1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "esun_cpc_2027q1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "esun_pluspay5_2027q1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "c7_family_pluspay_2027q1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "c7_pxmart_wed_2027h1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "c7_dining_2027q1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "ctbc_lp_overseas_2027q1": {
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2027-01-02",
+      "fails": 1
+    },
+    "ctbc_lp_visa_merchants_2027h1": {
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2027-01-02",
+      "fails": 1
+    },
+    "ctbc_lp_jcb_merchants_2027h1": {
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2027-01-02",
+      "fails": 1
+    },
+    "orange1_pay5_2027q1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "orange1_dept_2027q1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "orange1_overseas_2027q1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "orange1_insurance_2027q1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "ubot_digital_2027h1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "ubot_market_2027h1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "c11_fx_task": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "scsb_minions_cvs_2027h1": {
+      "status": "unreachable",
+      "hit": "fetch failed",
+      "since": "2027-01-02",
+      "fails": 1
+    },
+    "cathay_shopee_shopee_app_2027q1": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "cathay_shopee_shopee_app_2027q2": {
+      "status": "ok",
+      "since": "2027-01-02"
+    },
+    "cathay_shopee_sp_202701": {
+      "status": "unreachable",
+      "hit": "HTTP 403 / 455 字",
+      "since": "2027-01-02",
+      "fails": 1
     }
   }
 }

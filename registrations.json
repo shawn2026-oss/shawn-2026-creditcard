@@ -594,7 +594,11 @@
    "schedule": {
     "type": "monthly",
     "day": 20,
-    "time": "16:00"
+    "time": "16:00",
+    "overrides": {
+     "2027-01": 1
+    },
+    "baseDay": 20
    },
    "from": "2027-01-01",
    "until": "2027-03-31",
@@ -620,7 +624,11 @@
    "schedule": {
     "type": "monthly",
     "day": 18,
-    "time": "16:00"
+    "time": "16:00",
+    "overrides": {
+     "2027-01": 1
+    },
+    "baseDay": 18
    },
    "from": "2027-01-01",
    "until": "2027-03-31",
